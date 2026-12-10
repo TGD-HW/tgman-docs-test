@@ -1,6 +1,23 @@
-This project uses the following tools and extensions:
-- MkDocs Material (MIT License)
-- Glightbox (MIT License)
-- Pymdownx (MIT License)
-- i18n Plugin for MkDocs Material
-- mathjax
+TG Drives manual - https://www.tgdrives.cz/docs/
+
+Built with Zensical (https://zensical.org), one project per language:
+
+  cs/zensical.toml + cs/docs/   Czech    https://www.tgdrives.cz/docs/cs/
+  en/zensical.toml + en/docs/   English  https://www.tgdrives.cz/docs/en/
+  overrides/                    theme overrides shared by both languages
+  tables/                       parameter tables (xlsx) and the scripts that turn them into Markdown
+  tools/site.py                 serve / build / redirects
+  tools/sync_from_mkdocs.py     refresh cs/ and en/ from the MkDocs repository (tgmanGH) during the transition
+  DEPLOY.md                     server, GitHub Actions and search engine setup
+
+Setup (Windows, once):
+  py -3.14 -m venv .venv
+  .venv\Scripts\activate
+  pip install zensical==0.1.6 openpyxl markdown
+
+Work:
+  python tools\site.py serve      http://localhost:8000/docs/  (both languages, live reload)
+  python tools\site.py build      site\ = the /docs/ folder of the web server
+  buildAndRun.ps1                 regenerate the tables, then serve
+
+Third-party: Zensical (MIT), Pymdown Extensions (MIT), MathJax (Apache-2.0), Viewer.js (MIT).

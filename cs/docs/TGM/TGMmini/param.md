@@ -1,0 +1,1 @@
+--8<-- "TGM/TGMmini/parameters.md"

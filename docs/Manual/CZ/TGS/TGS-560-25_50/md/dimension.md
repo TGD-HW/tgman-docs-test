@@ -1,1 +1,0 @@
-![TGS-560-25/50 dimensions](../img/dim.webp){: style="width:70%;" }

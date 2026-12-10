@@ -1,0 +1,85 @@
+[
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/SW/COEFW/md/objects.md",
+  "old": "[ZDE](packet.md#ECAT_PDO)",
+  "new": "[ZDE](../../STDFW/md/packet.md#ECAT_PDO)",
+  "why": "link to PDO description"
+ },
+ {
+  "lang": "en",
+  "file": "Manual/CZ/SW/COEFW/md/objects.md",
+  "old": "[here](packet.md#ECAT_PDO)",
+  "new": "[here](../../STDFW/md/packet.md#ECAT_PDO)",
+  "why": "link to PDO description"
+ },
+ {
+  "lang": "en",
+  "file": "Manual/CZ/SW/STDFW/md/packet.md",
+  "old": "##Process Data Objects (PDO)",
+  "new": "##Process Data Objects (PDO) {#ECAT_PDO}",
+  "why": "anchor for the PDO link"
+ },
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/SW/PNETFW/md/TIA.md",
+  "old": "[Chybový buffer](./profidrive.en.md#fault-buffer) a [Chybové kódy](./profidrive.en.md#error-codes)",
+  "new": "[Chybový buffer](./profidrive.md#chybovy-buffer) a [Chybové kódy](./profidrive.md#chybove-kody)",
+  "why": "CS page linked EN profidrive"
+ },
+ {
+  "lang": "en",
+  "file": "Manual/CZ/SW/PNETFW/md/TIA.md",
+  "old": "(./network.md#ip-address-and-device-name-profinetipsettings)",
+  "new": "(./network.md#ProfinetIPsettings)",
+  "why": "anchor ProfinetIPsettings"
+ },
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/SW/PNETFW/md/profidrive.md",
+  "old": "(#registry-pro-polohové-úlohy-pd_task)",
+  "new": "(#registry-pro-polohove-ulohy-pd_task)",
+  "why": "anchor without diacritics"
+ },
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/SW/PNETFW/md/profidrive.md",
+  "old": "(#režimy-homing-reference)",
+  "new": "(#rezimy-homing-reference)",
+  "why": "anchor without diacritics"
+ },
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/TGM/TGMmini/md/connectors.md",
+  "old": "### Strana IO/USB/SD",
+  "new": "### Strana IO/USB/SD {#TGMmini_IOside}",
+  "why": "anchor used by TGmonitor7 pages"
+ },
+ {
+  "lang": "en",
+  "file": "Manual/CZ/TGM/TGMmini/md/connectors.md",
+  "old": "### IO/USB/SD side view",
+  "new": "### IO/USB/SD side view {#TGMmini_IOside}",
+  "why": "anchor used by TGmonitor7 pages"
+ },
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/TGZ/TGZ-D-320-5_15/md/description.md",
+  "old": "\t\t!!! info \"Statická motorová brzda\"",
+  "new": "\t!!! info \"Statická motorová brzda\"",
+  "why": "errata L8: admonition indented twice"
+ },
+ {
+  "lang": "cs",
+  "file": "Manual/CZ/SW/PNETFW/md/profisafe.md",
+  "old": "[SLP img](../../../../source/img/SLP_timing_diagram_CZ.png)",
+  "new": "![Časový diagram SLP](../../../../source/img/SLP_timing_diagram_CZ.png){: style=\"width:100%;\" }",
+  "why": "errata P11: SLP diagram shown as link"
+ },
+ {
+  "type": "copy",
+  "from": "Manual/CZ/TGZ/TGZ-S-48-100_250/img/mounting2.svg",
+  "to": "Manual/CZ/TGZ/TGZ-S-48-100_300/img/mounting2.svg",
+  "why": "errata W16: drawing missing (404); 100/250 and 100/425 use the same file - confirm it applies"
+ }
+]

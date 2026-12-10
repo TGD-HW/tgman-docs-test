@@ -1,1 +1,0 @@
-![TGZ-S-48-100/xyz-O1 Dimensions 1](../img/dim1.webp){: style="width:60%;" }

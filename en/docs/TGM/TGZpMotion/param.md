@@ -1,0 +1,1 @@
+--8<-- "TGM/TGZpMotion/parameters.md"

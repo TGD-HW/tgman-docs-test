@@ -1,0 +1,1 @@
+--8<-- "TGM/TGmonitor7/parameters.md"

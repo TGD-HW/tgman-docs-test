@@ -1,2 +1,0 @@
---8<-- "md/electricalTGS560-25.md"
-

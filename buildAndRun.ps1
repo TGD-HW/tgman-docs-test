@@ -1,26 +1,6 @@
-# Change directory to the location of the Python script
-Set-Location -Path "docs\Manual\source\tab\"
-
-# Run the Python script
-try {
-    python readXLSXmakeMDautomate.py
-} catch {
-    Write-Host "An error occurred while running the Python script."
-    pause
-    exit 1
-}
-
-# Change directory back to the original location
-Set-Location -Path "../../../../"
-
-# Serve the MkDocs site
-try {
-    mkdocs serve
-} catch {
-    Write-Host "An error occurred while serving the MkDocs site."
-    pause
-    exit 1
-}
-
-# Pause to prevent the PowerShell window from closing
-pause
+# Regenerate the tables from tables\*.xlsx, then serve both languages
+Set-Location -Path "$PSScriptRoot\tables"
+python readXLSXmakeMDautomate.py
+if ($LASTEXITCODE -ne 0) { Write-Host "Table generation failed."; pause; exit 1 }
+Set-Location -Path $PSScriptRoot
+python tools\site.py serve

@@ -1,0 +1,3 @@
+![TGZ-S-230-7/15 pic](../../common/img/photo_TGZ-S-230-5_15.webp){: style="width:50%;" }
+
+--8<-- "common/marking.md"

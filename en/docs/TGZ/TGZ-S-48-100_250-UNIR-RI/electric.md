@@ -1,0 +1,1 @@
+--8<-- "common/electricalS48-100RI.md"

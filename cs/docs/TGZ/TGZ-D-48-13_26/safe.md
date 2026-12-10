@@ -1,0 +1,1 @@
+--8<-- "common/STO.md"

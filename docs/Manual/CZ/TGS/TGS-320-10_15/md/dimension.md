@@ -1,1 +1,0 @@
-![TGS-320-10/15 Dimensions](../img/dim.png){: style="width:60%;" }

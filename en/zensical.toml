@@ -1,0 +1,932 @@
+# Zensical project: TG Drives manual, English (en).
+#
+# One project per language, as described in https://zensical.org/docs/setup/language/
+# The other language lives in ../cs/; the selector in the header
+# (extra.alternate) links them.
+#
+#   zensical serve                         this language only (run in this folder)
+#   python ../tools/site.py serve          all languages, http://localhost:8000/docs/, live reload
+#   python ../tools/site.py build          production site in ../site/ (= /docs/ on www.tgdrives.cz)
+
+[project]
+site_name = "TG Drives"
+site_url = "https://www.tgdrives.cz/docs/en/"
+use_directory_urls = true   # clean URLs: .../TGZ/TGZ-D-48-13_26/param/
+site_description = "TG Drives online manual: TGZ servo amplifiers, TGS power supplies and TGM motion controllers"
+copyright = "Copyright &copy; 2026 TG Drives, s.r.o."
+exclude_docs = """
+# helper scripts kept next to the sources
+*.py
+*.b64
+# snippet fragments: only used through --8<--, not pages of their own
+/TGM/TGMcontroller/parameters.md
+/TGM/TGMmini/parameters.md
+/TGM/TGZpMotion/parameters.md
+/TGM/TGmonitor7/parameters.md
+/TGS/TGS-320-10_15/parameters.md
+/TGS/TGS-560-25_50/parameters.md
+/TGS/TGS-560-50_100/parameters.md
+/TGZ/TGZ-D-320-5_10/parameters.md
+/TGZ/TGZ-D-320-5_15/parameters.md
+/TGZ/TGZ-D-48-13_26/parameters.md
+/TGZ/TGZ-D-48-50_100-UNIR-RI/parameters.md
+/TGZ/TGZ-D-48-50_100/parameters.md
+/TGZ/TGZ-D-560-10_20/parameters.md
+/TGZ/TGZ-D-560-30_50/parameters.md
+/TGZ/TGZ-D-560-3_9/parameters.md
+/TGZ/TGZ-D-560-7_15/parameters.md
+/TGZ/TGZ-S-230-5_15-RI/parameters.md
+/TGZ/TGZ-S-230-5_15-UNI-RI/parameters.md
+/TGZ/TGZ-S-230-5_15/parameters.md
+/TGZ/TGZ-S-230-7_15/parameters.md
+/TGZ/TGZ-S-400-10_20/parameters.md
+/TGZ/TGZ-S-400-14_30-RI/parameters.md
+/TGZ/TGZ-S-400-14_30-UNI-RI/parameters.md
+/TGZ/TGZ-S-400-14_30/parameters.md
+/TGZ/TGZ-S-400-3_9/parameters.md
+/TGZ/TGZ-S-400-7_15/parameters.md
+/TGZ/TGZ-S-48-100_250-O/parameters.md
+/TGZ/TGZ-S-48-100_250-RI/parameters.md
+/TGZ/TGZ-S-48-100_250-UNI-RI/parameters.md
+/TGZ/TGZ-S-48-100_250-UNIR-RI/parameters.md
+/TGZ/TGZ-S-48-100_250/parameters.md
+/TGZ/TGZ-S-48-100_300-O/parameters.md
+/TGZ/TGZ-S-48-100_300-RI/parameters.md
+/TGZ/TGZ-S-48-100_300-UNI-RI/parameters.md
+/TGZ/TGZ-S-48-100_300/parameters.md
+/TGZ/TGZ-S-48-100_425-O/parameters.md
+/TGZ/TGZ-S-48-100_425/parameters.md
+/TGZ/TGZ-S-48-50_100-RI/parameters.md
+/TGZ/TGZ-S-48-50_100-UNI-RI/parameters.md
+/TGZ/TGZ-S-48-50_100/parameters.md
+/TGZ/TGZ-S-48-60_125-UNI/parameters.md
+/TGZ/TGZ-S-48-60_125-UNIR-RI/parameters.md
+/TGZ/TGZ-S-560-14_30-UNIR-RI/parameters.md
+/common/FW.md
+/common/LED_TGS560.md
+/common/LEDsigAx12.md
+/common/P3_Term_2pin_Microfit.md
+/common/P7_BR_4pin_Microfit.md
+/common/P8_BR_4pin_Microfit.md
+/common/S1_SWITCH_CAN.md
+/common/S1_TGS560_DIP.md
+/common/STO.md
+/common/X0a_48-100-xyz.md
+/common/X0b_48-100-xyz.md
+/common/X10_CAN_4pin_B2CF.md
+/common/X10_CAN_8pin_ClikMate.md
+/common/X10_DO_10pin_B2CF.md
+/common/X11_FB3_10pin_ClikMate.md
+/common/X12_UDP_8pin_ClikMate.md
+/common/X14_BR1_4pin_LSF.md
+/common/X15_BR2_4pin_LSF.md
+/common/X16_RES_8pin_ClikMate.md
+/common/X16_commonHW_RES_tab.md
+/common/X1_24V_5pin_BCZ.md
+/common/X1_24V_5pin_BCZ_D4850.md
+/common/X1_24V_5pin_BCZ_TGM.md
+/common/X1_24V_5pin_Microfit.md
+/common/X1_24V_5pin_Microfit_60_125.md
+/common/X1_24V_5pin_Microlock.md
+/common/X1_ACIN_7pin_2636.md
+/common/X1_ACIN_PC5.md
+/common/X1_DC_6pin_TGS560_25.md
+/common/X2_320_DC_1778078.md
+/common/X2_48_DC_1778065.md
+/common/X2_560_DC_3pin_BLZ__7_62.md
+/common/X2_D560DCbus.md
+/common/X2_DC_8pin_PC5.md
+/common/X2_DCbus_2pin_pressfit.md
+/common/X2_DCbus_3pin_wago_2636.md
+/common/X2_DO_4pin_BCZ.md
+/common/X2_M1_3pin_pressfit.md
+/common/X2_PWR_10pin_BLZP.md
+/common/X2_PWR_12pin_BLZ.md
+/common/X2_PWR_DC_12pin_BLZ.md
+/common/X3_24V_BLF_2_5.md
+/common/X3_BR_4pin_Microfit.md
+/common/X3_M1_4pin_wago_2626.md
+/common/X3_M1_4pin_wago_2636.md
+/common/X3_M1_6pin_BLZP.md
+/common/X3_M1_6pin_BLZ__7_62.md
+/common/X3_TGS560_24V_5pin_BCZ.md
+/common/X4_ACIN_4pin_TGS560_25.md
+/common/X4_BR_4pin_Microlock.md
+/common/X4_FBE_12pin_ClikMate.md
+/common/X4_M1_6pin_SLS.md
+/common/X4_M2_4pin_wago_2626.md
+/common/X4_M2_4pin_wago_2636.md
+/common/X4_M2_6pin_BLZP.md
+/common/X4_M2_6pin_BLZ__7_62.md
+/common/X4_TGS560_24V_5pin_BCZ.md
+/common/X4_TGS560_50_DCbus.md
+/common/X5_DI_10pin_B2CF.md
+/common/X5_FB1_10pin_ClikMate.md
+/common/X5_FBE_12pin_B2CF.md
+/common/X5_FBE_12pin_B2CF_TGM.md
+/common/X5_RBR_3pin_TGS560_25.md
+/common/X6_FB1_8pin_B2CF.md
+/common/X6_FB1_8pin_B2CF_TGM.md
+/common/X6_FB2_10pin_ClikMate.md
+/common/X7_AIN_12pin_ClikMate.md
+/common/X7_AIN_HALL_12pin_ClikMate.md
+/common/X7_FB2_8pin_B2CF.md
+/common/X7_FB2_8pin_B2CF_TGM.md
+/common/X8_DIO_18pin_ClikMate.md
+/common/X8_IO_22pin_B2CF.md
+/common/X8_commonHW_AI_tab.md
+/common/X8_commonHW_DI_RI_tab.md
+/common/X8_commonHW_DI_tab.md
+/common/X8_commonHW_DO_tab.md
+/common/XBR_BR_6pin_BLF.md
+/common/electrical.md
+/common/electricalD320.md
+/common/electricalD48-13.md
+/common/electricalD560-50.md
+/common/electricalD560.md
+/common/electricalS230.md
+/common/electricalS48-100-O.md
+/common/electricalS48-100.md
+/common/electricalS48-100RI.md
+/common/electricalS48-50.md
+/common/electricalS48-50RI.md
+/common/electricalTGS560-25.md
+/common/electrical_S-400.md
+/common/marking.md
+/common/markingTGS.md
+/common/mechMounting.md
+/common/safety.md
+"""
+draft_docs = """
+# pages that are neither in nav nor linked: built by `zensical serve` only
+/TGM/TGMcontroller/mounting.md
+/TGM/TGMcontroller/schematic.md
+/TGM/TGZpMotion/dimension.md
+/TGM/TGZpMotion/mounting.md
+/TGM/TGZpMotion/schematic.md
+/TGM/TGmonitor7/dimension.md
+/TGM/TGmonitor7/mounting.md
+/TGZ/TGZ-S-48-100_250-RI/description.md
+/TGZ/TGZ-S-48-100_250-RI/dimension.md
+/TGZ/TGZ-S-48-100_250-RI/electric.md
+/TGZ/TGZ-S-48-100_250-RI/firmware.md
+/TGZ/TGZ-S-48-100_250-RI/mark.md
+/TGZ/TGZ-S-48-100_250-RI/mounting.md
+/TGZ/TGZ-S-48-100_250-RI/param.md
+/TGZ/TGZ-S-48-100_250-RI/safe.md
+/TGZ/TGZ-S-48-100_300-RI/description.md
+/TGZ/TGZ-S-48-100_300-RI/dimension.md
+/TGZ/TGZ-S-48-100_300-RI/electric.md
+/TGZ/TGZ-S-48-100_300-RI/firmware.md
+/TGZ/TGZ-S-48-100_300-RI/mark.md
+/TGZ/TGZ-S-48-100_300-RI/mounting.md
+/TGZ/TGZ-S-48-100_300-RI/param.md
+/TGZ/TGZ-S-48-100_300-RI/safe.md
+/TGZ/X16_commonHW_RES_tab/parameters.md
+/common/X1_ACIN_4pin_TGS560_25.md
+/common/X2_ACIN_7pin_2636.md
+/common/X3_DCbus_2pin_pressfit.md
+/common/X3_DO_4pin_BCZ.md
+/common/X3_M1_3pin_pressfit.md
+/common/X4_DC_6pin_TGS560_25.md
+/common/X4_M1_6pin_BLF.md
+"""
+extra_javascript = [
+  "javascripts/viewer-init.js",
+  "javascripts/mathjax.js",
+  "https://cdn.jsdelivr.net/npm/mathjax@latest/es5/tex-mml-chtml.js",
+  "https://cdn.jsdelivr.net/npm/viewerjs@latest/dist/viewer.min.js",
+  "javascripts/i18n-switch.js",
+]
+extra_css = [
+  "stylesheets/extra.css",
+  "https://cdn.jsdelivr.net/npm/viewerjs@latest/dist/viewer.min.css",
+  "stylesheets/viewer-style.css",
+]
+nav = [
+  { Home = "index.md" },
+  {
+    TGZ = [
+      {
+        "TGZ-D-48-13/26-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-48-13_26/mark.md" },
+          { Parameters = "TGZ/TGZ-D-48-13_26/param.md" },
+          { "Device description" = "TGZ/TGZ-D-48-13_26/description.md" },
+          { Dimensions = "TGZ/TGZ-D-48-13_26/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-48-13_26/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-48-13_26/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-48-13_26/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-48-13_26/firmware.md" },
+          { Safety = "TGZ/TGZ-D-48-13_26/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-48-50/100-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-48-50_100/mark.md" },
+          { Parameters = "TGZ/TGZ-D-48-50_100/param.md" },
+          { "Device description" = "TGZ/TGZ-D-48-50_100/description.md" },
+          { Dimensions = "TGZ/TGZ-D-48-50_100/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-48-50_100/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-48-50_100/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-48-50_100/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-48-50_100/firmware.md" },
+          { Safety = "TGZ/TGZ-D-48-50_100/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-48-50/100-UNIR-RI" = [
+          { "Basic information" = "TGZ/TGZ-D-48-50_100-UNIR-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-D-48-50_100-UNIR-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-D-48-50_100-UNIR-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-D-48-50_100-UNIR-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-48-50_100-UNIR-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-48-50_100-UNIR-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-48-50_100-UNIR-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-48-50_100-UNIR-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-D-48-50_100-UNIR-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-50/100-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-50_100/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-50_100/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-50_100/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-50_100/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-50_100/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-50_100/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-50_100/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-50_100/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-50_100/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-50/100-UNI-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-50_100-UNI-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-50_100-UNI-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-50_100-UNI-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-50_100-UNI-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-50_100-UNI-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-50_100-UNI-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-50_100-UNI-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-50_100-UNI-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-50_100-UNI-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-50/100-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-50_100-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-50_100-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-50_100-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-50_100-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-50_100-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-50_100-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-50_100-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-50_100-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-50_100-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-60/125-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-60_125-UNI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-60_125-UNI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-60_125-UNI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-60_125-UNI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-60_125-UNI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-60_125-UNI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-60_125-UNI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-60_125-UNI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-60_125-UNI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-60/125-UNIR-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-60_125-UNIR-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-60_125-UNIR-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-60_125-UNIR-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-60_125-UNIR-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-60_125-UNIR-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-60_125-UNIR-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-60_125-UNIR-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-60_125-UNIR-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-60_125-UNIR-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/250-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_250/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_250/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_250/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_250/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_250/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_250/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_250/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_250/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_250/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/250-UNI-O1" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_250-O/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_250-O/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_250-O/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_250-O/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_250-O/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_250-O/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_250-O/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_250-O/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_250-O/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/300-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_300/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_300/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_300/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_300/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_300/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_300/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_300/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_300/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_300/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/300-UNI-O1" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_300-O/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_300-O/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_300-O/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_300-O/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_300-O/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_300-O/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_300-O/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_300-O/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_300-O/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/425-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_425/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_425/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_425/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_425/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_425/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_425/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_425/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_425/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_425/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/425-UNI-O1" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_425-O/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_425-O/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_425-O/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_425-O/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_425-O/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_425-O/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_425-O/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_425-O/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_425-O/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/250-UNI-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_250-UNI-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_250-UNI-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_250-UNI-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_250-UNI-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_250-UNI-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_250-UNI-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_250-UNI-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_250-UNI-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_250-UNI-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/250-UNIR-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_250-UNIR-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_250-UNIR-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_250-UNIR-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_250-UNIR-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_250-UNIR-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_250-UNIR-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_250-UNIR-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_250-UNIR-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_250-UNIR-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-48-100/300-UNI-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-48-100_300-UNI-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-48-100_300-UNI-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-48-100_300-UNI-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-48-100_300-UNI-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-48-100_300-UNI-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-48-100_300-UNI-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-48-100_300-UNI-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-48-100_300-UNI-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-48-100_300-UNI-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-230-5/15-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-230-5_15/mark.md" },
+          { Parameters = "TGZ/TGZ-S-230-5_15/param.md" },
+          { "Device description" = "TGZ/TGZ-S-230-5_15/description.md" },
+          { Dimensions = "TGZ/TGZ-S-230-5_15/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-230-5_15/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-230-5_15/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-230-5_15/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-230-5_15/firmware.md" },
+          { Safety = "TGZ/TGZ-S-230-5_15/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-230-7/15-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-230-7_15/mark.md" },
+          { Parameters = "TGZ/TGZ-S-230-7_15/param.md" },
+          { "Device description" = "TGZ/TGZ-S-230-7_15/description.md" },
+          { Dimensions = "TGZ/TGZ-S-230-7_15/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-230-7_15/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-230-7_15/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-230-7_15/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-230-7_15/firmware.md" },
+          { Safety = "TGZ/TGZ-S-230-7_15/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-230-5/15-UNI-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-230-5_15-UNI-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-230-5_15-UNI-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-230-5_15-UNI-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-230-5_15-UNI-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-230-5_15-UNI-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-230-5_15-UNI-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-230-5_15-UNI-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-230-5_15-UNI-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-230-5_15-UNI-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-230-5/15-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-230-5_15-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-230-5_15-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-230-5_15-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-230-5_15-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-230-5_15-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-230-5_15-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-230-5_15-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-230-5_15-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-230-5_15-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-320-5/10-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-320-5_10/mark.md" },
+          { Parameters = "TGZ/TGZ-D-320-5_10/param.md" },
+          { "Device description" = "TGZ/TGZ-D-320-5_10/description.md" },
+          { Dimensions = "TGZ/TGZ-D-320-5_10/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-320-5_10/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-320-5_10/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-320-5_10/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-320-5_10/firmware.md" },
+          { Safety = "TGZ/TGZ-D-320-5_10/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-320-5/15-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-320-5_15/mark.md" },
+          { Parameters = "TGZ/TGZ-D-320-5_15/param.md" },
+          { "Device description" = "TGZ/TGZ-D-320-5_15/description.md" },
+          { Dimensions = "TGZ/TGZ-D-320-5_15/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-320-5_15/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-320-5_15/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-320-5_15/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-320-5_15/firmware.md" },
+          { Safety = "TGZ/TGZ-D-320-5_15/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-400-3/9-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-400-3_9/mark.md" },
+          { Parameters = "TGZ/TGZ-S-400-3_9/param.md" },
+          { "Device description" = "TGZ/TGZ-S-400-3_9/description.md" },
+          { Dimensions = "TGZ/TGZ-S-400-3_9/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-400-3_9/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-400-3_9/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-400-3_9/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-400-3_9/firmware.md" },
+          { Safety = "TGZ/TGZ-S-400-3_9/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-400-7/15-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-400-7_15/mark.md" },
+          { Parameters = "TGZ/TGZ-S-400-7_15/param.md" },
+          { "Device description" = "TGZ/TGZ-S-400-7_15/description.md" },
+          { Dimensions = "TGZ/TGZ-S-400-7_15/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-400-7_15/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-400-7_15/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-400-7_15/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-400-7_15/firmware.md" },
+          { Safety = "TGZ/TGZ-S-400-7_15/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-400-10/20-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-400-10_20/mark.md" },
+          { Parameters = "TGZ/TGZ-S-400-10_20/param.md" },
+          { "Device description" = "TGZ/TGZ-S-400-10_20/description.md" },
+          { Dimensions = "TGZ/TGZ-S-400-10_20/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-400-10_20/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-400-10_20/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-400-10_20/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-400-10_20/firmware.md" },
+          { Safety = "TGZ/TGZ-S-400-10_20/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-400-14/30-UNI" = [
+          { "Basic information" = "TGZ/TGZ-S-400-14_30/mark.md" },
+          { Parameters = "TGZ/TGZ-S-400-14_30/param.md" },
+          { "Device description" = "TGZ/TGZ-S-400-14_30/description.md" },
+          { Dimensions = "TGZ/TGZ-S-400-14_30/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-400-14_30/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-400-14_30/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-400-14_30/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-400-14_30/firmware.md" },
+          { Safety = "TGZ/TGZ-S-400-14_30/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-400-14/30-UNI-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-400-14_30-UNI-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-400-14_30-UNI-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-400-14_30-UNI-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-400-14_30-UNI-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-400-14_30-UNI-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-400-14_30-UNI-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-400-14_30-UNI-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-400-14_30-UNI-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-400-14_30-UNI-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-400-14/30-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-400-14_30-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-400-14_30-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-400-14_30-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-400-14_30-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-400-14_30-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-400-14_30-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-400-14_30-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-400-14_30-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-400-14_30-RI/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-560-3/9-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-560-3_9/mark.md" },
+          { Parameters = "TGZ/TGZ-D-560-3_9/param.md" },
+          { "Device description" = "TGZ/TGZ-D-560-3_9/description.md" },
+          { Dimensions = "TGZ/TGZ-D-560-3_9/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-560-3_9/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-560-3_9/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-560-3_9/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-560-3_9/firmware.md" },
+          { Safety = "TGZ/TGZ-D-560-3_9/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-560-7/15-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-560-7_15/mark.md" },
+          { Parameters = "TGZ/TGZ-D-560-7_15/param.md" },
+          { "Device description" = "TGZ/TGZ-D-560-7_15/description.md" },
+          { Dimensions = "TGZ/TGZ-D-560-7_15/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-560-7_15/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-560-7_15/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-560-7_15/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-560-7_15/firmware.md" },
+          { Safety = "TGZ/TGZ-D-560-7_15/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-560-10/20-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-560-10_20/mark.md" },
+          { Parameters = "TGZ/TGZ-D-560-10_20/param.md" },
+          { "Device description" = "TGZ/TGZ-D-560-10_20/description.md" },
+          { Dimensions = "TGZ/TGZ-D-560-10_20/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-560-10_20/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-560-10_20/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-560-10_20/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-560-10_20/firmware.md" },
+          { Safety = "TGZ/TGZ-D-560-10_20/safe.md" },
+        ],
+      },
+      {
+        "TGZ-D-560-30/50-UNI" = [
+          { "Basic information" = "TGZ/TGZ-D-560-30_50/mark.md" },
+          { Parameters = "TGZ/TGZ-D-560-30_50/param.md" },
+          { "Device description" = "TGZ/TGZ-D-560-30_50/description.md" },
+          { Dimensions = "TGZ/TGZ-D-560-30_50/dimension.md" },
+          { Mounting = "TGZ/TGZ-D-560-30_50/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-D-560-30_50/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-D-560-30_50/schematic.md" },
+          { Firmware = "TGZ/TGZ-D-560-30_50/firmware.md" },
+          { Safety = "TGZ/TGZ-D-560-30_50/safe.md" },
+        ],
+      },
+      {
+        "TGZ-S-560-14/30-UNIR-RI" = [
+          { "Basic information" = "TGZ/TGZ-S-560-14_30-UNIR-RI/mark.md" },
+          { Parameters = "TGZ/TGZ-S-560-14_30-UNIR-RI/param.md" },
+          { "Device description" = "TGZ/TGZ-S-560-14_30-UNIR-RI/description.md" },
+          { Dimensions = "TGZ/TGZ-S-560-14_30-UNIR-RI/dimension.md" },
+          { Mounting = "TGZ/TGZ-S-560-14_30-UNIR-RI/mounting.md" },
+          { "Electrical installation" = "TGZ/TGZ-S-560-14_30-UNIR-RI/electric.md" },
+          { "Example schematic" = "TGZ/TGZ-S-560-14_30-UNIR-RI/schematic.md" },
+          { Firmware = "TGZ/TGZ-S-560-14_30-UNIR-RI/firmware.md" },
+          { Safety = "TGZ/TGZ-S-560-14_30-UNIR-RI/safe.md" },
+        ],
+      },
+      {
+        "Common hardware" = [
+          { "Status and errors" = "TGZ/TGZ_SW/LED/description.md" },
+          { "Digital inputs UNI" = "common/commonHW_DI.md" },
+          { "Digital inputs RI" = "common/commonHW_DI_RI.md" },
+          { "HALL UNIR inputs" = "common/commonHW_UNIR_HALL.md" },
+          { "Digital outputs" = "common/commonHW_DO.md" },
+          { "Analog inputs" = "common/commonHW_AI.md" },
+          { "CAN bus" = "common/commonHW_CAN.md" },
+          { "FBE feedback" = "common/commonHW_FBE.md" },
+          { "FB1, FB2 feedback" = "common/commonHW_FB12.md" },
+          { "Resolver feedback" = "common/commonHW_UNIR_RES.md" },
+          { "Logic power" = "common/logicPWR.md" },
+          { "SD cards" = "TGZ/TGZ_SW/SD/SD.md" },
+          { "Standard brake" = "common/commonHW_StandardBrake.md" },
+          { "Smart brake" = "common/commonHW_SmartBrake.md" },
+        ],
+      },
+      {
+        "Control system" = [
+          { "Regulation structure" = "SW/REG/TGZstructure.md" },
+          { "Parameter settings" = "SW/REG/MotorSettings.md" },
+          { "Profile generator" = "SW/REG/PG.md" },
+          { "Other functions" = "SW/REG/AuxFunc.md" },
+          { "Emergency braking" = "SW/REG/ESTOP.md" },
+        ],
+      },
+      {
+        "TGZ GUI" = [
+          { Instalation = "TGZ/TGZ_SW/GUI/intro.md" },
+          { "TGZ connection" = "TGZ/TGZ_SW/GUI/connection.md" },
+          { "Parameter settings" = "TGZ/TGZ_SW/GUI/parameters.md" },
+          { Oscilloscope = "TGZ/TGZ_SW/GUI/osc.md" },
+          { "Firmware upload" = "TGZ/TGZ_SW/GUI/FW.md" },
+          { "User program" = "TGZ/TGZ_SW/GUI/userProg.md" },
+        ],
+      },
+    ],
+  },
+  {
+    "TGZ firmware" = [
+      {
+        "Firmware groups" = [
+          { "Basic information" = "common/FWintro.md" },
+        ],
+      },
+      {
+        "Standard firmware" = [
+          { "Basic information" = "SW/STDFW/intro.md" },
+          { "EtherCAT bus" = "SW/COEFW/EtherCAT.md" },
+          { "Comunication description" = "SW/STDFW/packet.md" },
+          { "Network settings" = "SW/STDFW/network.md" },
+        ],
+      },
+      {
+        "ProfiNET firmware" = [
+          { "Basic information" = "SW/PNETFW/intro.md" },
+          { General = "SW/PNETFW/general.md" },
+          { "Network settings" = "SW/PNETFW/network.md" },
+          { "TIA portal" = "SW/PNETFW/TIA.md" },
+          { PROFIdrive = "SW/PNETFW/profidrive.md" },
+          { PROFIsafe = "SW/PNETFW/profisafe.md" },
+        ],
+      },
+      {
+        "CoE firmware" = [
+          { "Basic information" = "SW/COEFW/intro.md" },
+          { "EtherCAT bus" = "SW/COEFW/EtherCAT.md" },
+          { "Object library" = "SW/COEFW/objects.md" },
+          { "TwinCAT and TGZ" = "SW/COEFW/twinCAT.md" },
+          { Codesys = "SW/COEFW/codesys.md" },
+        ],
+      },
+      {
+        "TGZ+Motion firmware" = [
+          { "Basic information" = "TGM/TGZpMotion/basic.md" },
+          { "Network settings" = "TGM/TGZpMotion/TGZ.md" },
+          { "Software description" = "TGM/TGZpMotion/software.md" },
+        ],
+      },
+      {
+        "EtherNET UDP" = [
+          { "Basic information" = "SW/ENET/intro.md" },
+          { "Comunication description" = "SW/ENET/packet.md" },
+        ],
+      },
+      {
+        CAN = [
+          { "Basic information" = "SW/CAN/intro.md" },
+          { "Comunication description" = "SW/CAN/settings.md" },
+        ],
+      },
+    ],
+  },
+  {
+    TGS = [
+      {
+        "TGS-320-10/15" = [
+          { "Basic information" = "TGS/TGS-320-10_15/mark.md" },
+          { Parameters = "TGS/TGS-320-10_15/param.md" },
+          { "Device description" = "TGS/TGS-320-10_15/description.md" },
+          { Dimensions = "TGS/TGS-320-10_15/dimension.md" },
+          { Mounting = "TGS/TGS-320-10_15/mounting.md" },
+          { "Electrical installation" = "TGS/TGS-320-10_15/electric.md" },
+          { "Example schematic" = "TGS/TGS-320-10_15/schematic.md" },
+          { Safety = "TGS/TGS-320-10_15/safe.md" },
+        ],
+      },
+      {
+        "TGS-560-25/50" = [
+          { "Basic information" = "TGS/TGS-560-25_50/mark.md" },
+          { Parameters = "TGS/TGS-560-25_50/param.md" },
+          { "Device description" = "TGS/TGS-560-25_50/description.md" },
+          { Dimensions = "TGS/TGS-560-25_50/dimension.md" },
+          { Mounting = "TGS/TGS-560-25_50/mounting.md" },
+          { "Electrical installation" = "TGS/TGS-560-25_50/electric.md" },
+          { "Example schematic" = "TGS/TGS-560-25_50/schematic.md" },
+          { Safety = "TGS/TGS-560-25_50/safe.md" },
+        ],
+      },
+      {
+        "TGS-560-50/100" = [
+          { "Basic information" = "TGS/TGS-560-50_100/mark.md" },
+          { Parameters = "TGS/TGS-560-50_100/param.md" },
+          { "Device description" = "TGS/TGS-560-50_100/description.md" },
+          { Dimensions = "TGS/TGS-560-50_100/dimension.md" },
+          { Mounting = "TGS/TGS-560-50_100/mounting.md" },
+          { "Electrical installation" = "TGS/TGS-560-50_100/electric.md" },
+          { "Example schematic" = "TGS/TGS-560-50_100/schematic.md" },
+          { Safety = "TGS/TGS-560-50_100/safe.md" },
+        ],
+      },
+    ],
+  },
+  {
+    TGM = [
+      {
+        TGMmini = [
+          { "Basic information" = "TGM/TGMmini/basic.md" },
+          { Parameters = "TGM/TGMmini/param.md" },
+          { "Connector description" = "TGM/TGMmini/connectors.md" },
+          { Linux = "TGM/TGMmini/linux.md" },
+          { Dimensions = "TGM/TGMmini/dimension.md" },
+          { Mounting = "TGM/TGMmini/mounting.md" },
+          { "Example schematic" = "TGM/TGMmini/schematic.md" },
+        ],
+      },
+      {
+        TGmonitor = [
+          { "Basic information" = "TGM/TGmonitor7/basic.md" },
+          { Parameters = "TGM/TGmonitor7/param.md" },
+          { "Connector description" = "TGM/TGmonitor7/connectors.md" },
+        ],
+      },
+      {
+        TGMcontroller = [
+          { "Basic information" = "TGM/TGMcontroller/basic.md" },
+          { Parameters = "TGM/TGMcontroller/param.md" },
+          { "Connector description" = "TGM/TGMcontroller/connectors.md" },
+          { Dimensions = "TGM/TGMcontroller/dimension.md" },
+          { Software = "TGM/TGMcontroller/software.md" },
+        ],
+      },
+      {
+        "TGZ+Motion" = [
+          { "Basic information" = "TGM/TGZpMotion/basic.md" },
+          { Parameters = "TGM/TGZpMotion/param.md" },
+          { "Connector description" = "TGM/TGZpMotion/connectors.md" },
+          { "TGZ servoamplifier" = "TGM/TGZpMotion/TGZ.md" },
+          { Software = "TGM/TGZpMotion/software.md" },
+        ],
+      },
+      {
+        TGMotion = [
+          { PLC = "TGM/TGMotion/PLC.md" },
+          { Hardware = "TGM/TGMotion/HW.md" },
+          { Interpolator = "TGM/TGMotion/interpolator.md" },
+          { Oscilloscope = "TGM/TGMotion/osc.md" },
+          { "Programmers manual" = "TGM/TGMotion/html/index.html" },
+        ],
+      },
+    ],
+  },
+  {
+    "Etc." = [
+      { TGHall = "ETC/TGHall/description.md" },
+      { "Cable connections" = "ETC/TGcable/description.md" },
+    ],
+  },
+  { Certificates = "common/cert.md" },
+]
+
+[project.theme]
+variant = "modern"
+custom_dir = "../overrides"   # shared by all languages
+language = "en"
+font = false
+logo = "common/img/TGlogoFull.svg"   # modern header is light; was TGlogoFullWhite.svg
+favicon = "common/img/TGsymbol.svg"
+features = [
+  "navigation.instant.preview",
+  "navigation.tracking",
+  "navigation.tabs",
+  "navigation.path",
+  "navigation.top",
+  "toc.integrate",
+  "search.highlight",
+  "header.autohide",
+  "content.footnote.tooltips",
+  "content.code.copy",
+  "content.code.select",
+  "content.code.annotate",
+]
+
+[project.theme.icon]
+logo = "common/img/TGlogoFull.svg"
+previous = "fontawesome/solid/angle-left"
+next = "fontawesome/solid/angle-right"
+
+[project.theme.extra]
+logo = "common/img/TGsymbol.svg"
+
+[project.theme.palette]
+primary = "custom"
+accent = "teal"
+
+[project.extra]
+generator = true
+homepage = "https://www.tgdrives.cz/"
+# language selector: one entry per language project
+alternate = [
+  { name = "Česky", link = "https://www.tgdrives.cz/docs/cs/", lang = "cs" },
+  { name = "English", link = "https://www.tgdrives.cz/docs/en/", lang = "en" },
+]
+
+[project.plugins.search]
+
+[project.plugins.glightbox]
+# Zensical ignores touchNavigation, loop, effect, slide_effect, zoomable, draggable, shadow, background
+width = "auto"
+height = "auto"
+manual = false
+skip_classes = ["viewer-skip"]
+auto_caption = false
+caption_position = "bottom"
+
+
+
+[project.plugins.mkdocs-video]
+is_video = true
+video_muted = true
+video_controls = true
+video_loop = true
+video_autoplay = true
+css_style = { width = "100%", height = "auto" }
+
+[project.markdown_extensions]
+pymdownx.tabbed = { alternate_style = true }
+pymdownx.arithmatex = { generic = true }
+md_in_html = {}
+pymdownx.snippets = {
+  base_path = ["docs"],
+}
+pymdownx.highlight = { anchor_linenums = true, line_spans = "__span", pygments_lang_class = true }
+pymdownx.emoji = {
+  emoji_index = "zensical.extensions.emoji.twemoji",
+  emoji_generator = "zensical.extensions.emoji.to_svg",
+}
+pymdownx.inlinehilite = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.critic = { mode = "accept" }
+pymdownx.caret = {}
+pymdownx.tilde = {}
+admonition = {}
+tables = {}
+footnotes = {}
+attr_list = {}
+fenced_code = {}
+"zensical.extensions.preview" = {}
+toc = { permalink = true }
