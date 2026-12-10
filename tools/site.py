@@ -59,6 +59,7 @@ NOINDEX = False                                           # set by build --noind
 SWITCH_A = re.compile(r'<a href="[^"]*" hreflang="([^"]+)" class="md-select__link"')
 ALT_LINK = re.compile(r'\s*<link rel="alternate" href="[^"]*" hreflang="([^"]+)">')
 ASSET_REF = re.compile(r'((?:src|href)=")([^"#?:]+)(["#?])')
+CSS_URL = re.compile(r"""url\(\s*(['"]?)([^'")]+)\1\s*\)""")
 
 
 # ---------------------------------------------------------------- projects
@@ -293,6 +294,23 @@ def dedupe(lang_dir, primary_dir):
         n = ASSET_REF.sub(fix, t)
         if n != t:
             html.write_text(n, encoding="utf-8", errors="surrogateescape")
+    # stylesheets reference fonts and images too: url(../fonts/x.ttf)
+    for css in lang_dir.rglob("*.css"):
+        t = css.read_text(encoding="utf-8", errors="surrogateescape")
+
+        def fix_css(m):
+            ref = m.group(2)
+            if re.match(r"^[a-z]+:|^/|^%%|^#", ref):
+                return m.group(0)
+            path, tail = re.match(r"([^?#]*)(.*)", ref).groups()
+            tgt = (css.parent / path).resolve()
+            if tgt not in removed:
+                return m.group(0)
+            rel = os.path.relpath(primary_dir.resolve() / tgt.relative_to(root), css.parent.resolve())
+            return f"url({m.group(1)}{Path(rel).as_posix()}{tail}{m.group(1)})"
+        n = CSS_URL.sub(fix_css, t)
+        if n != t:
+            css.write_text(n, encoding="utf-8", errors="surrogateescape")
     return len(removed)
 
 
