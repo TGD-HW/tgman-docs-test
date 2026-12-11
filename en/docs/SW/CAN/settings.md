@@ -83,7 +83,7 @@ To send a message, type `1` in the `CAN_Transmit_Control` registry. Before sendi
         <td bgcolor="#F2F2F2" style="color: black;">Receipt control register.</td>
     </tr>
     <tr>
-        <td bgcolor="#F2F2F2" style="color: black;">CAN_Recieve_Buffx_ID</td>
+        <td bgcolor="#F2F2F2" style="color: black;">CAN_Receive_Buffx_ID</td>
         <td bgcolor="#F2F2F2" style="color: black;">Receive ID for buffer x (x = 1 - 8).</td>
     </tr>
     <tr>
@@ -102,12 +102,12 @@ To send a message, type `1` in the `CAN_Transmit_Control` registry. Before sendi
 
 There are 8 buffers for receiving messages.
 Not all messages from CAN are received, but only those to which the buffers are set.
-`CAN_Recieve_Buff0_ID` (or another selected buffer) is set to the required ID.
+`CAN_Receive_Buff0_ID` (or another selected buffer) is set to the required ID.
 A message with the corresponding ID is loaded into this buffer.
 Subsequently, writing `0x1000` to the `CAN_Receive_Control` registry resets the message reception and accepts the `CAN_Receive_Buffx_ID` changes.
 After the system processes the message, the `CAN_Receive_Control` registry value must be set to `0`.
 After receiving the message, the bit for the specific buffer is set in the `CAN_Status` register.
-To acknowledge receipt of the message, the corresponding buffer bit (same bit as in `CAN_Status`) is set in the `CAN_Recieve Control` register.
+To acknowledge receipt of the message, the corresponding buffer bit (same bit as in `CAN_Status`) is set in the `CAN_Receive Control` register.
 After processing by the system, the registers must be reset again.
 
 !!! Note "Note"

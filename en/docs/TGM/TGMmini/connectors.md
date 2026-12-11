@@ -73,7 +73,7 @@ ___
 		The outputs can subsequently and unexpectedly switch ON the devices connected to these outputs.
 		To alleviate this problem, a safety relay (like OMRON K8AK-AS1) must be used and properly connected.
 		
-		**TGDrives, s.r.o. is not responsible to any damages and/or injuries caused by wrong 24 V power connection.**
+		**TG Drives, s.r.o. is not responsible to any damages and/or injuries caused by wrong 24 V power connection.**
 		**Only properly qualified personnel are permitted to make the device installation and start up.**
 	
 -   **S1 - CAN bus termination**

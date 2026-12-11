@@ -9,20 +9,20 @@
 | Protection level | IP20 |
 | Ambient operating temperature | -32 ~ +40 °C |
 | **COMMUNICATION** |   |
-| ETHERNET UDP (service) | 100/1000 Mb/s, 1 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
+| ETHERNET UDP (service) | 100/1000 Mb/s, 1 x 8pin Molex CLIK-Mate 1.5 5031490800 |
 | **I/O** |   |
-| 8 DI, 6 DO | 1 x 18pin MOLEX 5031491800 CLIK-MATE 1.5 |
-| 3 DI (TTL), 1 AI, 2 PT1000 | 1 x 12pin MOLEX 5031491200 CLIK-MATE 1.5 |
+| 8 DI, 6 DO | 1 x 18pin Molex CLIK-Mate 1.5 5031491800 |
+| 3 DI (TTL), 1 AI, 2 PT1000 | 1 x 12pin Molex CLIK-Mate 1.5 5031491200 |
 | **FEEDBACK** |   |
-| FB1, FB2, FB3 | 3 x 10pin MOLEX 5031481090 CLIK-MATE 1.5 |
-| FBE | 1 x 12pin MOLEX 5031481290 CLIK-MATE 1.5 |
+| FB1, FB2, FB3 | 3 x 10pin Molex CLIK-Mate 1.5 5031481090 |
+| FBE | 1 x 12pin Molex CLIK-Mate 1.5 5031481290 |
 | **SIGNALING** |   |
 | LED display | Error message, 2x7 LED segment |
 | LED signaling | 1x green (SERVO OK)1x red (SERVO ERROR) |
 | **POWER SUPPLY** |   |
 | DC BUS (+DC, -DC) –on PCB marked as „VCC, GND“ | 8 x Pressfit M5 |
-| Control, STO | 1 x 5pin Molex Micro-Fit 3.0 - 436450500 |
+| Control, STO | 1 x 5pin Molex Micro-fit 3.0 436450500 |
 | **OTHER CONNECTORS** |   |
 | Motor connector | 3 x Pressfit M8 |
-| External thermistor | 1 x 2pin MOLEX Micro-Fit 3.0, 430250200 |
-| Static brake connector | 1 x 4pin MOLEX Micro-Fit 3.0, 430250400 |
+| External thermistor | 1 x 2pin Molex Micro-fit 3.0 430250200 |
+| Static brake connector | 1 x 4pin Molex Micro-fit 3.0 430250400 |

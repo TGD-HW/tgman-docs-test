@@ -1,4 +1,4 @@
-![Profinet logo](../../common/img/ProfinetLogo.png){: style="width:30%;" } 
+![Logo Profinet](../../common/img/ProfinetLogo.png){: style="width:30%;" } 
 
 PROFINET je registrovaná ochranná známka společností PROFIBUS a PROFINET International (PI).
 

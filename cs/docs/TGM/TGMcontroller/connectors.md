@@ -3,7 +3,7 @@ ___
 ### Strana komunikace/ethernet/ethercat
 ___
 
-![TGMcontroller power side](img/PWRside.png){: style="width:60%;" }
+![TGMcontroller – strana s napájením](img/PWRside.png){: style="width:60%;" }
 
 
 <div class="grid cards" markdown>
@@ -15,7 +15,7 @@ ___
 	
 	![1941040000](../../common/img/1941040000.webp){: style="width:60%;" }   
 	
-	![1941040000_1](../../common/img/1941040000_1.webp){: style="width:60%;" }	
+	![1941040000 – pohled 2](../../common/img/1941040000_1.webp){: style="width:60%;" }	
 
 -    Weidmüller BCZ 3.81/05/180F SN OR BX
 
@@ -26,7 +26,7 @@ ___
 -   **X11 - TGMotion systémový konektor**
 
     ---
-	![X11 service RJ45](../../common/img/RJ45_X11_service.png){: style="width:60%;" }
+	![X11 servisní RJ45](../../common/img/RJ45_X11_service.png){: style="width:60%;" }
 
 -   RJ45
 
@@ -57,7 +57,7 @@ ___
 -   **X13 - EtherCAT master**
 
     ---
-	![X13 ECAT master RJ45](../../common/img/RJ45_X13_master.png){: style="width:60%;" }
+	![X13 EtherCAT master RJ45](../../common/img/RJ45_X13_master.png){: style="width:60%;" }
 
 -   RJ45
 
@@ -77,7 +77,7 @@ ___
 ### Strana CAN/IO/SD
 ___
 
-![TGMcontroller IO/CAN/SD side](img/IOside.png){: style="width:80%;" }
+![TGMcontroller – strana s konektory IO/CAN/SD](img/IOside.png){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
@@ -86,13 +86,13 @@ ___
     ---
 	Pohled zezadu (strana kabelu)   
 	
-	![ENET/ECAT/LogicPWR connectors](../../common/img/1277370000.svg){: style="width:100%;" }
+	![Konektory ENET/ECAT/LogicPWR](../../common/img/1277370000.svg){: style="width:100%;" }
 	3D pohled zezadu   
 	
-	![ENET/ECAT/LogicPWR connectors](../../common/img/1277370000_1.svg){: style="width:100%;" }
+	![Konektory ENET/ECAT/LogicPWR](../../common/img/1277370000_1.svg){: style="width:100%;" }
 	Pohled zepředu (strana TGZ)   
 	
-	![ENET/ECAT/LogicPWR connectors](../../common/img/1277370000_2.svg){: style="width:100%;" }
+	![Konektory ENET/ECAT/LogicPWR](../../common/img/1277370000_2.svg){: style="width:100%;" }
 
 -    Weidmüller BCZ 3.81/22/180 SN OR BX
 
@@ -107,7 +107,7 @@ ___
 -   **X9 - MicroSD karta**
 
     ---
-![uSD card connector](../../common/img/uSD.png){: style="width:60%;" }
+![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:60%;" }
 
 -    Použijte microSD kartu průmyslové specifikace. Karta je součástí dodávky servozesilovače TGZ.
 
@@ -115,13 +115,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu)   
-	![CAN connector](../../common/img/1277270000.svg){: style="width:25%;" }
+	![Konektor CAN](../../common/img/1277270000.svg){: style="width:25%;" }
 	
 	3D pohled zezadu   
-	![CAN connector](../../common/img/1277270000_1.svg){: style="width:45%;" }
+	![Konektor CAN](../../common/img/1277270000_1.svg){: style="width:45%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![CAN connector](../../common/img/1277270000_2.svg){: style="width:35%;" }
+	![Konektor CAN](../../common/img/1277270000_2.svg){: style="width:35%;" }
 
 -    Weidmüller BCZ 3.81/04/180 SN OR BX
 
@@ -157,7 +157,7 @@ ___
 ### Strana feedback
 ___
 
-![TGMcontroller feedback side](img/FBside.png){: style="width:60%;" }
+![TGMcontroller – strana s konektory zpětné vazby](img/FBside.png){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -165,13 +165,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu) 	
-	![FBE connector](../../common/img/1277320000.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000.svg){: style="width:60%;" }
 	
 	3D pohled zezadu   
-	![FBE connector](../../common/img/1277320000_1.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000_1.svg){: style="width:60%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FBE connector](../../common/img/1277320000_2.svg){: style="width:60%;" }	
+	![Konektor FBE](../../common/img/1277320000_2.svg){: style="width:60%;" }	
 
 -    Weidmüller BCZ 3.81/12/180 SN OR BX
 
@@ -184,13 +184,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB1 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB1 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB1 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller BCZ 3.81/08/180 SN OR BX
 
@@ -207,13 +207,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB2 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB2 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB2 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller BCZ 3.81/08/180 SN OR BX
 

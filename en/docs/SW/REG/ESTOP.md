@@ -17,7 +17,7 @@ Emergency stop function is available in `position` and `speed` modes: `2,3,6,7`
 | Drive | 3 | 21 | read-write |
 | Drive | 4 | 21 | read-write |
 
-mergency deceleration ramp deg/s, 1 up to 3600000 deg/s
+Emergency deceleration ramp deg/s, 1 up to 3600000 deg/s
 	
 ###D-ErrorMaskEmerDec
 

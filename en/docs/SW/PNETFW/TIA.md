@@ -278,7 +278,7 @@ After that, the steps to create a project will be the same as above, only use th
 
 The TGZ servo drive now supports startup modes Advanced and Legacy.
 The Legacy mode is used for S7-300 or S7-400.
-The modified GSDML files (PNIO version 2.4) are available at the [TGDrives website](https://www.tgdrives.cz/ke-stazeni/digitalni-servozesilovace-ke-stazeni/#c425).
+The modified GSDML files (PNIO version 2.4) are available at the [TG Drives website](https://www.tgdrives.cz/downloads).
 There are also GSDML files of version V2.2 for use in older software packages.
 
 ## Speed Mode Using Standard Telegram 3

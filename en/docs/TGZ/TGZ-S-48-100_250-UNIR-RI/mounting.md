@@ -3,17 +3,17 @@ The L-profile allows variable mounting of the servoamplifier in the control cabi
 Below are the dimensions and position of the individual mounting elements.   
 
 Top view
-![TGZ-S-48-100/250 Mounting](img/mounting1.png){: style="width:70%;" }   
+![TGZ-S-48-100/250-UNIR-RI Mounting](img/mounting1.png){: style="width:70%;" }   
 
 Bottom view
-![TGZ-S-48-100/250 Mounting](img/mounting2.webp){: style="width:70%;" }
+![TGZ-S-48-100/250-UNIR-RI Mounting](img/mounting2.webp){: style="width:70%;" }
 
 !!! warning "Important"
 	The screws (6 x M4 - marked in red) for mounting the heat sink must not be longer than 7 mm, otherwise there is a risk of mechanical damage to the servo amplifier.
    
 Detailed view of the TGZ-S-48-100/250 and TGZ-S-48-100/300 servo amplifiers:
-![TGZ-S-48-100/250 Mounting](img/mounting3.png){: style="width:70%;" }
-![TGZ-S-48-100/250 Mounting](img/mounting4.png){: style="width:70%;" }
+![TGZ-S-48-100/250-UNIR-RI Mounting](img/mounting3.png){: style="width:70%;" }
+![TGZ-S-48-100/250-UNIR-RI Mounting](img/mounting4.png){: style="width:70%;" }
 
 
 ##Mounting procedure

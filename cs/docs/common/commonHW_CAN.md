@@ -1,7 +1,7 @@
 ##Základní popis {#commonCAN}
 Servozesilovač TGZ obsahuje ve standardním provedení (UNI) na konektoru **X10** obvody plnohodnotné galvanicky oddělené sběrnice CAN s vnitřním odděleným napájením.
 Sběrnice je díky izolaci odolnější.
-Je možné propojit CANGND (pin 3) s dalším zařízeními na sběrnici a tak mezi mezi nimi udržet stejný potenciál (doporučeno).
+Je možné propojit CANGND (pin 3) s dalším zařízeními na sběrnici a tak mezi nimi udržet stejný potenciál (doporučeno).
 Zařízení neobsahuje žádný interní terminační rezistor.
 V případě potřeby terminovat linku je nutné použít rezistor externí. 
 Jeden z možných způsobů je nalisování rezistoru 120R velikosti 0207 do společné dutinky na pinech CANH, resp. CANL (1 a 2).

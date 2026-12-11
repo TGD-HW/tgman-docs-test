@@ -194,13 +194,13 @@ draft_docs = """
 extra_javascript = [
   "javascripts/viewer-init.js",
   "javascripts/mathjax.js",
-  "https://cdn.jsdelivr.net/npm/mathjax@latest/es5/tex-mml-chtml.js",
-  "https://cdn.jsdelivr.net/npm/viewerjs@latest/dist/viewer.min.js",
+  "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js",
+  "https://cdn.jsdelivr.net/npm/viewerjs@1.15.2/dist/viewer.min.js",
   "javascripts/i18n-switch.js",
 ]
 extra_css = [
   "stylesheets/extra.css",
-  "https://cdn.jsdelivr.net/npm/viewerjs@latest/dist/viewer.min.css",
+  "https://cdn.jsdelivr.net/npm/viewerjs@1.15.2/dist/viewer.min.css",
   "stylesheets/viewer-style.css",
 ]
 nav = [
@@ -671,7 +671,7 @@ nav = [
         "Řízení a regulace" = [
           { "Regulační struktura" = "SW/REG/TGZstructure.md" },
           { "Nastavení parametrů" = "SW/REG/MotorSettings.md" },
-          { "Profile generator" = "SW/REG/PG.md" },
+          { "Generátor profilu" = "SW/REG/PG.md" },
           { "Další funkce" = "SW/REG/AuxFunc.md" },
           { "Nouzové zabrždění" = "SW/REG/ESTOP.md" },
         ],
@@ -851,6 +851,7 @@ favicon = "common/img/TGsymbol.svg"
 features = [
   "navigation.instant.preview",
   "navigation.tracking",
+  "navigation.prune",
   "navigation.tabs",
   "navigation.path",
   "navigation.top",
@@ -877,7 +878,7 @@ accent = "teal"
 
 [project.extra]
 generator = true
-homepage = "https://www.tgdrives.cz/"
+homepage = "https://www.tgdrives.cz/cs"
 # language selector: one entry per language project
 alternate = [
   { name = "Česky", link = "https://www.tgdrives.cz/docs/cs/", lang = "cs" },

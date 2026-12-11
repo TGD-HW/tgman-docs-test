@@ -4,7 +4,7 @@
 ![TGZ-S-48-100/250-UNI-RI IO](img/IOside.webp){: style="width:70%;" }
 
 ##Block diagram with connection of main interfaces
-![TGZ-S-48-100/250RI connectors](img/blokDiagram.png){: style="width:70%;" }
+![TGZ-S-48-100/250-UNI-RI connectors](img/blokDiagram.png){: style="width:70%;" }
 
 !!! note "Note"
 	The external temperature sensor PT1000 is used to measure the motor temperature.
@@ -64,16 +64,16 @@ ___
 ### View of the ENET/ECAT side
 ___
 
-![TGZ-S-48-100/250 ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-100_250RI_enetCon.webp){: style="width:80%;" }
+![TGZ-S-48-100/250-UNI-RI ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-100_250RI_enetCon.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
 -   **X11 - Feedback 3 - RS422**
 
     ---
-    ![Molex ClikMate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     --8<-- "common/X11_FB3_10pin_ClikMate.md"
 	
@@ -83,27 +83,27 @@ ___
 -   **X12 - Ethernet UDP - service**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
 -   **X13 - EtherCAT 2 - Fieldbus out**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
 -   **X14 - EtherCAT 1 - Fieldbus in**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
@@ -123,7 +123,7 @@ ___
     ---
 	![DITTL + AIN + PT1000](../../common/img/5031491200.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
 	---
 
@@ -139,7 +139,7 @@ ___
     ---
 	![ENET/ECAT/LogicPWR connectors](../../common/img/5031491800.svg){: style="width:100%;" }
 
--    Molex ClikMate 5031491800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031491800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
 	---
 
@@ -165,7 +165,7 @@ ___
 	
 	![CAN connector](../../common/img/5031490800.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     ---
 
@@ -210,7 +210,7 @@ ___
 	
 	![FBE connector](../../common/img/5031491200.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
 	---
 
@@ -224,7 +224,7 @@ ___
 	
 	![FB1 connector](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     ---
 
@@ -243,7 +243,7 @@ ___
 	
 	![FB2 connector](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^3]
 
     ---
 
@@ -329,17 +329,17 @@ ___
 	
 	PCB connector top view:
 	
-	![Molex Micro-Fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires](../../common/img/436450500_1.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500 w wires](../../common/img/436450500_1.webp){: style="width:90%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires back](../../common/img/436450500_2.webp){: style="width:90%;" }	
+	![Molex Micro-fit 3.0 436450500 w wires back](../../common/img/436450500_2.webp){: style="width:90%;" }	
 
--    Molex Micro-Fit 3.0 - 436450500. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 436450500. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -365,13 +365,13 @@ ___
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 430250400. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 430250400. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -399,13 +399,13 @@ ___
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 430250400. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 430250400. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -435,7 +435,7 @@ ___
 
 	![External thermistor counterpart wires](../../common/img/436450200_2.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 436500215. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 436500215. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -451,8 +451,8 @@ ___
 
 </div>
 
-[^3]: When crimping and connecting the Molex Clik-Mate connectors, follow the [Molex Clik-Mate Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) and use the recommended crimping tool [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400)
-[^4]: When crimping and connecting the Molex Micro-Fit connectors, follow the [Molex Micro-Fit Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf) and use the recommended crimping tool [638190000](https://www.molex.com/en-us/products/part-detail/638190000).
+[^3]: When crimping and connecting the Molex CLIK-Mate connectors, follow the [Molex CLIK-Mate Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) and use the recommended crimping tool [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400)
+[^4]: When crimping and connecting the Molex Micro-fit connectors, follow the [Molex Micro-fit Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf) and use the recommended crimping tool [638190000](https://www.molex.com/en-us/products/part-detail/638190000).
 [^5]: Default supplied DCbus wires length is 1 m.
 
 ###Procedure for changing feedback type of FB1 and FB2
@@ -463,5 +463,5 @@ If it is necessary to use a different type of feedback than Hiperface DSL, it is
 Other usable standards are EnDat 2.2, SSI, BISS or Incremental encoder.
 The feedback function also depends on the uploaded firmware.
 
-![TGZ-S-48-50/100RI DSL resistors](img/DSL0R.png){: style="width:70%;" }   
+![TGZ-S-48-100/250-UNI-RI DSL resistors](img/DSL0R.png){: style="width:70%;" }   
 

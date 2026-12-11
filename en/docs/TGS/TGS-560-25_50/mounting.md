@@ -2,7 +2,7 @@
 The L-profile allows variable mounting of the power supply in the control cabinet or directly on the machine.
 Below are the dimensions and position of the individual mounting elements of the TGS module:
 
-![TGS-560-25 Mounting Front](img/mounting.webp){: style="width:100%;" }
+![TGS-560-25/50 Mounting Front](img/mounting.webp){: style="width:100%;" }
 
 --8<-- "common/mechMounting.md"
 

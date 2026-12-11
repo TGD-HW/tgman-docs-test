@@ -19,8 +19,8 @@
 | LED signalizace | 1x zelená (SERVO OK)  1x červená (SERVO ERROR) |
 | **OSTATNÍ KONEKTORY** |   |
 | Napájení výkonové části | 2 x Erni šroubovací svorky M5 PRESSFIT |
-| Napájení řídicí části | 1 x 5pin MOLEX micro-lock, 505570-0501 |
+| Napájení řídicí části | 1 x 5pin Molex Micro-lock 5055700501 |
 | Motorový konektor | 3 x Erni šroubovací svorky M5 PRESSFIT  |
-| Brzdový konektor | 1 x 4pin MOLEX micro-lock, 505570-0501 |
+| Brzdový konektor | 1 x 4pin Molex Micro-lock 5055700401 |
 | Zpětnovazební konektor | 2x 8pin WEIDMÜLLER  B2CF 3.50/08/180 |
 | Externí enkodér | 1x 12pin WEIDMÜLLER  B2CF 3.50/12/180 |

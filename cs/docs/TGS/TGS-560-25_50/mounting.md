@@ -2,7 +2,7 @@
 ## Uchycení
 L-profil umožňuje variabilní montáž napaječe do rozvaděče nebo přímo na stroj. Níže jsou uvedeny rozměry a poloha jednotlivých montážních prvků.
 
-![TGS-320-10/15 Mounting Front](img/mounting.webp){: style="width:100%;" }
+![Montáž TGS-560-25/50 – pohled zepředu](img/mounting.webp){: style="width:100%;" }
 
 --8<-- "common/mechMounting.md"
 

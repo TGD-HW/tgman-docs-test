@@ -1,15 +1,15 @@
 ##3D náhled
-![3D view IO side](img/IOside.webp){: style="width:60%;" }
+![3D pohled – strana I/O](img/IOside.webp){: style="width:60%;" }
 <br>
 <br>
-![3D view FB side](img/MotSide.webp){: style="width:80%;" }
+![3D pohled – strana zpětné vazby](img/MotSide.webp){: style="width:80%;" }
 
 ##Konektory
 ___
 ### Strana silových konektorů
 ___
 
-![PWR connections](../../common/img/TGS-560-25_50_PWRconns.webp){: style="width:70%;" }
+![Připojení napájení](../../common/img/TGS-560-25_50_PWRconns.webp){: style="width:70%;" }
 
 
 <div class="grid cards" markdown>
@@ -20,7 +20,7 @@ ___
 	
 	Pohled na konektor zezadu (strana vodičů)
 	
-	![Mains IN](../../common/img/1930070000.webp){: style="width:70%;" }
+	![Síťový vstup](../../common/img/1930070000.webp){: style="width:70%;" }
 
 -    WEIDMÜLLER BVZ 7.62HP/04/180F
 
@@ -34,7 +34,7 @@ ___
 	
 	Pohled na konektor zezadu (strana vodičů)
 	
-	![DCbus out](../../common/img/1930090000.webp){: style="width:80%;" }
+	![Výstup DC sběrnice](../../common/img/1930090000.webp){: style="width:80%;" }
 
 -    WEIDMÜLLER BVZ 7.62HP/06/180F
 
@@ -49,11 +49,11 @@ ___
 		
 	Pohled na konektor zezadu (strana vodičů)
 	
-	![Brake res.](../../common/img/1095690000.webp){: style="width:60%;" }   
+	![Brzdný rezistor](../../common/img/1095690000.webp){: style="width:60%;" }   
 	
 	Konektor X5 je standardně dodáván včetně propojovacího vodiče v konfiguraci pro použítí interního brzdného odporu.
 	
-	![PWR connector](../../common/img/1095690000jumper.svg){: style="width:60%;" }   
+	![Napájecí konektor](../../common/img/1095690000jumper.svg){: style="width:60%;" }   
 	
 	V případě použití externího brzdného rezistoru je nutné odstranit propojovací vodiče z konektorů X5 a X3 (TERM) a rezistor připojit dle [schématu](schematic.md).	
 
@@ -69,7 +69,7 @@ ___
 ### Strana napájení řízení a kontrolních výstupů
 ___
 
-![Motor/Feedback connectors](../../common/img/TGS-560-25_50_24Vside.webp){: style="width:70%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGS-560-25_50_24Vside.webp){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
@@ -80,11 +80,11 @@ ___
 	
 	![1941040000](../../common/img/1941040000.webp){: style="width:60%;" }   
 	
-	![1941040000_1](../../common/img/1941040000_1.webp){: style="width:60%;" }	
+	![1941040000 – pohled 2](../../common/img/1941040000_1.webp){: style="width:60%;" }	
 	
 	Konektor X3 je standardně dodáván včetně propojovacího vodiče v konfiguraci pro použítí interního brzdného odporu.
 	
-	![1941040000_2](../../common/img/1941040000jumper.svg){: style="width:60%;" }   
+	![1941040000 – pohled 3](../../common/img/1941040000jumper.svg){: style="width:60%;" }   
 	
 	V případě použití externího brzdného rezistoru je nutné odstranit propojovací vodiče z konektorů X3 a X5 a rezistor připojit dle [schématu](schematic.md).		
 
@@ -100,12 +100,12 @@ ___
 		
 	Pohled na konektor zezadu (strana vodičů)
 	
-	![DO](../../common/img/1792970000_1.webp){: style="width:60%;" }
-	![DO1](../../common/img/1792970000_2.webp){: style="width:60%;" }
+	![Digitální výstup](../../common/img/1792970000_1.webp){: style="width:60%;" }
+	![Digitální výstup DO1](../../common/img/1792970000_2.webp){: style="width:60%;" }
 		
 	Pohled na konektor zepředu (z pohledu TGS)
 	
-	![DO2](../../common/img/1792970000_3.webp){: style="width:60%;" }
+	![Digitální výstup DO2](../../common/img/1792970000_3.webp){: style="width:60%;" }
 	
 -    Weidmüller BCZ 3.81/04/180 SN BK BX
 
@@ -119,7 +119,7 @@ ___
 ### Strana LED výstupů a voliče DIP
 ___
 
-![LED&DIP](../../common/img/TGS-560-25_50_DIPside.webp){: style="width:70%;" }
+![LED a DIP přepínač](../../common/img/TGS-560-25_50_DIPside.webp){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
@@ -127,7 +127,7 @@ ___
 
     ---
 	
-	![DIP switch](../../common/img/DS03-254-04BE.webp){: style="width:70%;" }
+	![DIP přepínač](../../common/img/DS03-254-04BE.webp){: style="width:70%;" }
 
 -    DIP switch 4 pozice
 

@@ -97,7 +97,7 @@ Záznam Oscilloscope lze ukončit nastavením registru Control = 0.
 	Jestliže během záznamu Oscilloscope dojde k zaplnění vyhrazené paměti TGM_Oscilloscope, dojde automaticky k zastavení záznamu a registry Control a Status jsou nastaveny na hodnotu 0.
 	
 !!! info "Poznámka"
-	Kompletní výčet všech registrů Oscilloscope včetně popisu viz. Apendix.
+	Kompletní výčet všech registrů Oscilloscope včetně popisu viz kapitola Příloha.
 	
 ###Registry kanálů
 
@@ -145,64 +145,64 @@ Pomocné registry informují o parametrech záznamu utility Oscilloscope.
 **Obecné registry Oscilloscope**
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;název&quot;}"><b>název</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;přístup&quot;}"><b>přístup</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;popis&quot;}"><b>popis</b></td>
+		<td><b>název</b></td>
+		<td><b>přístup</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>popis</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Control&quot;}">Control</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4736" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4736}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4736</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;slouží k ovládání struktury Oscilloscope&yen;u000a0 – neprobíhá záznam nebo zastavení záznamu&yen;u000a>0 – aktivace záznamu Oscilloscope (spouští záznam nebo čekání na Trigger)&quot;}">slouží k ovládání struktury Oscilloscope<br>0 – neprobíhá záznam nebo zastavení záznamu<br>&gt;0 – aktivace záznamu Oscilloscope (spouští záznam nebo čekání na Trigger)</td>
+		<td>Control</td>
+		<td>RW</td>
+		<td sdval="4736" sdnum="1029;0;0">4736</td>
+		<td colspan="2">slouží k ovládání struktury Oscilloscope<br>0 – neprobíhá záznam nebo zastavení záznamu<br>&gt;0 – aktivace záznamu Oscilloscope (spouští záznam nebo čekání na Trigger)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Status&quot;}">Status</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="4740" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4740}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4740</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;stav struktury Oscilloscope 0 – neprobíhá záznam&yen;u000a1 – záznam&yen;u000a2 – čekání na trigger&quot;}">stav struktury Oscilloscope 0 – neprobíhá záznam<br>1 – záznam<br>2 – čekání na trigger</td>
+		<td>Status</td>
+		<td>R</td>
+		<td sdval="4740" sdnum="1029;0;0">4740</td>
+		<td colspan="2">stav struktury Oscilloscope 0 – neprobíhá záznam<br>1 – záznam<br>2 – čekání na trigger</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Periods&quot;}">Number_Periods</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4744" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4744}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4744</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;počet servotiků na jeden vzorek. Určuje počet Cycle_Time, za něž se provede jeden záznam&yen;u000adat Oscilloscope&quot;}">počet servotiků na jeden vzorek. Určuje počet Cycle_Time, za něž se provede jeden záznam<br>dat Oscilloscope</td>
+		<td>Number_Periods</td>
+		<td>RW</td>
+		<td sdval="4744" sdnum="1029;0;0">4744</td>
+		<td colspan="2">počet servotiků na jeden vzorek. Určuje počet Cycle_Time, za něž se provede jeden záznam<br>dat Oscilloscope</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Channels&quot;}">Number_Channels</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4748" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4748}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4748</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;počet zaznamenávaných kanálů&quot;}">počet zaznamenávaných kanálů</td>
+		<td>Number_Channels</td>
+		<td>RW</td>
+		<td sdval="4748" sdnum="1029;0;0">4748</td>
+		<td colspan="2">počet zaznamenávaných kanálů</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Memory_Type_Trigger&quot;}">Memory_Type_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4752" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4752}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4752</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;typ sdílené paměti, v níž se nachází triggerovací registr&quot;}">typ sdílené paměti, v níž se nachází triggerovací registr</td>
+		<td>Memory_Type_Trigger</td>
+		<td>RW</td>
+		<td sdval="4752" sdnum="1029;0;0">4752</td>
+		<td colspan="2">typ sdílené paměti, v níž se nachází triggerovací registr</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset_Trigger&quot;}">Offset_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4756" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4756}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4756</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset triggerovacího registru v paměti dané registrem Memory_Type_Trigger&quot;}">offset triggerovacího registru v paměti dané registrem Memory_Type_Trigger</td>
+		<td>Offset_Trigger</td>
+		<td>RW</td>
+		<td sdval="4756" sdnum="1029;0;0">4756</td>
+		<td colspan="2">offset triggerovacího registru v paměti dané registrem Memory_Type_Trigger</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Mode_Trigger&quot;}">Mode_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4760" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4760}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4760</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;mód triggerovacího algoritmu 0 – triggerování neaktivní&yen;u000a1 – náběžná hrana 2 – sestupná hrana&quot;}">mód triggerovacího algoritmu 0 – triggerování neaktivní<br>1 – náběžná hrana 2 – sestupná hrana</td>
+		<td>Mode_Trigger</td>
+		<td>RW</td>
+		<td sdval="4760" sdnum="1029;0;0">4760</td>
+		<td colspan="2">mód triggerovacího algoritmu 0 – triggerování neaktivní<br>1 – náběžná hrana 2 – sestupná hrana</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Type_Trigger&quot;}">Type_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4764" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4764}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4764</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;datový typ proměné triggerovacího registru&quot;}">datový typ proměné triggerovacího registru</td>
+		<td>Type_Trigger</td>
+		<td>RW</td>
+		<td sdval="4764" sdnum="1029;0;0">4764</td>
+		<td colspan="2">datový typ proměné triggerovacího registru</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Level_Trigger&quot;}">Level_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4768" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4768}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4768</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;hodnota triggerovacího registru, při níž se spustí záznam&quot;}">hodnota triggerovacího registru, při níž se spustí záznam</td>
+		<td>Level_Trigger</td>
+		<td>RW</td>
+		<td sdval="4768" sdnum="1029;0;0">4768</td>
+		<td colspan="2">hodnota triggerovacího registru, při níž se spustí záznam</td>
 	</tr>
 </table>
 
@@ -210,34 +210,34 @@ Pomocné registry informují o parametrech záznamu utility Oscilloscope.
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;název&quot;}"><b>název</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;přístup&quot;}"><b>přístup</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;popis&quot;}"><b>popis</b></td>
+		<td><b>název</b></td>
+		<td><b>přístup</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>popis</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset&quot;}">Offset</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="4776" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4776}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4776</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset zaznamenávaných dat kanálu v paměti TGM_Oscilloscope&quot;}">offset zaznamenávaných dat kanálu v paměti TGM_Oscilloscope</td>
+		<td>Offset</td>
+		<td>R</td>
+		<td sdval="4776" sdnum="1029;0;0">4776</td>
+		<td colspan="2">offset zaznamenávaných dat kanálu v paměti TGM_Oscilloscope</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Memory_Type_Value&quot;}">Memory_Type_Value</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4780" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4780}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4780</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;typ sdílené paměti, v níž se nachází zaznamenávaný registr 0 – TGM_System&yen;u000a1 – TGM_Data&yen;u000a2 – TGM_Cam_Profile&yen;u000a3 – TGM_Oscilloscope&yen;u000a4 – TGM_Servo&yen;u000a5 – TGM_Dio&yen;u000a6 – TGM_Interpolator&yen;u000a7 – InterpolatorWriteMemory&yen;u000a8 – InterpolatorReadMemory&yen;u000a9 – TGM_ODS&yen;u000a10 – TGM_CNCEX&yen;u000a11 – TGM_GCODE&quot;}">typ sdílené paměti, v níž se nachází zaznamenávaný registr 0 – TGM_System<br>1 – TGM_Data<br>2 – TGM_Cam_Profile<br>3 – TGM_Oscilloscope<br>4 – TGM_Servo<br>5 – TGM_Dio<br>6 – TGM_Interpolator<br>7 – InterpolatorWriteMemory<br>8 – InterpolatorReadMemory<br>9 – TGM_ODS<br>10 – TGM_CNCEX<br>11 – TGM_GCODE</td>
+		<td>Memory_Type_Value</td>
+		<td>RW</td>
+		<td sdval="4780" sdnum="1029;0;0">4780</td>
+		<td colspan="2">typ sdílené paměti, v níž se nachází zaznamenávaný registr 0 – TGM_System<br>1 – TGM_Data<br>2 – TGM_Cam_Profile<br>3 – TGM_Oscilloscope<br>4 – TGM_Servo<br>5 – TGM_Dio<br>6 – TGM_Interpolator<br>7 – InterpolatorWriteMemory<br>8 – InterpolatorReadMemory<br>9 – TGM_ODS<br>10 – TGM_CNCEX<br>11 – TGM_GCODE</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset_Value&quot;}">Offset_Value</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4784" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4784}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4784</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset zaznamenávaného registru v paměti dané hodnotou Memory_Type_Value&quot;}">offset zaznamenávaného registru v paměti dané hodnotou Memory_Type_Value</td>
+		<td>Offset_Value</td>
+		<td>RW</td>
+		<td sdval="4784" sdnum="1029;0;0">4784</td>
+		<td colspan="2">offset zaznamenávaného registru v paměti dané hodnotou Memory_Type_Value</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Type_Value&quot;}">Type_Value</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4788" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4788}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4788</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;datový typ zaznamenávaného registru 0–3 – integer 32 bitů&yen;u000a4–7 – integer 64 bitů&yen;u000a8 – double (číslo v plovoucí řádové čárce o velikosti 64 bitů) 9 – float (číslo v plovoucí řádové čárce o velikosti 32 bitů)&quot;}">datový typ zaznamenávaného registru 0–3 – integer 32 bitů<br>4–7 – integer 64 bitů<br>8 – double (číslo v plovoucí řádové čárce o velikosti 64 bitů) 9 – float (číslo v plovoucí řádové čárce o velikosti 32 bitů)</td>
+		<td>Type_Value</td>
+		<td>RW</td>
+		<td sdval="4788" sdnum="1029;0;0">4788</td>
+		<td colspan="2">datový typ zaznamenávaného registru 0–3 – integer 32 bitů<br>4–7 – integer 64 bitů<br>8 – double (číslo v plovoucí řádové čárce o velikosti 64 bitů) 9 – float (číslo v plovoucí řádové čárce o velikosti 32 bitů)</td>
 	</tr>
 </table>
 
@@ -245,29 +245,29 @@ Pomocné registry informují o parametrech záznamu utility Oscilloscope.
 
 <table>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;název&quot;}"><b>název</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;popis&quot;}"><b>popis</b></td>
+		<td colspan="2"><b>název</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>popis</b></td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;CHANNEL_01&quot;}">CHANNEL_01</td>
-		<td sdval="4792" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4792}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4792</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;registry náležející kanálu 01&quot;}">registry náležející kanálu 01</td>
+		<td colspan="2">CHANNEL_01</td>
+		<td sdval="4792" sdnum="1029;0;0">4792</td>
+		<td colspan="2">registry náležející kanálu 01</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;CHANNEL_02&quot;}">CHANNEL_02</td>
-		<td sdval="4808" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4808}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4808</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;registry náležející kanálu 02&quot;}">registry náležející kanálu 02</td>
+		<td colspan="2">CHANNEL_02</td>
+		<td sdval="4808" sdnum="1029;0;0">4808</td>
+		<td colspan="2">registry náležející kanálu 02</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;׀&quot;}">׀</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;׀&quot;}">׀</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;׀&quot;}">׀</td>
+		<td colspan="2">׀</td>
+		<td>׀</td>
+		<td colspan="2">׀</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;CHANNEL_31&quot;}">CHANNEL_31</td>
-		<td sdval="5272" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5272}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5272</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;registry náležející kanálu 31&quot;}">registry náležející kanálu 31</td>
+		<td colspan="2">CHANNEL_31</td>
+		<td sdval="5272" sdnum="1029;0;0">5272</td>
+		<td colspan="2">registry náležející kanálu 31</td>
 	</tr>
 </table>
 
@@ -275,27 +275,27 @@ Pomocné registry informují o parametrech záznamu utility Oscilloscope.
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;název&quot;}"><b>název</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;přístup&quot;}"><b>přístup</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;popis&quot;}"><b>popis</b></td>
+		<td><b>název</b></td>
+		<td><b>přístup</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>popis</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Samples&quot;}">Number_Samples</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="5288" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5288}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5288</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;počet vzorků k dispozici&quot;}">počet vzorků k dispozici</td>
+		<td>Number_Samples</td>
+		<td>R</td>
+		<td sdval="5288" sdnum="1029;0;0">5288</td>
+		<td colspan="2">počet vzorků k dispozici</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Actual_Samples&quot;}">Actual_Samples</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="5292" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5292}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5292</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;aktuální počet zaznamenaných vzorků&quot;}">aktuální počet zaznamenaných vzorků</td>
+		<td>Actual_Samples</td>
+		<td>R</td>
+		<td sdval="5292" sdnum="1029;0;0">5292</td>
+		<td colspan="2">aktuální počet zaznamenaných vzorků</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Sample_Time&quot;}">Sample_Time</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="5296" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5296}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5296</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;časový interval vzorkování (Sample_Time = Cycle_Time × Number_Periods) [μs]&quot;}">časový interval vzorkování (Sample_Time = Cycle_Time × Number_Periods) [μs]</td>
+		<td>Sample_Time</td>
+		<td>R</td>
+		<td sdval="5296" sdnum="1029;0;0">5296</td>
+		<td colspan="2">časový interval vzorkování (Sample_Time = Cycle_Time × Number_Periods) [μs]</td>
 	</tr>
 </table>

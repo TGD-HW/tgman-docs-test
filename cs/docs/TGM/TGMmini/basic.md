@@ -1,12 +1,12 @@
 ##Stručný popis
 <br>
 
-![Basic view](img/3Dview.png){: style="width:35%;" }
+![Základní pohled](img/3Dview.png){: style="width:35%;" }
 
 <br>
 
 **TGMmini** je plnohodnotný počítač s dvoujádrovým procesorem ARM. 
-Obě jádra procesoru jsou využita pro operační sytém Linux (distribuce Debian 10 s real-time rozšířením Xenomai) s grafickou nadstavbou Xfce. 
+Obě jádra procesoru jsou využita pro operační systém Linux (distribuce Debian 10 s real-time rozšířením Xenomai) s grafickou nadstavbou Xfce. 
 Řídicí systém **TG&nbsp;Motion**, umožňující řízení servopohonů a I/O jednotek přes sběrnici EtherCAT, běží z části v real-time prostředí Linuxu a z části v samostatném procesoru s hardwarovým EtherCAT akcelerátorem (vše implementováno v FPGA). 
 Ovládání **TG&nbsp;Motion** se provádí z linuxového prostředí, na všechny potřebné operace jsou k dispozici knihovny, jejichž API rozhraní je totožné s knihovnami DLL pro systém Windows na PC. 
 Uživatelské virtuální PLC programy lze psát a vyvíjet na PC, zdrojový text se pouze přeloží kompilátorem pro procesor ARM a vytvořený binární soubor se přenese na **TGMmini**, kde se spustí. 

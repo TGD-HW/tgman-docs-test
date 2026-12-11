@@ -15,7 +15,7 @@ Possible states of the LED indicators and their meaning, as well as error signal
 
 **Error / fault indication**
 
-| Chybový kód | Popis |
+| Error code | Description |
 |---|---|
 | F.1 | axis 1 error |
 | F.2 | axis 2 error |
@@ -39,7 +39,7 @@ Possible servo amplifier states are indicated by the **Ready** and **Error** LED
 
 
 If the servo amplifier is loaded with suitable firmware with EtherCAT bus support, the bus status is indicated by the **ECAT RUN** LED.
-A detailed description of the individual EtherCAT states can be found in the documentation [EtherCAT Indicator and Labeling - ETG.1300 S](https://www.ethercat.org/memberarea/download/ETG1300_V1i1i1_S_R_IndicatorLabelingSpecification.pdf).
+A detailed description of the individual EtherCAT states can be found in the documentation [EtherCAT Indicator and Labeling - ETG.1300 S](https://www.ethercat.org/memberarea/download/ETG1300_V1i1i1_S_R_IndicatorLabelingSpecification.pdf) (ETG members only).
 
 | Indicator States | Device State       | Description                           |
 |------------------|--------------------|---------------------------------------|

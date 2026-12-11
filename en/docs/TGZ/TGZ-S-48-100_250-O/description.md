@@ -9,7 +9,7 @@ ___
 ### EtherNET/EtherCAT side view
 ___
 
-![TGZ-S-48-100/250-O1 ENET/Fieldbus side](../../common/img/TGZ-S-48-100_250-O_enetCon.webp){: style="width:70%;" }
+![TGZ-S-48-100/250-UNI-O1 ENET/Fieldbus side](../../common/img/TGZ-S-48-100_250-O_enetCon.webp){: style="width:70%;" }
 
 ___
 ### View of the CAN/IO/SD Side

@@ -14,7 +14,7 @@ S okolím může PC komunikovat z Windows aplikací prostřednictvím PROFINETu,
 	
 ##PC – počítač
 
-Společnost TG Drives dodává ucelené systémy s průmyslovým PC jako řídící jednotkou.
+Společnost TG Drives dodává ucelené systémy s průmyslovým PC jako řídicí jednotkou.
 Hardwarové požadavky na PC jsou nejvíce dány operačním systémem.
 Systém TG Motion spolupracuje s OS Windows.   
 
@@ -29,7 +29,7 @@ Podporované OS:
 Mezi vyžadovaná rozhraní patří USB2 nebo USB3 a síťová karta pro připojení k EtherCAT.
 Výčet podporovaných síťových karet je uveden v následující tabulce.
 
-| Výrobce | Driver   | Popis                                                      | Obchodní označení                              | Slot   | Test  | Podpora |
+| Výrobce | Ovladač  | Popis                                                      | Obchodní označení                              | Slot   | Test  | Podpora |
 |---------|----------|------------------------------------------------------------|-------------------------------------------------|--------|-------|---------|
 | Intel   | Rt8255x  | 82557/8/9/0/1 Intel PRO/100 S Server Adapter (82550EY)    |                                                 | PCI    | ano   | ano     |
 | Intel   | Rt8255x | 82559 ER (8255xER/IT) Intel Fast Ethernet                           |                                                 | PCI    | ne    | ano     |
@@ -67,8 +67,8 @@ Může načítat data analogových i digitálních vstupů a nastavovat analogov
 
 | Výrobce | Popis | Test | Podpora |
 |---|---|---|---|
-| TG Drives | DIO Module (old) | ano | ano |
-| TG Drives | DIO Module | ano | ano |
+| TG Drives | DIO modul (starý) | ano | ano |
+| TG Drives | DIO modul | ano | ano |
 | TG Drives | Tenzometer (old) | ano | ano |
 | TG Drives | Tenzometer | ano | ano |
 | B&R | X20BC00G3 – Coupler | ano | ano |

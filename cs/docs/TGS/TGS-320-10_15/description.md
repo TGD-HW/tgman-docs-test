@@ -4,17 +4,17 @@
 ## Konektory
 -->
 ##3D náhled
-![3D view IO side](img/IOside.svg){: style="width:70%;" }
+![3D pohled – strana I/O](img/IOside.svg){: style="width:70%;" }
 <br>
 <br>
-![3D view FB side](img/MotSide.svg){: style="width:70%;" }
+![3D pohled – strana zpětné vazby](img/MotSide.svg){: style="width:70%;" }
 
 ##Konektory
 ___
 ### Strana AC IN
 ___
 
-![AC IN connector](../../common/img/TGS-320-10_15_ACside.png){: style="width:70%;" }
+![Konektor vstupu AC](../../common/img/TGS-320-10_15_ACside.png){: style="width:70%;" }
 
 
 <div class="grid cards" markdown>
@@ -23,7 +23,7 @@ ___
 
     ---
 	
-	![PWR connector](../../common/img/1778078.svg){: style="width:60%;" }
+	![Napájecí konektor](../../common/img/1778078.svg){: style="width:60%;" }
 
 -    Phoenix PC 5/ 3-STCL1-7,62
 
@@ -38,15 +38,15 @@ ___
 ___
 
 
-![LEDs](../../common/img/TGS-320-10_15_LEDSide.png){: style="width:70%;" }
+![LED diody](../../common/img/TGS-320-10_15_LEDSide.png){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
--	**status LEDs**
+-	**stavové LED**
 
 	---
 	
-	![status LEDs](img/LEDs.svg){: style="width:100%;" }
+	![Stavové LED](img/LEDs.svg){: style="width:100%;" }
 	
 -	LED diody
 
@@ -63,7 +63,7 @@ ___
 ### Strana výstup DC bus, Ready, Error
 ___
 
-![Motor/Feedback connectors](../../common/img/TGS-320-10_15_DCbusSide.png){: style="width:70%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGS-320-10_15_DCbusSide.png){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
@@ -71,15 +71,15 @@ ___
 
     ---
 	
-	![DCout connector](../../common/img/1778120.svg){: style="width:85%;" }
+	![Konektor výstupu DC](../../common/img/1778120.svg){: style="width:85%;" }
 	
 	Konektor X2 je standardně dodáván včetně propojovacích vodičů v konfiguraci pro použítí s interním brzdným odporem.   
 	
-	![PWR connector](../../common/img/1778120jumper.svg){: style="width:100%;" }   
+	![Napájecí konektor](../../common/img/1778120jumper.svg){: style="width:100%;" }   
 	
 	V případě použití externího brzdného rezistoru je nutné odstranit propojovací vodiče a rezistor připojit dle [schématu](schematic.md).   
 	
-	![DCout connector](../../common/img/TGS-320_Rb.png){: style="width:85%;" }	
+	![Konektor výstupu DC](../../common/img/TGS-320_Rb.png){: style="width:85%;" }	
 
 -    Phoenix PC 5/ 8-STCL1-7,62
 
@@ -91,7 +91,7 @@ ___
 
     ---
 	
-	![DO](../../common/img/1792790000.svg){: style="width:50%;" }
+	![Digitální výstup](../../common/img/1792790000.svg){: style="width:50%;" }
 
 -    Weidmüller BCZ 3.81/04/180 SN BK BX
 

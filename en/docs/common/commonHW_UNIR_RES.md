@@ -6,7 +6,7 @@ This is a non-isolated input intended for connection of a single resolver.
 The servo drive automatically adjusts the resolver excitation voltage within a range of 1 ~ 7.5V<sub>RMS</sub>, as well as the excitation frequency within a range of 2 ~ 20 kHz.
 In the TGZ_GUI configuration software, it is only necessary to correctly configure the highlighted parameters in the **Feedback** group.
 
-![TGZ_GUI Resover settings](img/commonHW_UNIR_RES_GUI1.webp){: style="width:80%;" }   
+![TGZ_GUI Resolver settings](img/commonHW_UNIR_RES_GUI1.webp){: style="width:80%;" }   
 
 --8<-- "common/X16_commonHW_RES_tab.md"
 

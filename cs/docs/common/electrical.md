@@ -27,7 +27,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Zapojte konektory dle schématu zapojení a&nbsp;připojte k&nbsp;zařízení.
 - Šroubem upevněte kabelové oko k&nbsp;základové desce rozvaděče. Kabelové oko musí po dotažení šroubu doléhat na síťku stínění, jen tak je zaručen kvalitní kontakt.
 
-![Shielding connection DC](../../common/img/cableShielding1.png){: style="width:70%;" }
+![Připojení stínění DC](../../common/img/cableShielding1.png){: style="width:70%;" }
 
 ###Postup zapojení motorového kabelu s&nbsp;připojením stínění
 
@@ -36,8 +36,8 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Zapojte konektory dle schématu zapojení a&nbsp;připojte k&nbsp;zařízení.
 - Šroubem upevněte kabelové oko k&nbsp;základové desce. Kabelové oko musí po dotažení šroubu doléhat na síťku stínění, jen tak je zaručen kvalitní kontakt.
 
-![Shielding connection motor 1](../../common/img/cableShielding2.png){: style="width:50%;" }
-![Shielding connection motor 2](../../common/img/cableShielding3.png){: style="width:70%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/cableShielding2.png){: style="width:50%;" }
+![Připojení stínění motorového kabelu 2](../../common/img/cableShielding3.png){: style="width:70%;" }
 
 ###Technologie stínění
 
@@ -45,7 +45,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -63,4 +63,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

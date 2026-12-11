@@ -1,1 +1,1 @@
-![Example schematic](img/schematic.png){: style="width:100%;" }
+![Schéma zapojení TGZpMotion](img/schematic.png){: style="width:100%;" }

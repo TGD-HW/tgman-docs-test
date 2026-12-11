@@ -94,7 +94,7 @@ Below you can find and example of parameters and settings for TGZ amplifier inte
 - `F-SSI_number_message_bits` – number of bits of the whole message. In case of Biss-C without start bit.
 - `F-SSI_first_position_MSB_BitNumber` – bit number of the first bit containing position. Start bit is not count (not included).
 - `F-SSI_FreqDivisor` – divisor of the communication frequency.  Calculation F = 75Mhz / F-SSI_FreqDivisor
-- `F-SSI_MinComCLKPeriod` – minimal period of position questioning. It is present in numbers of clock periodes. It is parameter for sensors which are not able reach maximal (possible) frequency.
+- `F-SSI_MinComCLKPeriod` – minimal period of position questioning. It is present in numbers of clock periods. It is parameter for sensors which are not able reach maximal (possible) frequency.
 - `F-SSI_FirstBitDataPart0` – bit number of the first bit of optional Data part of telegram 0.  Start bit is not count (not included).
 - `F-SSI_NumBitsDataPart0` – length of optional DATA part 0.
 - `F-SSI_FirstBitDataPart1` – bit number of the first bit in optional DATA part of telegram 1. Start bit is not count (not included).

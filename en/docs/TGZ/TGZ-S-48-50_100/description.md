@@ -9,7 +9,7 @@ ___
 ### View of the ENET/ECAT side
 ___
 
-![TGZ-S-48-50/100 ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-50_100_enetCon.png){: style="width:60%;" }
+![TGZ-S-48-50/100-UNI ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-50_100_enetCon.png){: style="width:60%;" }
 
 
 <div class="grid cards" markdown>
@@ -17,9 +17,9 @@ ___
 -   **X1 - Control supply voltage**
 
     ---
-	![Molex Microlock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
+	![Molex Micro-lock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
 
--    Molex Microlock 5055700501
+-    Molex Micro-lock 5055700501
 
 	---
 
@@ -228,7 +228,7 @@ ___
 
 		For additional information on using the motor brake with the TGZ servo drive, see the [Standard Brake](../../common/commonHW_StandardBrake.md#StandardBrakeDesc) section.
 
--    Molex Micro-lock 505570-0401
+-    Molex Micro-lock 5055700401
 
     ---
 

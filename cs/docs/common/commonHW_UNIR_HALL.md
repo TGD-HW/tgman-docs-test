@@ -12,7 +12,7 @@ Pokud je snímač odpojen, nebo jeho výstup neaktivní, objeví se na vstupu na
 
 ##Příklad zapojení {#common_UNIR_HALL_schematic}
 Příkad zapojení v sekci "Příklad zapojení" u každého odpovídajícího zařízeni TGZ, které tuto funkci podporuje.
-![HallExample1](img/UNIR_HALL_example1.webp){: style="width:40%;" }
+![Příklad zapojení Hallových sond](img/UNIR_HALL_example1.webp){: style="width:40%;" }
 
 !!! warning "Firmware"
 	Ujistěte se, že pro zvolený typ zpětné vazby používáte správný firmware.

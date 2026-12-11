@@ -1,6 +1,6 @@
 #**Elektrická instalace**
 ##Instalace zařízení
-![Shielding connection of the DCbus](../../common/img/TGZ-S-230_shielding1.webp){: style="width:85%;" }   
+![Připojení stínění DC sběrnice](../../common/img/TGZ-S-230_shielding1.webp){: style="width:85%;" }   
 
 Během elektrické instalace servozesilovače je nutné se řídit bezpečnostními pokyny a dbát na dodržení těchto zásad:
 
@@ -20,7 +20,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 ##Stínění
 ###Postup zapojení motorového kabelu s&nbsp;připojením stínění   
 
-![Shielding connection of the DCbus](../../common/img/TGZ-S-230_shielding2.webp){: style="width:85%;" }
+![Připojení stínění DC sběrnice](../../common/img/TGZ-S-230_shielding2.webp){: style="width:85%;" }
 
 - Odstraňte vhodnou délku vnější izolace motorového kabelu, aby bylo možné pohodlně bez mechanického pnutí připojit konektory do servozesilovače.
 - Vnější oplet motorového kabelu zkraťte a vložte do bužírky.
@@ -33,12 +33,12 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Připojte konektor faston stínění zpětné vazby k připravenému protikusu na krytu servozesilovače.
   Protikus se nachází vedle konektoru zpětné vazby `X6`.
 
-![Shielding connection motor 1](../../common/img/TGZ-S-230_shielding3.webp){: style="width:50%;" }
-![Shielding connection motor 1](../../common/img/TGZ-S-230_shielding4.webp){: style="width:50%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-S-230_shielding3.webp){: style="width:50%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-S-230_shielding4.webp){: style="width:50%;" }
 
 - V případě, že používáte motorové kabely delší než 5 m je výrazně doporučeno použít feritový toroid na fázové vodiče. Ideální je připravit jeden závit (2 průvleky), viz. obrázek.
 
-![Shielding connection motor 1](../../common/img/TGZ-D-320-10_15_shielding4.webp){: style="width:50%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-D-320-10_15_shielding4.webp){: style="width:50%;" }
 
 - V případě použití kabelů delších než 20 m je použití feritového kroužku z pohledu EMC nedostatečné, navíc by se kroužek mohl přehřívat.
   V takovém případě je nezbytné vyměnit feritový kroužek za motorovou tlumivku.
@@ -49,7 +49,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -67,4 +67,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

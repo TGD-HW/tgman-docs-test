@@ -56,17 +56,17 @@ ___
 -   **X1 - Control supply voltage**
 
     ---
-	![Molex Micro-Fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires](../../common/img/436450500_60_125_1.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500 w wires](../../common/img/436450500_60_125_1.webp){: style="width:90%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires back](../../common/img/436450500_60_125_2.webp){: style="width:90%;" }	
+	![Molex Micro-fit 3.0 436450500 w wires back](../../common/img/436450500_60_125_2.webp){: style="width:90%;" }	
 	
--    Molex Micro-Fit 3.0 - 436450500. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 436450500. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -288,13 +288,13 @@ ___
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
 	
--    Molex Micro-Fit 3.0 - 430250400. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 430250400. Recommended crimping contacts [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -308,4 +308,4 @@ ___
 		Select the crimp contacts according to the chosen wire cross-section.
 		
 </div>
-[^4]: When crimping and connecting the Molex Micro-Fit connectors, follow the [Molex Micro-Fit Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf) and use the recommended crimping tool [638190000](https://www.molex.com/en-us/products/part-detail/638190000).
+[^4]: When crimping and connecting the Molex Micro-fit connectors, follow the [Molex Micro-fit Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf) and use the recommended crimping tool [638190000](https://www.molex.com/en-us/products/part-detail/638190000).

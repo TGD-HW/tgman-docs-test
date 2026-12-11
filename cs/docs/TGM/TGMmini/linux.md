@@ -12,7 +12,7 @@ Control Observer, konzole pro zobrazení chybových a uživatelských zpráv, DL
 ##Spuštění TG Motion
 Pro administraci TG Motion slouží program `tgm_control_panel`, který lze spustit přímo z pracovní plochy grafického systému Xfce (desktop).  
  
-![Control panel in Xfce](img/TGMcontrolPanel.png){: style="width:40%;" }
+![Ovládací panel v prostředí Xfce](img/TGMcontrolPanel.png){: style="width:40%;" }
 
 Konfigurace je uložena v souborech `tgm_starter_service.ini` a `tgm_xeno_service.ini`. Pomocí položky `Autostart` lze nastavit automatické spuštění TG Motion po startu TGMmini.   
 Standardně je povoleno vzdálené ovládání TG Motion po síti Ethernet z PC. Pokud toto ovládání není potřeba, lze jej vypnout v souboru `tgm_xeno_service.ini` nastavením
@@ -178,7 +178,7 @@ Uživatelské soubory popisující tvar ukazatelů (vizuální styly) lze najít
 Přepnutí stylu lze provést v grafickém prostředí Xfce pomocí položky menu `Start|Settings|Mouse and Touchpad`, záložka `Themes`.
 
 ###Vizuální styly
-Grafické prostředí Xfce je propracovaný systém pro správu oken a programů v sytému Linux Debian. 
+Grafické prostředí Xfce je propracovaný systém pro správu oken a programů v systému Linux Debian. 
 Lze mj. též měnit vizuální styly, např. velikost a barvy ikon pro práci s okny. 
 Standardní nastavení používá styl optimalizovaný pro dotykové zobrazení, nazvaný `TG_Flat`. 
 K dispozici jsou ale i další styly, vše lze nastavit pomocí `Start|Settings|Window Manager`.

@@ -33,7 +33,7 @@ Obecný algoritmus PLC vyžaduje následující postup vykonávání, a to přes
 	A to jak polohy a stavy servopohonů, tak i hodnoty digitálních a analogových vstupů (viz strukturu Servo a strukturu I/O).
 
 -	**Zpracování hodnot a výpočty**   
-	Dalším krokem je zpracování načtených hodnot a výpočty hodnot nových (žádané polohy servopohonů ahodnoty digitálních a analogových výstupů).
+	Dalším krokem je zpracování načtených hodnot a výpočty hodnot nových (žádané polohy servopohonů a hodnoty digitálních a analogových výstupů).
 
 -	**Nastavení výstupů**   
 	Posledním krokem je zaslání žádaných poloh servopohonům a nastavení hodnot digitálních a analogových
@@ -49,8 +49,8 @@ Skutečnou velikost paměti obsahuje registr `TGM_System.HEADER.Mem_Size_Data`.
 Paměť může obsahovat uživatelské registry, data vaček, atd.
 Nejčastěji je využívána aplikacemi pro vizualizaci běžícími pod Windows.
 
-#Funkce PLC
-##Obecný popis funkcí
+##Funkce PLC
+###Obecný popis funkcí
 
 Programovací modul Virtuálního PLC má k dispozici právě 6 funkcí.
 Ty se liší prioritou provádění a požadavkem na své úplné provedení během jednoho `Cycle_Time`.
@@ -68,14 +68,14 @@ Pro správný a bezchybný chod Virtuálního PLC je nutné, aby požadovaný k�
 	Vždy je nutné zabezpečit návratovou hodnotu funkce.
 	Viz příklad kódu funkce **Program_02**.
 	
-##Struktura PLC_DATA
+###Struktura PLC_DATA
 Struktura slouží pro komunikaci mezi TG Motion a PLC.
 TG Motion vytvoří 6 instancí struktury `PLC_DATA`.
 Každá z 6 funkcí (Program_01 – Program_05, Program_Ini) má právě 1 parametr, ukazatel na strukturu PLC_DATA.
 Při volání funkce jí TG Motion předá ukazatel na jí náležející instanci struktury.
 Struktura PLC_DATA obsahuje ukazatele na sdílené paměti a ukazatele na vnitřní diagnostické funkce TG Motion.
 
-###Definice diagnostických funkcí
+####Definice diagnostických funkcí
 
 ``` c
 #ifdef __cplusplus
@@ -96,7 +96,7 @@ typedef int __cdecl RTWPRINTF_EX(int severity, const wchar_t *strFormat, ...);
 #endif
 ```
 
-###Ukazatele na diagnostické funkce
+####Ukazatele na diagnostické funkce
 ``` c
 typedef struct _PLC_IMPORT_FUNCTIONS
 {
@@ -110,7 +110,7 @@ RTWPRINTF_EX *pRtWprintf_Ex;
 } PLC_IMPORT_FUNCTIONS;
 ```
 
-###Vlastní struktura PLC_DATA
+####Vlastní struktura PLC_DATA
 ``` c
 typedef struct _PLC_DATA
 {
@@ -135,12 +135,12 @@ PLC_IMPORT_FUNCTIONS functions; // struktura s ukazateli na diagnostické funkce
 } PLC_DATA, *PPLC_DATA;
 ```
 
-##Funkce podle priority
+###Funkce podle priority
 V této kapitole jsou funkce řazeny od nejnižší priority po prioritu nejvyšší.
 U funkce `Program_Ini` se o prioritu v pravém slova smyslu nejedná.
 Tato funkce je volána pouze jednou při spuštění Virtuálního PLC.
 
-###Program_Ini
+####Program_Ini
 Deklarace: `long Program_Ini(PLC_DATA *pData)`   
 
 Tato funkce je volaná jen jednou, a to při spuštění Virtuálního PLC.
@@ -184,7 +184,7 @@ return 1;
 }
 ```
 
-###Program_01
+####Program_01
 
 Deklarace: `long Program_01(PLC_DATA *pData)`   
 
@@ -194,7 +194,7 @@ Délka vykonávání funkce by neměla přesáhnout 20&nbsp;% `Cycle_Time_Progra
 Tato funkce se nejčastěji používá pro základní obsluhu zařízení, která nemusejí být obsluhována pravidelně každý `Cycle_Time`.
 Funkce `Program_01` má nejnižší prioritu a kdykoli může být přerušena funkcemi `Program_02`, `Program_03`, `Program_04` a `Program_05`.
 
-###Program_02
+####Program_02
 
 Deklarace: `long Program_02(PLC_DATA *pData)`   
 
@@ -213,7 +213,7 @@ return 1;
 }
 ```
 
-###Program_03
+####Program_03
 
 Deklarace: `long Program_03(PLC_DATA *pData)`   
 
@@ -232,7 +232,7 @@ return 1;
 }
 ```
 
-###Program_04
+####Program_04
 
 Deklarace: `long Program_04(PLC_DATA *pData)`   
 
@@ -245,7 +245,7 @@ Délka vykonávání funkce Program_04 nesmí přesáhnout 10&nbsp;% `Cycle_Time
 !!! info "Upozornění"
 	Ve funkci Program_04 nesmí být volána funkce `SleepFt`
 	
-###Program_05
+####Program_05
 
 Deklarace: `long Program_05(PLC_DATA *pData)`   
 
@@ -257,7 +257,7 @@ Délka vykonávání funkce Program_05 nesmí přesáhnout 10 μs, aby byla zabe
 !!! info "Upozornění"
 	Ve funkci Program_05 nesmí být volána funkce `SleepFt`
 
-##Časová souslednost volání funkcí
+###Časová souslednost volání funkcí
 **Cycle_Time = 250 μs**
 
 ![Algoritmus vykonávání PLC pro Cycle_Time = 250 μs](img/PLC_250us.png){: style="width:40%;" }
@@ -339,8 +339,8 @@ Ta je rovnoměrně rozdělena na 10 stejných časových úseků volaných pravi
 	Ve všech těchto časových úsecích se provedou potřebné interní výpočty a zavolá se funkce Program_05, která se vykoná celá bez přerušení.
 	Pokud je během kteréhokoli cyklu volná výpočetní kapacita, jsou v případě potřeby obsluhovány funkce Program_01, Program_02 a Program_03.
 	
-#Nástroje pro ladění PLC
-##Control Observer
+##Nástroje pro ladění PLC
+###Control Observer
 
 Hlavním nástrojem pro ladění Virtuálního PLC z prostředí Windows je Control Observer. Je dodáván se systémem TG Motion.
 Jedná se o soubor utilit vyvinutý pro diagnostiku systému TG Motion, odlaďování PLC a obslužných Windows aplikací.
@@ -367,7 +367,7 @@ Control Observer je samostatně spustitelný program `Control_Observer_II.exe` b
 
 	Pro podrobnější popis viz kapitolu Control Observer.
 	
-##Výpisy
+###Výpisy
 Pro výpisy do konzole RTX Server se používají diagnostické funkce ze struktury `PLC_DATA`.
 Jedná se o 3 typy diagnostických funkcí:
 
@@ -375,7 +375,7 @@ Jedná se o 3 typy diagnostických funkcí:
 –	výpis hodnoty proměnné lVal (hodnota typu long) do konzole
 –	výpis formátovaného textu do konzole
 	
-##Oscilloscope
+###Oscilloscope
 Oscilloscope je samostatná utilita běžící v TG Motion.
 Slouží k zachycení hodnot požadovaných registrů v přesném časovém intervalu `Cycle_Time` a jejich ukládání do sdílené paměti `TGM_Oscilloscope`.
 To se děje ihned po vykonání funkce Program_04.
@@ -385,7 +385,7 @@ O zobrazení zachycených dat a nastavení parametrů ovlivňujících zaznamen�
 
 	Pro podrobnější popis viz kapitolu Oscilloscope.
 
-##Aplikace Windows
+###Aplikace Windows
 Přístup do sdílených pamětí mají také aplikace běžící pod operačním systémem Windows.
 Jejich prostřednictvím lze číst hodnoty registrů, případně je i měnit.
 

@@ -1,7 +1,7 @@
 ##Example of TGZ-D-320 servo amplifier wiring together with TGS-320 power supply module
 
 <div class="viewer-container">
-	<img src="img/schematic.webp" class="viewer-skip" alt="Example schematic"/>
+	<img src="img/schematic.webp" class="viewer-skip" alt="Wiring schematic TGZ-D-320-5/10-UNI"/>
 </div>
 
 ##Example of wiring multiple TGZ-D-320 servo amplifiers together with TGS-320

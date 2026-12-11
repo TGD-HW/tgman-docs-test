@@ -1,6 +1,6 @@
 <br>
 
-![Basic view](img/3Dview.png){: style="width:100%;" }
+![Základní pohled](img/3Dview.png){: style="width:100%;" }
 
 <br>
 

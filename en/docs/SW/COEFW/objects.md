@@ -371,106 +371,106 @@ The default transmit PDO mapping (direction TGZ → controller)
 
 <table>
 	<tr>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Index&quot;}"><b>Index</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Sub-index&quot;}"><b>Sub-index</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Value&quot;}"><b>Value</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Description&quot;}"><b>Description</b></td>
+		<td bgcolor="#70AD47"><b>Index</b></td>
+		<td bgcolor="#70AD47"><b>Sub-index</b></td>
+		<td bgcolor="#70AD47"><b>Value</b></td>
+		<td bgcolor="#70AD47"><b>Description</b></td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO1 (first axis, 8 bytes)&quot;}"><b>TPDO1 (first axis, 8 bytes)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO1 (first axis, 8 bytes)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="5" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1A00&quot;}"><b>0x1A00</b></td>
+		<td rowspan="5"><b>0x1A00</b></td>
 		<td>0</td>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number of entries&quot;}">Number of entries</td>
+		<td>Number of entries</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60410010&quot;}">0x60410010</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Status word 0x6041&quot;}">Status word 0x6041</td>
+		<td bgcolor="#E2EFD9">0x60410010</td>
+		<td bgcolor="#E2EFD9">Status word 0x6041</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60640020&quot;}">0x60640020</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Position actual value 0x6064&quot;}">Position actual value 0x6064</td>
+		<td>0x60640020</td>
+		<td>Position actual value 0x6064</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">3</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60610008&quot;}">0x60610008</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Modes of operation display 0x6061&quot;}">Modes of operation display 0x6061</td>
+		<td bgcolor="#E2EFD9">0x60610008</td>
+		<td bgcolor="#E2EFD9">Modes of operation display 0x6061</td>
 	</tr>
 	<tr>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x10010008&quot;}">0x10010008</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Error register 0x1001&quot;}">Error register 0x1001</td>
+		<td>0x10010008</td>
+		<td>Error register 0x1001</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO2 (second axis, 8 bytes)&quot;}"><b>TPDO2 (second axis, 8 bytes)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO2 (second axis, 8 bytes)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="5" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1A01&quot;}"><b>0x1A01</b></td>
+		<td rowspan="5"><b>0x1A01</b></td>
 		<td>0</td>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number of entries&quot;}">Number of entries</td>
+		<td>Number of entries</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68410010&quot;}">0x68410010</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Status word 0x6841&quot;}">Status word 0x6841</td>
+		<td bgcolor="#E2EFD9">0x68410010</td>
+		<td bgcolor="#E2EFD9">Status word 0x6841</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68640020&quot;}">0x68640020</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Position actual value 0x6864&quot;}">Position actual value 0x6864</td>
+		<td>0x68640020</td>
+		<td>Position actual value 0x6864</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">3</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68610008&quot;}">0x68610008</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Modes of operation display 0x6861&quot;}">Modes of operation display 0x6861</td>
+		<td bgcolor="#E2EFD9">0x68610008</td>
+		<td bgcolor="#E2EFD9">Modes of operation display 0x6861</td>
 	</tr>
 	<tr>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40000008&quot;}">0x40000008</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Digital inputs 0x4000&quot;}">Digital inputs 0x4000</td>
+		<td>0x40000008</td>
+		<td>Digital inputs 0x4000</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO3 (first axis, 6 bytes)&quot;}"><b>TPDO3 (first axis, 6 bytes)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO3 (first axis, 6 bytes)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="3" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1A02&quot;}"><b>0x1A02</b></td>
+		<td rowspan="3"><b>0x1A02</b></td>
 		<td>0</td>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number of entries&quot;}">Number of entries</td>
+		<td>Number of entries</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x606C0020&quot;}">0x606C0020</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Actual velocity 0x606C&quot;}">Actual velocity 0x606C</td>
+		<td bgcolor="#E2EFD9">0x606C0020</td>
+		<td bgcolor="#E2EFD9">Actual velocity 0x606C</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40020110&quot;}">0x40020110</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Analog input 1 0x4002sub1&quot;}">Analog input 1 0x4002sub1</td>
+		<td>0x40020110</td>
+		<td>Analog input 1 0x4002sub1</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO4 (second axis, 6 bytes)&quot;}"><b>TPDO4 (second axis, 6 bytes)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO4 (second axis, 6 bytes)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="3" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;&quot;}"><b></b></td>
+		<td rowspan="3"><b></b></td>
 		<td>0</td>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number of entries&quot;}">Number of entries</td>
+		<td>Number of entries</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x686C0020&quot;}">0x686C0020</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Actual velocity 0x686C&quot;}">Actual velocity 0x686C</td>
+		<td bgcolor="#E2EFD9">0x686C0020</td>
+		<td bgcolor="#E2EFD9">Actual velocity 0x686C</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40020210&quot;}">0x40020210</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Analog input 2 0x4002sub2&quot;}">Analog input 2 0x4002sub2</td>
+		<td>0x40020210</td>
+		<td>Analog input 2 0x4002sub2</td>
 	</tr>
 </table>
 

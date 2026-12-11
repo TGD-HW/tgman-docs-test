@@ -1,11 +1,11 @@
-![TGMmonitor connectors](img/TGmonitor7_conns1.webp){: style="width:70%;" }
+![Konektory TGMmonitor](img/TGmonitor7_conns1.webp){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
 -   **X1 - Napájení 24V**
 
     ---
-	![24V connector 2439670000](../../common/img/2439670000.svg){: style="width:60%;" }
+	![Konektor 24 V 2439670000](../../common/img/2439670000.svg){: style="width:60%;" }
 
 -    Weidmüller BLF 2.50/04/180 SN OR BX
 
@@ -23,7 +23,7 @@
 
     ---
 	
-	![uUSB konektor](../../common/img/microUSB1.webp){: style="width:50%;" }
+	![Konektor micro USB](../../common/img/microUSB1.webp){: style="width:50%;" }
 
 -    Standard microUSB
 
@@ -35,7 +35,7 @@
 
     ---
 	
-	![HDMI konektor](../../common/img/HDMI1.webp){: style="width:50%;" }
+	![Konektor HDMI](../../common/img/HDMI1.webp){: style="width:50%;" }
 
 -    Standard HDMI
 

@@ -2,8 +2,8 @@
 ## Uchycení
 L-profil umožňuje variabilní montáž měniče do rozvaděče nebo přímo na stroj. Níže jsou uvedeny rozměry a poloha jednotlivých montážních prvků.
 
-![TGZ-S-48-100/250 Mounting Top](img/mounting1.jpg){: style="width:80%;" }
-![GZ-S-48-100/250 Mounting Bot](img/mounting2.svg){: style="width:85%;" }
+![Montáž TGZ-S-48-100/300-UNI – pohled shora](img/mounting1.jpg){: style="width:80%;" }
+![Montáž TGZ-S-48-100/300-UNI – pohled zdola](img/mounting2.svg){: style="width:85%;" }
 
 !!! warning "Důležité"
 
@@ -16,5 +16,5 @@ L-profil umožňuje variabilní montáž měniče do rozvaděče nebo přímo na
 ## Rozestupy
 U servozesilovače TGZ-S-48-50/100 je doporučeno dodržet minimální horizontální vzdálenost mezi jednotlivými zařízeními alespoň 10 mm, doporučená vertikální vzdálenost je pak minimálně 50 mm.
 
-![TGZ-S-48-50/100 Distance](../../common/img/placement1.png)
+![Montážní vzdálenosti TGZ-S-48-100/300-UNI](../../common/img/placement1.png)
 -->

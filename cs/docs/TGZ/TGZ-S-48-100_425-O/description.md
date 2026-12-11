@@ -1,21 +1,21 @@
 ##3D náhled
-![TGZ-S-48-100/250 Feedback side](img/MotSide.webp){: style="width:80%;" }
+![TGZ-S-48-100/425-UNI-O1 – strana s konektory zpětné vazby](img/MotSide.webp){: style="width:80%;" }
 <br>
 <br>
-![TGZ-S-48-100/250 IO side](img/IOside.webp){: style="width:80%;" }
+![TGZ-S-48-100/425-UNI-O1 – strana s konektory I/O](img/IOside.webp){: style="width:80%;" }
 
 ##Konektory
 ___
 ### Strana ethernet/ethercat
 ___
 
-![TGZ-S-48-100/250-O1 ENET/Fieldbus side](../../common/img/TGZ-S-48-100_250-O_enetCon.webp){: style="width:70%;" }
+![TGZ-S-48-100/425-UNI-O1 – strana s konektory ENET/fieldbus](../../common/img/TGZ-S-48-100_250-O_enetCon.webp){: style="width:70%;" }
 
 ___
 ### Strana CAN/IO/SD
 ___
 
-![IO/CAN/SD connectors](../../common/img/TGZ-S-48-100_250-O_IO.webp){: style="width:70%;" }
+![Konektory IO/CAN/SD](../../common/img/TGZ-S-48-100_250-O_IO.webp){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
@@ -24,13 +24,13 @@ ___
     ---
 	Pohled zezadu (strana kabelu)   
 	
-	![X8 pinout](../../common/img/1277370000.svg){: style="width:100%;" }
+	![Zapojení konektoru X8](../../common/img/1277370000.svg){: style="width:100%;" }
 	3D pohled zezadu   
 	
-	![X8 pinout 3D](../../common/img/1277370000_1.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – 3D pohled](../../common/img/1277370000_1.svg){: style="width:100%;" }
 	Pohled zepředu (strana TGZ)   
 	
-	![X8 pinout front](../../common/img/1277370000_2.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – čelní pohled](../../common/img/1277370000_2.svg){: style="width:100%;" }
 
 	Detailní soupis parametrů 
 	[digitálních vstupů DI1-8](../../common/commonHW_DI.md#commonDI1-8), 
@@ -54,7 +54,7 @@ ___
 
     ---
 	
-	![uSD card connector](../../common/img/uSD.png){: style="width:60%;" }
+	![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:60%;" }
 
 -    Použijte standardní microSD kartu. Karta je součástí dodávky servozesilovače TGZ. Více informací naleznete v sekci [SD karty](../TGZ_SW/SD/SD.md#SDparams).
 
@@ -62,13 +62,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu)   
-	![CAN connector](../../common/img/1277270000.svg){: style="width:25%;" }
+	![Konektor CAN](../../common/img/1277270000.svg){: style="width:25%;" }
 	
 	3D pohled zezadu   
-	![CAN connector](../../common/img/1277270000_1.svg){: style="width:45%;" }
+	![Konektor CAN](../../common/img/1277270000_1.svg){: style="width:45%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![CAN connector](../../common/img/1277270000_2.svg){: style="width:35%;" }
+	![Konektor CAN](../../common/img/1277270000_2.svg){: style="width:35%;" }
 
 -    Weidmüller B2CF 3.50/04/180 SN OR BX
 
@@ -107,7 +107,7 @@ ___
 ### Strana feedback
 ___
 
-![Motor/Feedback connectors](../../common/img/TGZ-S-48-100_250-O_Mot.webp){: style="width:70%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGZ-S-48-100_250-O_Mot.webp){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
@@ -115,7 +115,7 @@ ___
 
     ---
 	
-	![FBE connector](../../common/img/1277320000.svg){: style="width:80%;" }
+	![Konektor FBE](../../common/img/1277320000.svg){: style="width:80%;" }
 
 -    Weidmüller B2CF 3.50/12/180 SN OR BX
 
@@ -130,13 +130,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB1 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB1 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB1 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -151,13 +151,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB2 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB2 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB2 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -174,7 +174,7 @@ ___
 ### Pohled na svorkovnici
 ___
 	
-![Terminals](../../common/img/TGZ-S-48-100_250-O_X0ab.webp){: style="width:60%;" }
+![Svorky](../../common/img/TGZ-S-48-100_250-O_X0ab.webp){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -182,7 +182,7 @@ ___
 
     ---
 	
-	![FB1 connector](../../common/img/TGZ-S-48-100_250-O_X0a.webp){: style="width:80%;" }
+	![Konektor FB1](../../common/img/TGZ-S-48-100_250-O_X0a.webp){: style="width:80%;" }
 	
 
 -   Motorové svorky
@@ -195,7 +195,7 @@ ___
 
     ---
 	
-	![FB1 connector](../../common/img/TGZ-S-48-100_250-O_X0b.webp){: style="width:80%;" }
+	![Konektor FB1](../../common/img/TGZ-S-48-100_250-O_X0b.webp){: style="width:80%;" }
 
 	!!! info "Statická motorová brzda"
 
@@ -215,6 +215,6 @@ ___
 ### Pohled na propojení výkonové části
 ___
 
-![Motor/Feedback connectors](../../common/img/TGZ-S-48-100_250-O_PhaseOut.webp){: style="width:70%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGZ-S-48-100_250-O_PhaseOut.webp){: style="width:70%;" }
 
 Propojení mezi interní PCB a DIN svorkami je zajištěno interně a je součástí dodávky servozesilovače.

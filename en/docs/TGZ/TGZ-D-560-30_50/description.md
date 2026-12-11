@@ -76,7 +76,7 @@ ___
 	
 	![Brake/Thermistor 1](../../common/img/1876530000R.svg){: style="width:70%;" }
 
--    Wago LSF svorky
+-    Wago LSF terminals
 
     ---
 
@@ -92,7 +92,7 @@ ___
 	
 	![Brake/Thermistor 2](../../common/img/1876530000R.svg){: style="width:70%;" }
 
--    Wago LSF svorky
+-    Wago LSF terminals
 
     ---
 

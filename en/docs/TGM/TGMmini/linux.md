@@ -46,17 +46,17 @@ Then the PLC can be easily started or stopped by setting the control bits in the
 For detailed description see the [TG Motion operation manual](../TGMotion/PLC.md#MotionPLC).
 If the remote server is running (the default option), the PLC can be controlled from PC by utility program **Control Observer**.
 The PLC filename must be entered as local TGMmini filename, e.g. `/TGMotion/bin/Universal_PLC.so`.
-For more information please see the [Control Observer manual](https://www.tgdrives.cz/fileadmin/user_upload/download-TGMotion/TG-Motion-4-Control-Observer_EN.pdf).
+For more information please see the [Control Observer manual](https://www.tgdrives.cz/products/control-systems#downloadsSection).
 
 ##Connection to shared memory
 All the shared memory access for controlling the TG Motion is done by library `TGM_Comm_Int_5`.
 The standard file name and location is `/TGMotion/system/libTGM_Comm_Int_5.so`.
 All the TGMotion utilities and example programs use this library.
-Its complete description and usage of this library is written in a [separate manual](https://www.tgdrives.cz/en/download/control-systems-pc-and-panels-download/#c471).
+Its complete description and usage of this library is written in a [separate manual](https://www.tgdrives.cz/products/control-systems#downloadsSection).
 
 ##Shared memory remote access from PC
 If the server for remote control is running (see above), the shared memory can be accessed remotely from PC.
-The Windows DLL file `TGM_Comm_Int_5.DLL` file together with its plugin `TGM_Mini_5.DLL` is used for this purpose.
+The Windows DLL `TGM_Comm_Int_5.DLL`, together with its plugin `TGM_Mini_5.DLL`, is used for this purpose.
 Also the **Control Observer** utility program can be easily used for all the operations with shared memories on TGMmini.
 It is necessary just to know the IP address of the TGMmini on the local network.
 
@@ -152,7 +152,7 @@ It is recommended to use (i.e. enable autostart) only one of these servers.
 ###Screen resolution
 TGMmini supports the following screen resolution:
 
-| **Rozlišení** | **Obnovovací frekvence** |
+| **Resolution** | **Refresh rate** |
 | :--- | :---: |
 | 800 × 600 | 60 Hz |
 | 1024 × 600 | 75 Hz |
@@ -182,7 +182,7 @@ After running the script a reboot is necessary.
 The used terminal connection can be either USB or by SSH protocol, see below in [TGMmini administration](#MiniAdministration).
 
 ###Hardware mouse cursor
-GMmini supports hardware mouse cursor from firmware V2.2 upwards.
+TGMmini supports hardware mouse cursor from firmware V2.2 upwards.
 The pointer is inserted directly to video stream data by hardware.
 This feature reduces the CPU load and eliminates cursor flickering.
 The standard mouse cursor size is 16 × 16 pixels, maximal size is 32 × 32.

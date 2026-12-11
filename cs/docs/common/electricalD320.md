@@ -27,7 +27,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Na odizolovanou část kabelu nasaďte stínicí sponu a upevněte ji včetně kabelu k desce rozvaděče pomocí předem připraveného otvoru se závitem.
 - Stínění kabelu musí po dotažení šroubu doléhat na desku rozvaděče. Jen tak je zaručen kvalitní kontakt.
 
-![Shielding connection of the DCbus](../../common/img/TGZ-D-320-10_15_shielding1.webp){: style="width:85%;" }
+![Připojení stínění DC sběrnice](../../common/img/TGZ-D-320-10_15_shielding1.webp){: style="width:85%;" }
 
 ###Postup zapojení motorového kabelu s&nbsp;připojením stínění
 
@@ -40,17 +40,17 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Zapojte konektory dle schématu zapojení a&nbsp;připojte k&nbsp;zařízení.
 - Přichyťte motorové kabely k montážní desce rozvaděče pomocí plechových spon v místě dříve odstraněného pruhu vnější izolace.
 
-![Shielding connection motor 1](../../common/img/TGZ-D-320-10_15_shielding3.webp){: style="width:85%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-D-320-10_15_shielding3.webp){: style="width:85%;" }
 
 - Připojte konektory faston stínění vodičů zpětné vazby k připravenému protikusu na krytu servozesilovače. Protikus se nachází vedle konektoru zpětné vazby.
 
-![Shielding connection motor 1](../../common/img/TGZ-D-320-10_15_shielding2.webp){: style="width:50%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-D-320-10_15_shielding2.webp){: style="width:50%;" }
 
 - V případě, že používáte motorové kabely delší než 5 m je výrazně doporučeno použít feritový toroid na fázové vodiče. Ideální je připravit jeden závit (2 průvleky), viz. obrázek.
 - V případě použití kabelů delších než 20 m je použití feritového kroužku z pohledu EMC nedostatečné, navíc by se kroužek mohl přehřívat.
   V takovém případě je nezbytné vyměnit feritový kroužek za motorovou tlumivku.
 
-![Shielding connection motor 1](../../common/img/TGZ-D-320-10_15_shielding4.webp){: style="width:50%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-D-320-10_15_shielding4.webp){: style="width:50%;" }
 
 ###Technologie stínění
 
@@ -58,7 +58,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -76,4 +76,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

@@ -1,6 +1,6 @@
 <br>
 
-![Basic view](../../common/img/photo_TGmonitor7.webp){: style="width:50%;" }
+![Základní pohled](../../common/img/photo_TGmonitor7.webp){: style="width:50%;" }
 
 <br>
 

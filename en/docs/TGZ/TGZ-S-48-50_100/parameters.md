@@ -19,8 +19,8 @@
 | LED signaling | 1x green (SERVO OK)1x red (SERVO ERROR) |
 | **OTHER CONNECTORS** |   |
 | Power supply of the power section | 2 x Erni screw M5 PRESSFIT |
-| Power supply of the control part | 1 x 5pin MOLEX micro-lock, 505570-0501 |
+| Power supply of the control part | 1 x 5pin Molex Micro-lock 5055700501 |
 | Motor connector | 3 x Erni screw M5 PRESSFIT  |
-| Static brake connector | 1 x 4pin MOLEX micro-lock, 505570-0501 |
+| Static brake connector | 1 x 4pin Molex Micro-lock 5055700401 |
 | Feedback connector | 2x 8pin WEIDMÜLLER  B2CF 3.50/08/180 |
 | External encoder | 1x 12pin WEIDMÜLLER  B2CF 3.50/12/180 |

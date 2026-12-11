@@ -57,25 +57,25 @@ ___
 ### View of the ENET/ECAT side
 ___
 
-![TGZ-S-48-50/100 ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-50_100-RI_enetCon.webp){: style="width:80%;" }
+![TGZ-S-48-50/100-RI ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-50_100-RI_enetCon.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
 -   **X1 - Control supply voltage**
 
     ---
-    ![Molex Microlock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
+    ![Molex Micro-lock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
 	
--    Molex Microlock 5055700501 - recommended crimping contacts [Molex 505572](https://www.molex.com/en-us/part-list/505572) [^3]
+-    Molex Micro-lock 5055700501 - recommended crimping contacts [Molex 505572](https://www.molex.com/en-us/part-list/505572) [^3]
 
     --8<-- "common/X1_24V_5pin_Microlock.md"
 
 -   **X11 - Feedback 3 - RS422**
 
     ---
-    ![Molex ClikMate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     --8<-- "common/X11_FB3_10pin_ClikMate.md"
 	
@@ -85,9 +85,9 @@ ___
 -   **X12 - Ethernet UDP - service**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
@@ -107,7 +107,7 @@ ___
     ---
 	![DITTL + AIN + PT1000](../../common/img/5031491200.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
 	---
 
@@ -123,7 +123,7 @@ ___
     ---
 	![ENET/ECAT/LogicPWR connectors](../../common/img/5031491800.svg){: style="width:100%;" }
 
--    Molex ClikMate 5031491800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
 	---
 
@@ -182,7 +182,7 @@ ___
 	
 	![FBE connector](../../common/img/5031491200.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
 	---
 
@@ -196,7 +196,7 @@ ___
 	
 	![FB1 connector](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     ---
 
@@ -215,7 +215,7 @@ ___
 	
 	![FB2 connector](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     ---
 
@@ -288,8 +288,8 @@ ___
 
 </div>
 
-[^3]: When crimping and connecting the Molex Micro-Lock connectors, follow the [Molex Micro-Lock Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/505/505570/5055700001-A03.pdf) and use the recommended crimping tool [2002180800](https://www.molex.com/en-us/products/part-detail/2002180800).
-[^4]: When crimping and connecting the Molex Clik-Mate connectors, follow the [Molex Clik-Mate Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) and use the recommended crimping tool [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400)
+[^3]: When crimping and connecting the Molex Micro-lock connectors, follow the [Molex Micro-lock Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/505/505570/5055700001-A03.pdf) and use the recommended crimping tool [2002180800](https://www.molex.com/en-us/products/part-detail/2002180800).
+[^4]: When crimping and connecting the Molex CLIK-Mate connectors, follow the [Molex CLIK-Mate Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) and use the recommended crimping tool [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400)
 
 ###Procedure for changing feedback type of FB1 and FB2
 There are 4 positions (R118-R121) for a 0R/0603 resistors that may be used to replace the external connection of FBSEL (pins 5-7 and 6-8 of the FB1 and FB2) on the control board.

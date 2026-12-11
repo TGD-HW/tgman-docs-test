@@ -1,6 +1,17 @@
-![TGZ-S-230-5/15 Dimensions](img/dim1.webp){: style="width:50%;" }
+<!-- dimensions table: generated from the drawings -->
+Main dimensions of the TGZ-S-400-14/30-UNI-RI in millimetres, taken from the dimension drawings below. Dimensions “including connectors” apply with the mating connectors plugged in.
+
+| Dimension | Value [mm] |
+| :--- | ---: |
+| Width | 200 |
+| Height | 160 |
+| Depth | 59 |
+| Mounting slot spacing (horizontal) | 172.5 |
+| Height including connectors | 165 ± 5 |
+
+![Dimension drawing TGZ-S-400-14/30-UNI-RI](img/dim1.webp){: style="width:50%;" }
 
 <br>
 <br>
 
-![TGZ-S-230-5/15 Dimensions 1](img/dim2.webp){: style="width:50%;" }
+![Dimension drawing TGZ-S-400-14/30-UNI-RI – view 2](img/dim2.webp){: style="width:50%;" }

@@ -14,6 +14,6 @@
 | **SIGNALING** |   |
 | status LED | red/green STS diode |
 | **CONNECTORS** |   |
-| Input power | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN BK BX |
+| Input power | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN OR BX |
 | CAN | 1 x 4pin WEIDMÜLLER B2CF 3.50/04/180 SN OR BX |
 | DI/DO | 2 x 10pin WEIDMÜLLER B2CF 3.50/10/180 SN OR BX |

@@ -1,0 +1,59 @@
+# Build the manual (cs + en) and upload it to www.tgdrives.cz/docs/ over SSH.
+#
+# Repository secrets (Settings > Secrets and variables > Actions):
+#   DOCS_SSH_HOST         server name or IP
+#   DOCS_SSH_USER         user allowed to write the docs folder
+#   DOCS_SSH_KEY          private key of that user (ed25519, no passphrase)
+#   DOCS_SSH_KNOWN_HOSTS  output of `ssh-keyscan -p <port> <host>`
+#   DOCS_SSH_PATH         folder served as https://www.tgdrives.cz/docs/ , e.g. /var/www/tgdrives-docs/docs
+#   DOCS_SSH_PORT         optional, default 22
+# Repository variable DOCS_SERVER_DEPLOY = true switches this workflow on (so forks and
+# test repositories never try to upload). See DEPLOY.md for the web server configuration.
+name: deploy docs
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-docs
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: vars.DOCS_SERVER_DEPLOY == 'true'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0      # full history: sitemap <lastmod> comes from git
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # pinned to the version the site was tested with; raise it deliberately
+      - run: pip install "zensical==0.1.6"
+
+      - name: Build site/ (cs + en, SEO tags, sitemaps)
+        run: python tools/site.py build
+
+      - name: Upload to the server
+        env:
+          KEY: ${{ secrets.DOCS_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DOCS_SSH_KNOWN_HOSTS }}
+          HOST: ${{ secrets.DOCS_SSH_HOST }}
+          USER: ${{ secrets.DOCS_SSH_USER }}
+          DEST: ${{ secrets.DOCS_SSH_PATH }}
+          PORT: ${{ secrets.DOCS_SSH_PORT }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/docs_key && chmod 600 ~/.ssh/docs_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          # --checksum: a fresh checkout has new timestamps, so compare content and
+          # upload only files that really changed; --delete removes pages that are gone
+          rsync -rlz --checksum --delete --delay-updates \
+            -e "ssh -i ~/.ssh/docs_key -p ${PORT:-22}" \
+            site/ "$USER@$HOST:${DEST%/}/"

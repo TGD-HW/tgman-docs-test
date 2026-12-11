@@ -1,15 +1,15 @@
 ##3D náhled
-![TGZ-S-48-50/100 IO side](img/IOside.webp){: style="width:70%;" }
+![TGZ-S-48-50/100-UNI – strana s konektory I/O](img/IOside.webp){: style="width:70%;" }
 <br>
 <br>
-![TGZ-S-48-50/100 Feedback side](img/MotSide.webp){: style="width:70%;" }
+![TGZ-S-48-50/100-UNI – strana s konektory zpětné vazby](img/MotSide.webp){: style="width:70%;" }
 
 ##Konektory
 ___
 ### Strana komunikace/ethernet/ethercat
 ___
 
-![TGZ-S-48-50/100 ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-50_100_enetCon.png){: style="width:60%;" }
+![TGZ-S-48-50/100-UNI – strana s konektory ENET/ECAT/LogicPWR](../../common/img/TGZ-S-48-50_100_enetCon.png){: style="width:60%;" }
 
 
 <div class="grid cards" markdown>
@@ -17,9 +17,9 @@ ___
 -   **X1 - Napájení řídicí části**
 
     ---
-	![Molex Microlock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
+	![Molex Micro-lock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
 
--    Molex Microlock 5055700501
+-    Molex Micro-lock 5055700501
 
 	---
 
@@ -31,7 +31,7 @@ ___
 ### Strana CAN/IO/SD
 ___
 
-![IO/CAN/SD connectors](../../common/img/TGZ-S-48-50_100_IO.png){: style="width:60%;" }
+![Konektory IO/CAN/SD](../../common/img/TGZ-S-48-50_100_IO.png){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -40,13 +40,13 @@ ___
     ---
 	Pohled zezadu (strana kabelu)   
 	
-	![X8 pinout](../../common/img/1277370000.svg){: style="width:100%;" }
+	![Zapojení konektoru X8](../../common/img/1277370000.svg){: style="width:100%;" }
 	3D pohled zezadu   
 	
-	![X8 pinout 3D](../../common/img/1277370000_1.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – 3D pohled](../../common/img/1277370000_1.svg){: style="width:100%;" }
 	Pohled zepředu (strana TGZ)   
 	
-	![X8 pinout front](../../common/img/1277370000_2.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – čelní pohled](../../common/img/1277370000_2.svg){: style="width:100%;" }
 
 	Detailní soupis parametrů 
 	[digitálních vstupů DI1-8](../../common/commonHW_DI.md#commonDI1-8), 
@@ -68,7 +68,7 @@ ___
 -   **X9 - MicroSD karta**
 
     ---
-![uSD card connector](../../common/img/uSD.png){: style="width:60%;" }
+![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:60%;" }
 
 -    Použijte standardní microSD kartu. Karta je součástí dodávky servozesilovače TGZ. Více informací naleznete v sekci [SD karty](../TGZ_SW/SD/SD.md#SDparams).
 
@@ -76,13 +76,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu)   
-	![CAN connector](../../common/img/1277270000.svg){: style="width:25%;" }
+	![Konektor CAN](../../common/img/1277270000.svg){: style="width:25%;" }
 	
 	3D pohled zezadu   
-	![CAN connector](../../common/img/1277270000_1.svg){: style="width:45%;" }
+	![Konektor CAN](../../common/img/1277270000_1.svg){: style="width:45%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![CAN connector](../../common/img/1277270000_2.svg){: style="width:35%;" }
+	![Konektor CAN](../../common/img/1277270000_2.svg){: style="width:35%;" }
 
 -    Weidmüller B2CF 3.50/04/180 SN OR BX
 
@@ -121,7 +121,7 @@ ___
 ### Strana FB/motor
 ___
 
-![Motor/Feedback connectors](../../common/img/TGZ-S-48-50_100_FBconns.png){: style="width:60%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGZ-S-48-50_100_FBconns.png){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -129,13 +129,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu) 	
-	![FBE connector](../../common/img/1277320000.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000.svg){: style="width:60%;" }
 	
 	3D pohled zezadu   
-	![FBE connector](../../common/img/1277320000_1.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000_1.svg){: style="width:60%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FBE connector](../../common/img/1277320000_2.svg){: style="width:60%;" }	
+	![Konektor FBE](../../common/img/1277320000_2.svg){: style="width:60%;" }	
 
 -    Weidmüller B2CF 3.50/12/180 SN OR BX
 
@@ -150,13 +150,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB1 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB1 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB1 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -171,13 +171,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB2 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB2 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB2 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -191,7 +191,7 @@ ___
 
     ---
 	
-	![DC bus connection](../../common/img/S-48pressfit5.svg){: style="width:70%;" }
+	![Připojení DC sběrnice](../../common/img/S-48pressfit5.svg){: style="width:70%;" }
 
 -    Pressfit M5
 
@@ -208,7 +208,7 @@ ___
 
     ---
 	
-	![Motor connection](../../common/img/S-48pressfit5.svg){: style="width:70%;" }
+	![Připojení motoru](../../common/img/S-48pressfit5.svg){: style="width:70%;" }
 
 -    Pressfit M5
 
@@ -221,14 +221,14 @@ ___
 
     ---
 	
-	![Brake connection](../../common/img/5055700401.svg){: style="width:70%;" }
+	![Připojení brzdy](../../common/img/5055700401.svg){: style="width:70%;" }
 	
 	!!! info "Statická motorová brzda"
 
 		Další informace ohledně použití motorové brzdy se servozesilovačem TGZ naleznete v sekci [Standardní brzda](../../common/commonHW_StandardBrake.md#StandardBrakeDesc).		
 	
 
--    Molex Micro-lock 505570-0401
+-    Molex Micro-lock 5055700401
 
     ---
 

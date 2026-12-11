@@ -19,8 +19,8 @@
 | LED signaling | 1x green (SERVO OK)1x red (SERVO ERROR) |
 | **OTHER CONNECTORS** |   |
 | DC BUS (+DC, -DC) | 2 x Pressfit M5 |
-| Logic supply | 1 x 5pin Molex Micro-Fit 3.0 – 436450500 |
+| Logic supply | 1 x 5pin Molex Micro-fit 3.0 436450500 |
 | Motor connection | 3 x Pressfit M5 |
-| Static brake + motor thermistor | 1 x 4pin Molex Micro-Fit 3.0 – 430250400 |
+| Static brake + motor thermistor | 1 x 4pin Molex Micro-fit 3.0 430250400 |
 | Feedback | 2x 8pin WEIDMÜLLER  B2CF 3.50/08/180 |
 | External encoder | 1x 12pin WEIDMÜLLER  B2CF 3.50/12/180 |

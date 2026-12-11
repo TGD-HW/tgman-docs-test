@@ -54,7 +54,7 @@ At the bottom of the window there are other tabs that are used for more detailed
     ---
 	![GUI scope control btns](../../../common/img/GUIscopeControl.png){: style="width:50%;" }
 
--	ontrol of recording, press RECORD to start recording, press STOP to stop recording
+-	Control of recording, press RECORD to start recording, press STOP to stop recording
 
 -   **ZOOM**
 

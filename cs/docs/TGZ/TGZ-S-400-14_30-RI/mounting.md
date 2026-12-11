@@ -2,11 +2,11 @@
 ## Uchycení
 L-profil umožňuje variabilní montáž měniče do rozvaděče nebo přímo na stroj. 
 
-![TGZ-S-400-14/30-RI Mounting](img/mounting.webp){: style="width:70%;" }
+![Montáž TGZ-S-400-14/30-RI](img/mounting.webp){: style="width:70%;" }
 
 --8<-- "common/mechMounting.md"
 
 ## Rozestupy
 U servozesilovače TGZ-S-400-14/30-RI je doporučeno dodržet minimální horizontální vzdálenost mezi jednotlivými zařízeními alespoň 10 mm, doporučená vertikální vzdálenost je pak minimálně 50 mm.
 
-![TGZ-S-400 Distance](../../common/img/placement1.png)
+![Montážní vzdálenosti TGZ-S-400-14/30-RI](../../common/img/placement1.png)

@@ -14,6 +14,6 @@
 | **SIGNALIZACE** |   |
 | stavová signalizační LED | Červená/zelená STS dioda |
 | **KONEKTORY** |   |
-| Napájení | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN BK BX |
+| Napájení | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN OR BX |
 | CAN | 1 x 4pin WEIDMÜLLER B2CF 3.50/04/180 SN OR BX |
 | DI/DO | 2 x 10pin WEIDMÜLLER B2CF 3.50/10/180 SN OR BX |

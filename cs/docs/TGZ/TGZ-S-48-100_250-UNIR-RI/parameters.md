@@ -9,23 +9,23 @@
 | Stupeň krytí | IP20 |
 | Teplota okolí | -32 ~ +40 °C |
 | **KOMUNIKACE** |   |
-| CAN | 1 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
-| FIELDBUS IN/OUT | 100/1000 Mb/s, 2 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
-| ETHERNET UDP (servis) | 100/1000 Mb/s, 1 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
+| CAN | 1 x 8pin Molex CLIK-Mate 1.5 5031490800 |
+| FIELDBUS IN/OUT | 100/1000 Mb/s, 2 x 8pin Molex CLIK-Mate 1.5 5031490800 |
+| ETHERNET UDP (servis) | 100/1000 Mb/s, 1 x 8pin Molex CLIK-Mate 1.5 5031490800 |
 | **I/O** |   |
-| 8 DI, 6 DO | 1 x 18pin MOLEX 5031491800 CLIK-MATE 1.5 |
-| HALL, 1 AI, 2 PT1000 | 1 x 12pin MOLEX 5031491200 CLIK-MATE 1.5 |
+| 8 DI, 6 DO | 1 x 18pin Molex CLIK-Mate 1.5 5031491800 |
+| HALL, 1 AI, 2 PT1000 | 1 x 12pin Molex CLIK-Mate 1.5 5031491200 |
 | **FEEDBACK** |   |
-| FB1, FB2, FB3 | 3 x 10pin MOLEX 5031481090 CLIK-MATE 1.5 |
-| FBE | 1 x 12pin MOLEX 5031481290 CLIK-MATE 1.5 |
-| FB4 – RESOLVER | 1 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
+| FB1, FB2, FB3 | 3 x 10pin Molex CLIK-Mate 1.5 5031481090 |
+| FBE | 1 x 12pin Molex CLIK-Mate 1.5 5031481290 |
+| FB4 – RESOLVER | 1 x 8pin Molex CLIK-Mate 1.5 5031490800 |
 | **SIGNALIZACE** |   |
 | LED displej | Chybové hlášení, 2x7 segment LED |
 | LED signalizace | 1x zelená (SERVO OK)  1x červená (SERVO ERROR) |
 | **NAPÁJENÍ** |   |
 | DC BUS (+DC, -DC) – na PCB označeno „VCC, GND“ | 8 x Pressfit M5 |
-| Řízení, STO | 1 x 5pin Molex Micro-Fit 3.0 - 436450500 |
+| Řízení, STO | 1 x 5pin Molex Micro-fit 3.0 436450500 |
 | **OSTATNÍ KONEKTORY** |   |
 | Motorový konektor | 3 x Pressfit M8 |
-| Externí temistor | 1 x 2pin MOLEX Micro-Fit 3.0, 430250200 |
-| Brzdový konektor | 1 x 4pin MOLEX Micro-Fit 3.0, 430250400 |
+| Externí termistor | 1 x 2pin Molex Micro-fit 3.0 430250200 |
+| Brzdový konektor | 1 x 4pin Molex Micro-fit 3.0 430250400 |

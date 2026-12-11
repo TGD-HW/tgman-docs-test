@@ -24,7 +24,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 ##Stínění
 ###Postup přípravy a zapojení kabelů
 
-![Shielding connection 1](../../common/img/TGZ-S-400_M1Shielding.webp){: style="width:60%;" }
+![Připojení stínění 1](../../common/img/TGZ-S-400_M1Shielding.webp){: style="width:60%;" }
 
 - Používejte pouze originální kabely TG Drives - pokud možno co nejkratší kabely dle vzájemné vzdálenosti a&nbsp;uspořádání jednotlivých zařízení v&nbsp;rozvaděči.
 - Odstraňte vnější (oranžovou) izolaci v&nbsp;délce 60 až 70 mm od konce kabelu. Dávejte pozor, abyste nepoškodili vrstvu (síťku) stínění kabelu.
@@ -35,18 +35,18 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Vložte motorový kabel do připravených svorek na ocelovém přípravku.
 - Upevněte kabel k plechovému přípravku stahovacími pásky v místě k tomu určeném.
 
-![Shielding connection 2](../../common/img/TGZ-S-400_M1ShieldingDetail.webp){: style="width:30%;" }
-![Shielding connection 3](../../common/img/TGZ-S-400_M1ShieldingDetail1.webp){: style="width:60%;" }
+![Připojení stínění 2](../../common/img/TGZ-S-400_M1ShieldingDetail.webp){: style="width:30%;" }
+![Připojení stínění 3](../../common/img/TGZ-S-400_M1ShieldingDetail1.webp){: style="width:60%;" }
 
 Celkový pohled na sestavu TGZ-S-400 včetně síťového EMC filtru RWMO NCZx.
 
-![Shielding connection 4](../../common/img/TGZ-S-400_shielding1.webp){: style="width:85%;" }
+![Připojení stínění 4](../../common/img/TGZ-S-400_shielding1.webp){: style="width:85%;" }
 
 Celkový pohled na sestavu TGZ-S-400 včetně síťového EMC filtru RWMO NCZx a motorové tlumivky.
 Motorová tlumivka se doporučuje při použití dlouhých motorých kabelů za účelem snížení rušení.
 
-![Shielding connection 5](../../common/img/TGZ-S-400_M1ShieldingChoke1.webp){: style="width:85%;" }
-![Shielding connection 6](../../common/img/TGZ-S-400_M1ShieldingChoke2.webp){: style="width:85%;" }
+![Připojení stínění 5](../../common/img/TGZ-S-400_M1ShieldingChoke1.webp){: style="width:85%;" }
+![Připojení stínění 6](../../common/img/TGZ-S-400_M1ShieldingChoke2.webp){: style="width:85%;" }
 
 ###Technologie stínění
 
@@ -54,7 +54,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:80%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:80%;" }
 
 ###Potlačení rušení
 
@@ -72,4 +72,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

@@ -48,8 +48,8 @@ The actual memory size is contained in the `TGM_System.HEADER.Mem_Size_Data` reg
 The memory can contain user registers, cam data, etc.
 It is most often used by visualization applications running under Windows.
 
-#Functions PLC
-##General description of functions
+##Functions PLC
+###General description of functions
 
 The programming module of the Virtual PLC has 6 functions available.
 These differ in their execution priority and the requirement for their complete execution within one `Cycle_Time`.
@@ -67,14 +67,14 @@ For correct and error-free operation of the Virtual PLC it is necessary that the
 	It is always necessary to provide the return value of the function.
 	See code example of the **Program_02** function.
 	
-##PLC_DATA structure
+###PLC_DATA structure
 The structure is used for communication between TG Motion and PLC.
 TG Motion creates 6 instances of the `PLC_DATA` structure.
 Each of the 6 functions (Program_01 - Program_05, Program_Ini) has just 1 parameter, a pointer to the PLC_DATA structure.
 When a function is called, TG Motion passes it a pointer to the structure instance that belongs to it.
 The PLC_DATA structure contains pointers to shared memories and pointers to TG Motion's internal diagnostic functions.
 
-###Definition of diagnostic functions
+####Definition of diagnostic functions
 
 ``` c
 #ifdef __cplusplus
@@ -95,7 +95,7 @@ typedef int __cdecl RTWPRINTF_EX(int severity, const wchar_t *strFormat, ...);
 #endif
 ```
 
-###Pointers to diagnostic functions
+####Pointers to diagnostic functions
 ``` c
 typedef struct _PLC_IMPORT_FUNCTIONS
 {
@@ -109,7 +109,7 @@ RTWPRINTF_EX *pRtWprintf_Ex;
 } PLC_IMPORT_FUNCTIONS;
 ```
 
-###Custom PLC_DATA structure
+####Custom PLC_DATA structure
 ``` c
 typedef struct _PLC_DATA
 {
@@ -134,12 +134,12 @@ PLC_IMPORT_FUNCTIONS functions; // structure with pointers to diagnostic functio
 } PLC_DATA, *PPLC_DATA;
 ```
 
-##Functions by priority
+###Functions by priority
 In this chapter, the functions are ordered from lowest priority to highest priority.
 The `Program_Ini` function is not a priority in the true sense of the word.
 This function is called only once when starting the Virtual PLC.
 
-###Program_Ini
+####Program_Ini
 Declaration: `long Program_Ini(PLC_DATA *pData)`   
 
 This function is called only once, when the Virtual PLC is started.
@@ -183,7 +183,7 @@ return 1;
 }
 ```
 
-###Program_01
+####Program_01
 
 Declaration: `long Program_01(PLC_DATA *pData)`   
 
@@ -193,7 +193,7 @@ The length of the function execution should not exceed 20&nbsp;% of `Cycle_Time_
 This function is most often used for basic servicing of devices that do not need to be serviced regularly every `Cycle_Time`.
 Function `Program_01` has the lowest priority and can be interrupted at any time by functions `Program_02`, `Program_03`, `Program_04` and `Program_05`.
 
-###Program_02
+####Program_02
 
 Declaration: `long Program_02(PLC_DATA *pData)`   
 
@@ -212,7 +212,7 @@ return 1;
 }
 ```
 
-###Program_03
+####Program_03
 
 Declaration: `long Program_03(PLC_DATA *pData)`   
 
@@ -231,7 +231,7 @@ return 1;
 }
 ```
 
-###Program_04
+####Program_04
 
 Declaration: `long Program_04(PLC_DATA *pData)`   
 
@@ -244,7 +244,7 @@ The execution time of the Program_04 function must not exceed 10&nbsp;% of `Cycl
 !!! info "Warning"
 	The function `SleepFt` must not be called in the function Program_04
 	
-###Program_05
+####Program_05
 
 Declaration: `long Program_05(PLC_DATA *pData)`   
 
@@ -256,7 +256,7 @@ The execution time of the Program_05 function must not exceed 10 μs to ensure t
 !!! info "Warning"
 	The function `SleepFt` must not be called in the function Program_05
 
-##Timing sequence of function calls
+###Timing sequence of function calls
 **Cycle_Time = 250 μs**
 
 ![PLC execution algorithm for Cycle_Time = 250 μs](img/PLC_250us.png){: style="width:40%;" }
@@ -272,7 +272,7 @@ It is evenly divided into 5 equal time periods called regularly every 50 μs.
 
 -	**Time 100 μs**
 	The necessary internal calculations are performed and the desired position data is calculated using PG generators.
-	Then	willfunction Program_05, which will be executed without interruption.
+	Then the function Program_05 is executed without interruption.
 
 -	**Time 150 μs**
 	The necessary internal calculations are performed and the function Program_05 is called, which is executed without interruption.
@@ -338,8 +338,8 @@ It is evenly divided into 10 equal time periods called regularly every 100 μs.
 	In all of these time periods, the necessary internal calculations are performed and the Program_05 function is called, which is executed in its entirety without interruption.
 	If the computing capacity is free during any cycle, the Program_01, Program_02 and Program_03 functions are operated if necessary.
 	
-#Tools for PLC debugging
-##Control Observer
+##Tools for PLC debugging
+###Control Observer
 
 The main tool for debugging the Virtual PLC from the Windows environment is the Control Observer. It is supplied with TG Motion.
 It is a set of utilities developed for TG Motion system diagnostics, PLC debugging and Windows applications.
@@ -365,7 +365,7 @@ Control Observer is a self-executable program `Control_Observer_II.exe` without 
 !!! info "Warning"
 	See the Control Observer chapter for a more detailed description.
 	
-##Console
+###Console
 Diagnostic functions from the `PLC_DATA` structure are used to write to the RTX Server console.
 These are 3 types of diagnostic functions:
 
@@ -373,7 +373,7 @@ These are 3 types of diagnostic functions:
 - dump the value of the lVal variable (value of the long type) into the console
 - output of formatted text to the console
 	
-##Oscilloscope
+###Oscilloscope
 Oscilloscope is a separate utility running in TG Motion.
 It is used to capture the values of the required registers in the exact time interval `Cycle_Time` and store them in the shared memory `TGM_Oscilloscope`.
 This happens immediately after the Program_04 function is executed.
@@ -382,7 +382,7 @@ The Oscilloscope utility in the Control Observer takes care of displaying the ca
 !!! info "Warning"
 	See the Oscilloscope chapter for a more detailed description.
 
-##Windows applications
+###Windows applications
 Applications running under the Windows operating system also have access to shared memory.
 They can be used to read the values of registers or even change them.
 

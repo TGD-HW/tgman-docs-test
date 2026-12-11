@@ -1,3 +1,3 @@
-![TGZ-D-560-3/9 pic](../../common/img/photo_TGZ-D-560-3_9.png){: style="width:50%;" }
+![TGZ-D-560-7/15-UNI – celkový pohled](../../common/img/photo_TGZ-D-560-3_9.png){: style="width:50%;" }
 
 --8<-- "common/marking.md"

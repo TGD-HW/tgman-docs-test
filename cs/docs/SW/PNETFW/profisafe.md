@@ -775,7 +775,7 @@ Při aktivaci STO se současně provedou následující akce:
 
 ### Časový diagram STO
 
-![STO img](../../common/img/STO_timing_diagram_CZ.png)
+![Funkce STO](../../common/img/STO_timing_diagram_CZ.png)
 
 ## SS1 – časově řízené bezpečné zastavení
 
@@ -817,7 +817,7 @@ Aktivní stav SS1 lze vyhodnotit pomocí:
 
 ### Časový diagram SS1
  
-![SS1 img](../../common/img/SS1_timing_diagram_CZ.png)
+![Funkce SS1](../../common/img/SS1_timing_diagram_CZ.png)
 
 ## SOS – bezpečné zastavení provozu
 
@@ -859,9 +859,9 @@ Aktivní stav SOS lze vyhodnotit pomocí:
 
 ### Časový diagram SOS
 
-![SOS img](../../common/img/SOS_timing_diagram_CZ.png)
+![Funkce SOS](../../common/img/SOS_timing_diagram_CZ.png)
 
-![SOS violated img](../../common/img/SOS_timing_violated_CZ.png)
+![Funkce SOS – porušení](../../common/img/SOS_timing_violated_CZ.png)
 
 ## SS2 – bezpečné zastavení 2
 
@@ -901,9 +901,9 @@ Aktivní stav SS2 lze vyhodnotit pomocí:
 
 ### Časový diagram SS2
 
-![SS2 img success](../../common/img/SS2_success_timing_diagram_CZ.png)
+![Funkce SS2 – úspěšné zastavení](../../common/img/SS2_success_timing_diagram_CZ.png)
 
-![SS2 img fail](../../common/img/SS2_fail_timing_diagram_CZ.png)
+![Funkce SS2 – chyba](../../common/img/SS2_fail_timing_diagram_CZ.png)
 
 ## SLS – Bezpečně omezená rychlost
 
@@ -951,7 +951,7 @@ Aktivní stav SLS lze vyhodnotit pomocí:
 
 ### Časový diagram SLS
 
-![SLS img](../../common/img/SLS_timing_diagram_CZ.png)
+![Funkce SLS](../../common/img/SLS_timing_diagram_CZ.png)
 
 ## SLP – Bezpečně omezená poloha
 
@@ -1031,9 +1031,9 @@ Aktivní stav SDI lze vyhodnotit pomocí stavového bitu PROFIsafe SDI+ / SDI- n
 
 ### Časový diagram SDI
 
-![SDI+ img](../../common/img/SDI_plus_timing_diagram_CZ.png)
+![Funkce SDI+](../../common/img/SDI_plus_timing_diagram_CZ.png)
 
-![SDI- img](../../common/img/SDI_minus_timing_diagram_CZ.png)
+![Funkce SDI−](../../common/img/SDI_minus_timing_diagram_CZ.png)
 
 ## SSM – Bezpečné monitorování rychlosti
 
@@ -1070,13 +1070,13 @@ Dolní limit musí být menší nebo roven hornímu limitu.
 
 ### Časový diagram SSM
 
-![SSM img](../../common/img/SSM_timing_diagram_CZ.png)
+![Funkce SSM](../../common/img/SSM_timing_diagram_CZ.png)
 
 ## Bezpečnostní parametry
 
 Všechny bezpečnostní parametry lze nastavit pomocí servisního programu TGZ GUI II.
 
-![TGZ GUI II safety parameters](../../common/img/TGZ_GUI_II_safety_parameters.png)
+![TGZ GUI II – bezpečnostní parametry](../../common/img/TGZ_GUI_II_safety_parameters.png)
 
 Před nastavením bezpečnostních parametrů je nutné se k servopohonu přihlásit heslem (záložka **Tools**, položka **PROFIsafe**, tlačítko **Login** vpravo dole). Výchozí heslo je **tgzsafe** a uživatel jej může změnit. Při změně hesla je důležité si heslo zapamatovat, protože bez něj nelze k bezpečnostním parametrům přistupovat a bezpečnostní funkce nelze správně nakonfigurovat.
 

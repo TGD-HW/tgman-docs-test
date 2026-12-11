@@ -1,8 +1,8 @@
 ##3D náhled
-![TGZ-S-48-60/125-UNI MotSide](img/MotSide.webp){: style="width:70%;" }
+![TGZ-S-48-60/125-UNI – strana s motorovými konektory](img/MotSide.webp){: style="width:70%;" }
 <br>
 <br>
-![TGZ-S-48-60/125-UNI IO side](img/IOside.webp){: style="width:70%;" }
+![TGZ-S-48-60/125-UNI – strana s konektory I/O](img/IOside.webp){: style="width:70%;" }
 
 ##Popis komunikace, vstupů/výstupů a ovládání
 ###Komunikační rozhraní
@@ -49,24 +49,24 @@ ___
 ### Strana komunikace/ethernet/ethercat
 ___
 
-![TGZ-S-48-60/125-UNI ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-60_125-UNI_enetCon.webp){: style="width:80%;" }
+![TGZ-S-48-60/125-UNI – strana s konektory ENET/ECAT/LogicPWR](../../common/img/TGZ-S-48-60_125-UNI_enetCon.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
 -   **X1 - Napájení řídicí části**
 
     ---
-	![Molex Micro-Fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
 	
 	Pohled na protikus ze strany PCB:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires](../../common/img/436450500_60_125_1.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500 s vodiči](../../common/img/436450500_60_125_1.webp){: style="width:90%;" }
 	
 	Pohled na protikus ze strany vodičů:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires back](../../common/img/436450500_60_125_2.webp){: style="width:90%;" }	
+	![Molex Micro-fit 3.0 436450500 s vodiči – zadní pohled](../../common/img/436450500_60_125_2.webp){: style="width:90%;" }	
 	
--    Molex Micro-Fit 3.0 - 436450500. Doporučené krimpovací kontakty [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 436450500. Doporučené krimpovací kontakty [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -83,7 +83,7 @@ ___
 ### Strana CAN/IO/SD
 ___
 
-![IO/CAN/SD connectors](../../common/img/TGZ-S-48-60_125-UNI_IO.webp){: style="width:80%;" }
+![Konektory IO/CAN/SD](../../common/img/TGZ-S-48-60_125-UNI_IO.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
@@ -92,13 +92,13 @@ ___
     ---
 	Pohled zezadu (strana kabelu)   
 	
-	![X8 pinout](../../common/img/1277370000.svg){: style="width:100%;" }
+	![Zapojení konektoru X8](../../common/img/1277370000.svg){: style="width:100%;" }
 	3D pohled zezadu   
 	
-	![X8 pinout 3D](../../common/img/1277370000_1.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – 3D pohled](../../common/img/1277370000_1.svg){: style="width:100%;" }
 	Pohled zepředu (strana TGZ)   
 	
-	![X8 pinout front](../../common/img/1277370000_2.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – čelní pohled](../../common/img/1277370000_2.svg){: style="width:100%;" }
 
 	Detailní soupis parametrů 
 	[digitálních vstupů DI1-8](../../common/commonHW_DI.md#commonDI1-8), 
@@ -121,7 +121,7 @@ ___
 
     ---
 	
-	![uSD card connector](../../common/img/uSD.png){: style="width:60%;" }
+	![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:60%;" }
 
 -    Použijte standardní microSD kartu. Karta je součástí dodávky servozesilovače TGZ. Více informací naleznete v sekci [SD karty](../TGZ_SW/SD/SD.md#SDparams).
 
@@ -129,13 +129,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu)   
-	![CAN connector](../../common/img/1277270000.svg){: style="width:25%;" }
+	![Konektor CAN](../../common/img/1277270000.svg){: style="width:25%;" }
 	
 	3D pohled zezadu   
-	![CAN connector](../../common/img/1277270000_1.svg){: style="width:45%;" }
+	![Konektor CAN](../../common/img/1277270000_1.svg){: style="width:45%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![CAN connector](../../common/img/1277270000_2.svg){: style="width:35%;" }
+	![Konektor CAN](../../common/img/1277270000_2.svg){: style="width:35%;" }
 
 -    Weidmüller B2CF 3.50/04/180 SN OR BX
 
@@ -174,7 +174,7 @@ ___
 ### Strana motor/feedback
 ___
 
-![Feedback connectors](../../common/img/TGZ-S-48-60_125-UNI_FBconns.webp){: style="width:80%;" }
+![Konektory zpětné vazby](../../common/img/TGZ-S-48-60_125-UNI_FBconns.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
@@ -182,13 +182,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu) 	
-	![FBE connector](../../common/img/1277320000.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000.svg){: style="width:60%;" }
 	
 	3D pohled zezadu   
-	![FBE connector](../../common/img/1277320000_1.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000_1.svg){: style="width:60%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FBE connector](../../common/img/1277320000_2.svg){: style="width:60%;" }	
+	![Konektor FBE](../../common/img/1277320000_2.svg){: style="width:60%;" }	
 
 -    Weidmüller B2CF 3.50/12/180 SN OR BX
 
@@ -203,13 +203,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB1 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB1 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB1 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -224,13 +224,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB2 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB2 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB2 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -244,7 +244,7 @@ ___
 
     ---
 	
-	![DC bus connection](../../common/img/TGZ-S-48-60_125-UNI_X3DC.webp){: style="width:80%;" }
+	![Připojení DC sběrnice](../../common/img/TGZ-S-48-60_125-UNI_X3DC.webp){: style="width:80%;" }
 
 -    Pressfit M5 - doporučené kabelové oko [JST GS5-10](https://www.tme.eu/cz/details/gs5-10/konektory-neizolovane/jst/)
 
@@ -265,7 +265,7 @@ ___
 
     ---
 	
-	![Motor connection](../../common/img/TGZ-S-48-60_125-UNI_X3mot.webp){: style="width:80%;" }
+	![Připojení motoru](../../common/img/TGZ-S-48-60_125-UNI_X3mot.webp){: style="width:80%;" }
 
 -    Pressfit M5 - doporučené kabelové oko [JST GS5-10](https://www.tme.eu/cz/details/gs5-10/konektory-neizolovane/jst/)
 
@@ -284,17 +284,17 @@ ___
 	
 	Pohled na PCB konektor:
 	
-	![Brake connector](../../common/img/430450401.webp){: style="width:60%;" }
+	![Konektor brzdy](../../common/img/430450401.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany PCB:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 s vodiči](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany vodičů:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 s vodiči – strana kabelu](../../common/img/430250400.webp){: style="width:60%;" }
 	
--    Molex Micro-Fit 3.0 - 430250400. Doporučené krimpovací kontakty [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
+-    Molex Micro-fit 3.0 430250400. Doporučené krimpovací kontakty [Molex 43030](https://www.molex.com/en-us/part-list/43030). [^4]
 
 	---
 
@@ -308,4 +308,4 @@ ___
 		Přizpůsobte typ krimpů zvolenému průřezu vodiče.
 		
 </div>
-[^4]: Při krimpování a zapojování konektorů systému Molex Micro-Fit postupujte dle [Aplikačního návodu Molex Micro-Fit](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf) a použijte krimpovací nástroj [638190000](https://www.molex.com/en-us/products/part-detail/638190000).
+[^4]: Při krimpování a zapojování konektorů systému Molex Micro-fit postupujte dle [Aplikačního návodu Molex Micro-fit](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf) a použijte krimpovací nástroj [638190000](https://www.molex.com/en-us/products/part-detail/638190000).

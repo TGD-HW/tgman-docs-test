@@ -6,7 +6,7 @@
 | Constant current on one axis | 3 A |
 | Maximum output current (max. 5s) | 9 A |
 | Losses at rated load | 30 W |
-| Pracovní spínací frekvence | 20 kHz |
+| Switching frequency | 20 kHz |
 | Protection level | IP20 |
 | Ambient operating temperature | 0 ~ 40 °C |
 | **COMMUNICATION** |   |

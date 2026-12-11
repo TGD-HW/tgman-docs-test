@@ -1,15 +1,15 @@
 ##3D náhled
-![3D view IO side](img/IOside.svg){: style="width:70%;" }
+![3D pohled – strana I/O](img/IOside.svg){: style="width:70%;" }
 <br>
 <br>
-![3D view FB side](img/MotSide.svg){: style="width:70%;" }
+![3D pohled – strana zpětné vazby](img/MotSide.svg){: style="width:70%;" }
 
 ##Konektory
 ___
 ### Strana silových konektorů
 ___
 
-![PWR connections](../../common/img/TGS-560-50_100_PWR.webp){: style="width:70%;" }
+![Připojení napájení](../../common/img/TGS-560-50_100_PWR.webp){: style="width:70%;" }
 
 
 <div class="grid cards" markdown>
@@ -18,7 +18,7 @@ ___
 
     ---
 	
-	![PWR connector](../../common/img/2636-1107.webp){: style="width:80%;" }
+	![Napájecí konektor](../../common/img/2636-1107.webp){: style="width:80%;" }
 
 -   Wago 2636-1107
 
@@ -29,7 +29,7 @@ ___
 -   **X4 - DC bus konektor**
 
     ---
-	![ENET/ECAT/LogicPWR connectors](../../common/img/D560DCbusCon.svg){: style="width:70%;" }
+	![Konektory ENET/ECAT/LogicPWR](../../common/img/D560DCbusCon.svg){: style="width:70%;" }
 
 -    Šroubovací svorky M8
 
@@ -43,7 +43,7 @@ ___
 ### Strana napájení řízení, kontrolních výstupů, term.
 ___
 
-![Motor/Feedback connectors](../../common/img/TGS-560-50_100_Topside.webp){: style="width:70%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGS-560-50_100_Topside.webp){: style="width:70%;" }
 
 <div class="grid cards" markdown>
 
@@ -51,7 +51,7 @@ ___
 
     ---
 	
-	![24V connector](../../common/img/1941040000.webp){: style="width:50%;" }
+	![Konektor 24 V](../../common/img/1941040000.webp){: style="width:50%;" }
 
 -    Weidmüller BCZ 3.81/05/180F SN OR BX
 
@@ -66,12 +66,12 @@ ___
 		
 	Pohled na konektor zezadu (strana vodičů)
 	
-	![DO](../../common/img/1792970000_1.webp){: style="width:60%;" }
-	![DO1](../../common/img/1792970000_2.webp){: style="width:60%;" }
+	![Digitální výstup](../../common/img/1792970000_1.webp){: style="width:60%;" }
+	![Digitální výstup DO1](../../common/img/1792970000_2.webp){: style="width:60%;" }
 		
 	Pohled na konektor zepředu (z pohledu TGS)
 	
-	![DO2](../../common/img/1792970000_3.webp){: style="width:60%;" }
+	![Digitální výstup DO2](../../common/img/1792970000_3.webp){: style="width:60%;" }
 	
 -    Weidmüller BCZ 3.81/04/180 SN BK BX
 
@@ -83,7 +83,7 @@ ___
 
     ---
 	
-	![DO](../../common/img/DS03-254-04BE.webp){: style="width:40%;" }
+	![Digitální výstup](../../common/img/DS03-254-04BE.webp){: style="width:40%;" }
 
 -    DIP switch 4 pozice
 

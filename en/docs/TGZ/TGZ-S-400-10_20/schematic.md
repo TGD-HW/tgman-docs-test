@@ -1,6 +1,6 @@
 ##Single TGZ-S-400 device schematic
 <div class="viewer-container">
-<img src="img/schematic.webp" class="viewer-skip" alt="Example schematic"/>
+<img src="img/schematic.webp" class="viewer-skip" alt="Wiring schematic TGZ-S-400-10/20-UNI"/>
 </div>
 
 ##Multiple TGZ-S-400 devices connection with an input EMC filter

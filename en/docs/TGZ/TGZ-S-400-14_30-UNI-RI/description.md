@@ -84,9 +84,9 @@ ___
 -   **X11 - Feedback 3 - RS422**
 
     ---
-    ![Molex ClikMate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     --8<-- "common/X11_FB3_10pin_ClikMate.md"
 	
@@ -96,27 +96,27 @@ ___
 -   **X12 - Ethernet UDP - service**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
 -   **X13 - EtherCAT 2 - Fieldbus out**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
 -   **X14 - EtherCAT 1 - Fieldbus in**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 	
@@ -135,7 +135,7 @@ ___
     ---
 	![DITTL + AIN + PT1000](../../common/img/5031491200.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
 	---
 
@@ -151,7 +151,7 @@ ___
     ---
 	![ENET/ECAT/LogicPWR connectors](../../common/img/5031491800.svg){: style="width:100%;" }
 
--    Molex ClikMate 5031491800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
 	---
 
@@ -177,7 +177,7 @@ ___
 	
 	![CAN connector](../../common/img/5031490800.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031490800 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     ---
 
@@ -222,7 +222,7 @@ ___
 	
 	![FBE connector](../../common/img/5031491200.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491200 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
 	---
 
@@ -236,7 +236,7 @@ ___
 	
 	![FB1 connector](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     ---
 
@@ -255,7 +255,7 @@ ___
 	
 	![FB2 connector](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491000 - recommended crimping contacts [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     ---
 
@@ -314,4 +314,4 @@ ___
 
 </div>
 
-[^1]: When crimping and connecting the Molex Clik-Mate connectors, follow the [Molex Clik-Mate Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) and use the recommended crimping tool [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400)
+[^1]: When crimping and connecting the Molex CLIK-Mate connectors, follow the [Molex CLIK-Mate Application Guide](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) and use the recommended crimping tool [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400)

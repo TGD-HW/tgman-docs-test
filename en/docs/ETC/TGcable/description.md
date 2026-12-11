@@ -60,7 +60,7 @@
 <br>
 
 ###Z21 - TGZ-S-48-50/100 RI connection with iTEC {#Z21}
-![iTec](img/RI_itec_09P_Y 2.svg){: style="width:100%;" }   
+![iTec](img/RI_itec_09P_Y_2.svg){: style="width:100%;" }   
 
 INTERCONTEC 09P_Y    
 
@@ -80,7 +80,7 @@ INTERCONTEC 09P_Y
 </div>	
 
 ###Z22 - TGZ-S-48-50/100 RI connection with straight connector / S1 / S2 / S3 / S4 (08p) {#Z22}
-![08p](img/RI_intercontec_08P 3.svg){: style="width:100%;" }   
+![08p](img/RI_intercontec_08P_3.svg){: style="width:100%;" }   
 
 INTERCONTEC BSTA 08p     
 
@@ -100,7 +100,7 @@ INTERCONTEC BSTA 08p
 </div>
 
 ###Z23 - TGZ-S-48-50/100 RI connection with straight connector 1.5 / S4 vel. 1.5 (CSTA 8p) {#Z23}
-![CSTA](img/RI_intercontec_CSTA_08P 1.svg){: style="width:100%;" }   
+![CSTA](img/RI_intercontec_CSTA_08P_1.svg){: style="width:100%;" }   
 
 INTERCONTEC CSTA 8p     
 
@@ -120,7 +120,7 @@ INTERCONTEC CSTA 8p
 </div>
 
 ###Z24 - TGZ-S-48-50/100 RI connection with Amp TVP00RW-15-05P acc. MIL-DTL-38999 III {#Z24}
-![amp15](img/RI_amphenol_TVP00RW_15_05P 1.svg){: style="width:100%;" }   
+![amp15](img/RI_amphenol_TVP00RW_15_05P_1.svg){: style="width:100%;" }   
 
 Amphenol TVP00RW-15-05P   
 
@@ -140,7 +140,7 @@ Amphenol TVP00RW-15-05P
 </div>
 
 ###Z25 - TGZ-S-48-50/100 RI connection with ITT-Cannon 24-11 {#Z25}
-![itt](img/RI_ITT_Cannon_24_11 1.svg){: style="width:100%;" }   
+![itt](img/RI_ITT_Cannon_24_11_1.svg){: style="width:100%;" }   
 
 ITT-Cannon 24-11   
 
@@ -165,7 +165,7 @@ Below you can find the wiring diagram for the BISS interface.
 The first line of the connector name on the servo amplifier side is assigned to the TGZ-S-48-100/250 and TGZ-S-48-100/300.
 The second line of the connector name is assigned to the TGZ-S-48-50/100.   
 
-![BISS](img/RI_amphenol_TVP00RW_17_06p 1.svg){: style="width:100%;" }   
+![BISS](img/RI_amphenol_TVP00RW_17_06p_1.svg){: style="width:100%;" }   
 
 TVP00RW-17-06P     
 

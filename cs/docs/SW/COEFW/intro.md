@@ -1,5 +1,5 @@
-![ECAT logo](../../common/img/ECATlogo1.png){: style="width:30%;" }
-![CANopen logo](../../common/img/CANopenLogo1.png){: style="width:30%;" }   
+![Logo EtherCAT](../../common/img/ECATlogo1.png){: style="width:30%;" }
+![Logo CANopen](../../common/img/CANopenLogo1.png){: style="width:30%;" }   
 
 EtherCAT je registrovaná ochranná známka a patentovaná technologie, licencovaná společností Beckhoff Automation GmbH.
 CANopen a CiA jsou registrované ochranné známky společnosti CAN in Automation.

@@ -86,7 +86,7 @@ Poté je možné odeslat další zprávu.
         <td bgcolor="#F2F2F2" style="color: black;">Kontrolní registr příjmu.</td>
     </tr>
     <tr>
-        <td bgcolor="#F2F2F2" style="color: black;">CAN_Recieve_Buffx_ID</td>
+        <td bgcolor="#F2F2F2" style="color: black;">CAN_Receive_Buffx_ID</td>
         <td bgcolor="#F2F2F2" style="color: black;">Příjem ID pro vyrovnávací paměť x (x = 1 - 8).</td>
     </tr>
     <tr>
@@ -105,12 +105,12 @@ Poté je možné odeslat další zprávu.
 
 K dispozici je 8 vyrovnávacích pamětí pro příjem zpráv.
 Ne všechny zprávy z CAN jsou přijímány, ale pouze ty, na které jsou nastaveny vyrovnávací paměti.
-`CAN_Recieve_Buff0_ID` (nebo jiná zvolená vyrovnávací paměť) je nastavena na požadované ID.
+`CAN_Receive_Buff0_ID` (nebo jiná zvolená vyrovnávací paměť) je nastavena na požadované ID.
 Do této vyrovnávací paměti se nahraje zpráva s odpovídajícím ID.
 Následně zápis `0x1000` do registru `CAN_Receive_Control` resetuje příjem zpráv a přijme změny `CAN_Receive_Buffx_ID`.
 Poté, co systém zprávu zpracuje, musí být hodnota registru `CAN_Receive_Control` nastavena na `0`.
 Po přijetí zprávy se bit pro konkrétní vyrovnávací paměť nastaví v registru `CAN_Status`.
-Pro potvrzení přijetí zprávy je v registru `AN_Recieve Control` nastaven odpovídající bit vyrovnávací paměti (stejný bit jako v `CAN_Status`).
+Pro potvrzení přijetí zprávy je v registru `AN_Receive Control` nastaven odpovídající bit vyrovnávací paměti (stejný bit jako v `CAN_Status`).
 Po zpracování systémem musí být registry znovu resetovány.
 
 !!! Note "Poznámka"

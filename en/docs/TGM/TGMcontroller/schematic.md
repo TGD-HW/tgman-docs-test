@@ -1,1 +1,1 @@
-![Example schematic](img/schematic.png){: style="width:100%;" }
+![Wiring schematic TGMcontroller](img/schematic.png){: style="width:100%;" }

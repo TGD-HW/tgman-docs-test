@@ -5,7 +5,7 @@
 | **CONNECTORS** |   |
 | USB | 4 x USB 2.0, microUSB |
 | HDMI | standard A |
-| Power | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN BK BX |
+| Power | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN OR BX |
 | **DISPLAY** |   |
 | Size | 7 inches |
 | Viewing Angles | 170° |

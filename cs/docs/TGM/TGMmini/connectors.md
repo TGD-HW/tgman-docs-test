@@ -3,7 +3,7 @@ ___
 ### Strana komunikace/ethernet/ethercat
 ___
 
-![TGMmini power side](img/PWRside.png){: style="width:60%;" }
+![TGMmini – strana s napájením](img/PWRside.png){: style="width:60%;" }
 
 
 <div class="grid cards" markdown>
@@ -11,7 +11,7 @@ ___
 -   **X3 - Napájení řídicí části**
 
     ---
-	![24V connector 2439670000](../../common/img/2439670000.svg){: style="width:60%;" }
+	![Konektor 24 V 2439670000](../../common/img/2439670000.svg){: style="width:60%;" }
 
 -    Weidmüller BLF 2.50/04/180 SN OR BX
 
@@ -24,7 +24,7 @@ ___
 
     ---
 	
-	![CAN connector](../../common/img/1277270000.svg){: style="width:25%;" }
+	![Konektor CAN](../../common/img/1277270000.svg){: style="width:25%;" }
 
 -    Weidmüller BCZ 3.81/04/180 SN OR BX
 
@@ -38,7 +38,7 @@ ___
 ### Strana IO/USB/SD {#TGMmini_IOside}
 ___
 
-![TGMmini IO side](img/IOside.png){: style="width:60%;" }
+![TGMmini – strana s konektory I/O](img/IOside.png){: style="width:60%;" }
 
 
 <div class="grid cards" markdown>
@@ -47,7 +47,7 @@ ___
 
     ---
 	
-	![DI connector](../../common/img/1277310000.svg){: style="width:60%;" }
+	![Konektor digitálních vstupů](../../common/img/1277310000.svg){: style="width:60%;" }
 
 -    Weidmüller B2CF 3.50/10/180 SN OR BX
 
@@ -59,7 +59,7 @@ ___
 
     ---
 	
-	![DO connector](../../common/img/1277310000.svg){: style="width:60%;" }
+	![Konektor digitálních výstupů](../../common/img/1277310000.svg){: style="width:60%;" }
 
 -    Weidmüller B2CF 3.50/10/180 SN OR BX
 
@@ -73,16 +73,16 @@ ___
 		V případě, že je zemnící vodič přerušen, na všech výstupech se po cca jedné sekundě objeví přibližně 21&nbsp;V. 
 		Výstupy pak můžou sepnout připojené zařízení a přepnout je tak do nechtěného stavu. 
 		Pokud by bylo potřeba tento stav ošetřit, je potřeba připojit zemnící vodič přes bezpečnostní relé (např. OMRON K8AKAS1), které bude monitorovat proud tekoucí do výstupního obvodu TGMmini. 
-		**TGDrives, s.r.o. nenese žádnou zodpovědnost za nesprávně zapojené napájení TGMmini a za případné následné chybové situace. 
+		**TG Drives, s.r.o. nenese žádnou zodpovědnost za nesprávně zapojené napájení TGMmini a za případné následné chybové situace. 
 		Správné a bezchybné zapojení je plně v kompetenci uživatele TGMmini a musí být provedeno odborným pracovníkem s příslušnou kvalifikací pro montáž elektrických zařízení.**
 	
 -   **S1 - CAN terminace linky**
 
     ---
 	
-	![CAN termination switch](../../common/img/BPA01B.png){: style="width:40%;" }
+	![Přepínač zakončení CAN](../../common/img/BPA01B.png){: style="width:40%;" }
 
--    DIP switch
+-    DIP přepínač
 
     ---
 

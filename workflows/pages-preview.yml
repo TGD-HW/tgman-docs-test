@@ -1,0 +1,61 @@
+# Test copy of the manual on GitHub Pages, with the same /docs/cs/ and /docs/en/ structure:
+#   https://<owner>.github.io/<repo>/docs/cs/...   https://<owner>.github.io/<repo>/docs/en/...
+# Pages are marked noindex, so search engines ignore the copy.
+#
+# Use it in a separate test repository (Pages serves one site per repository, and the
+# tgmanGH repository's Pages still serves the live manual). In that repository:
+#   Settings > Pages > Source: "GitHub Actions"
+#   Settings > Secrets and variables > Actions > Variables: DOCS_PAGES_PREVIEW = true
+name: preview on GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    if: vars.DOCS_PAGES_PREVIEW == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}docs/
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0      # full history: sitemap <lastmod> comes from git
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install "zensical==0.1.6"
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build for the Pages address
+        run: python tools/site.py build --base-url "${{ steps.pages.outputs.base_url }}/docs/" --noindex
+
+      - name: Put the site under /docs/
+        run: |
+          mkdir pages
+          mv site pages/docs
+          printf '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=docs/"><a href="docs/">docs</a>\n' > pages/index.html
+          touch pages/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: pages
+
+      - id: deployment
+        uses: actions/deploy-pages@v5

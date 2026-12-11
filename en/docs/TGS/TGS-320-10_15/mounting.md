@@ -9,4 +9,4 @@ Below are the dimensions and position of the individual mounting elements of bot
 ##Distances
 For the TGS-320-10/15 power supply module together with the TGZ-320 servo amplifier it is recommended to keep a minimum horizontal distance between the individual devices of at least 10&nbsp;mm, the recommended vertical distance is at least 80&nbsp;pmm.
 
-![TGZ-D-320 Distance](../../common/img/placement4.png){: style="width:60%;" }
+![TGS-320-10/15 Distance](../../common/img/placement4.png){: style="width:60%;" }

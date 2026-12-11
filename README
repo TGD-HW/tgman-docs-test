@@ -7,13 +7,16 @@ Built with Zensical (https://zensical.org), one project per language:
   overrides/                    theme overrides shared by both languages
   tables/                       parameter tables (xlsx) and the scripts that turn them into Markdown
   tools/site.py                 serve / build / redirects
-  tools/sync_from_mkdocs.py     refresh cs/ and en/ from the MkDocs repository (tgmanGH) during the transition
+  tools/sync_from_mkdocs.py     old one-way import from tgmanGH; disabled (needs --overwrite-zen)
   DEPLOY.md                     server, GitHub Actions and search engine setup
 
 Setup (Windows, once):
   py -3.14 -m venv .venv
   .venv\Scripts\activate
   pip install zensical==0.1.6 openpyxl markdown
+
+TGmanZen is the source of the manual: edit cs/docs, en/docs and tables/*.xlsx here.
+Do not run sync_from_mkdocs.py any more - it would overwrite these edits.
 
 Work:
   python tools\site.py serve      http://localhost:8000/docs/  (both languages, live reload)

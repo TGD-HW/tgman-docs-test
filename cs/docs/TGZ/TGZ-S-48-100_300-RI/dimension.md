@@ -1,2 +1,11 @@
+<!-- dimensions table: generated from the drawings -->
+Hlavní rozměry TGZ-S-48-100/300-RI v milimetrech podle rozměrových výkresů níže.
+
+| Rozměr | Hodnota [mm] |
+| :--- | ---: |
+| Šířka | 135 |
+| Výška | 179 |
+| Hloubka | 79 |
+
 <!--## Rozměry zařízení-->
-![TGZ-S-48-100 Dimensions](img/dim.webp){: style="width:80%;" }
+![Rozměrový výkres TGZ-S-48-100/300-RI](img/dim.webp){: style="width:80%;" }

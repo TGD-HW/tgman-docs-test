@@ -1,5 +1,5 @@
 <div class="viewer-container">
-	<img src="img/schematic.webp" class="viewer-skip">
+	<img src="img/schematic.webp" class="viewer-skip" alt="Wiring schematic TGZ-S-48-100/250-UNIR-RI">
 </div>
 
 An example schematic of the servoamplifier with resolver position feedback.

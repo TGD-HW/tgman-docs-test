@@ -14,7 +14,7 @@ M_{I,peak} = 1414 \cdot I_{max} (A) \approx 2 \cdot 1414 \cdot I_{n} (A)
 $$
 
 , where I<sub>n</sub> is the nominal motor current,
-I<sub>max</sub> is maximum efective motor current.
+I<sub>max</sub> is maximum effective motor current.
 
 ##Current regulator {#CurrentRegulatorSetting}
 ###Parameter `C-K` – current controller proportional gain

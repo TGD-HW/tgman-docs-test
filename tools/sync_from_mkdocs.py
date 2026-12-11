@@ -264,6 +264,10 @@ def patch_generator(path):
 # ------------------------------------------------------------------ main
 
 def main():
+    if "--overwrite-zen" not in sys.argv:
+        sys.exit("TGmanZen is now the source of the manual (cs/docs, en/docs are edited here).\n"
+                 "This script would replace them with the MkDocs repo and undo those edits.\n"
+                 "Only if that is really wanted: add --overwrite-zen")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         sys.exit(__doc__)

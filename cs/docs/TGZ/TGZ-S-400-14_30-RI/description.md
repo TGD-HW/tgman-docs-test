@@ -1,8 +1,8 @@
 ##3D náhled
-![3D view IO side](img/IOside.webp){: style="width:70%;" }
+![3D pohled – strana I/O](img/IOside.webp){: style="width:70%;" }
 <br>
 <br>
-![3D view motor side](img/MotSide.webp){: style="width:70%;" }
+![3D pohled – strana motoru](img/MotSide.webp){: style="width:70%;" }
 
 ##Popis komunikace, vstupů/výstupů a ovládání:
 ###Komunikační rozhraní
@@ -57,7 +57,7 @@ ___
 ### Strana komunikace
 ___
 
-![ENET/ECAT/LogicPWR connectors](../../common/img/TGZ-S-400-14_30-RI_enetCon.webp){: style="width:60%;" }
+![Konektory ENET/ECAT/LogicPWR](../../common/img/TGZ-S-400-14_30-RI_enetCon.webp){: style="width:60%;" }
 
 
 <div class="grid cards" markdown>
@@ -69,7 +69,7 @@ ___
 	
 	![1941040000](../../common/img/1941040000.webp){: style="width:60%;" }   
 	
-	![1941040000_1](../../common/img/1941040000_1.webp){: style="width:60%;" }	
+	![1941040000 – pohled 2](../../common/img/1941040000_1.webp){: style="width:60%;" }	
 
 -    Weidmüller BCZ 3.81/05/180F SN OR BX
 
@@ -84,9 +84,9 @@ ___
 -   **X11 - Zpětná vazba 3 - RS422**
 
     ---
-    ![Molex ClikMate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     --8<-- "common/X11_FB3_10pin_ClikMate.md"
 	
@@ -96,9 +96,9 @@ ___
 -   **X12 - Ethernet UDP - servisní**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
@@ -108,7 +108,7 @@ ___
 ### Strana IO/SD
 ___
 
-![IO/CAN/SD connectors](../../common/img/TGZ-S-400-14_30-RI_IO.webp){: style="width:60%;" }
+![Konektory IO/CAN/SD](../../common/img/TGZ-S-400-14_30-RI_IO.webp){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -117,7 +117,7 @@ ___
     ---
 	![DITTL + AIN + PT1000](../../common/img/5031491200.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
 	---
 
@@ -131,9 +131,9 @@ ___
 -   **X8 - Digitální I/O**
 
     ---
-	![ENET/ECAT/LogicPWR connectors](../../common/img/5031491800.svg){: style="width:100%;" }
+	![Konektory ENET/ECAT/LogicPWR](../../common/img/5031491800.svg){: style="width:100%;" }
 
--    Molex ClikMate 5031491800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
 	---
 
@@ -147,7 +147,7 @@ ___
 -   **X9 - MicroSD slot**
 
     ---
-	![uSD card connector](../../common/img/uSD.png){: style="width:40%;" }
+	![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:40%;" }
 
 -   V servozesilovačích typu "RI" není primárně doporučeno používat microSD slot u zařízení, kde se předpokládají velké vibrace.
 	SD karta není u těchto verzí součástí dodávky.
@@ -182,7 +182,7 @@ ___
 ### Strana FB/motor
 ___
 
-![Motor/Feedback connectors](../../common/img/TGZ-S-400-14_30-RI_FBconns.webp){: style="width:60%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGZ-S-400-14_30-RI_FBconns.webp){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -190,9 +190,9 @@ ___
 
     ---
 	
-	![FBE connector](../../common/img/5031491200.svg){: style="width:80%;" }
+	![Konektor FBE](../../common/img/5031491200.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
 	---
 
@@ -204,9 +204,9 @@ ___
 
     ---
 	
-	![FB1 connector](../../common/img/5031491000.svg){: style="width:80%;" }
+	![Konektor FB1](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     ---
 
@@ -223,9 +223,9 @@ ___
 
     ---
 	
-	![FB2 connector](../../common/img/5031491000.svg){: style="width:80%;" }
+	![Konektor FB2](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
+-    Molex CLIK-Mate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^1]
 
     ---
 
@@ -246,7 +246,7 @@ ___
 
     ---
 	
-	![Motor connector](../../common/img/1095720000.svg){: style="width:70%;" }
+	![Motorový konektor](../../common/img/1095720000.svg){: style="width:70%;" }
 	
 	!!! info "Statická motorová brzda"
 
@@ -266,11 +266,11 @@ ___
 
     ---
 	
-	![PWR connector](../../common/img/1095780000.svg){: style="width:100%;" }
+	![Napájecí konektor](../../common/img/1095780000.svg){: style="width:100%;" }
 	
 	Konektor X2 je standardně dodáván včetně propojovacích vodičů v konfiguraci pro použítí interního brzdného odporu.
 	
-	![PWR connector](../../common/img/1095780000jumper.svg){: style="width:100%;" }   
+	![Napájecí konektor](../../common/img/1095780000jumper.svg){: style="width:100%;" }   
 	
 	V případě použití externího brzdného rezistoru je nutné odstranit propojovací vodiče a rezistor připojit dle [schématu](schematic.md).	
 
@@ -283,4 +283,4 @@ ___
 
 </div>
 
-[^1]: Při krimpování a zapojování konektorů systému Molex Clik-Mate postupujte dle [Aplikačního návodu Molex Clik-Mate](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) a použijte krimpovací nástroj [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400).
+[^1]: Při krimpování a zapojování konektorů systému Molex CLIK-Mate postupujte dle [Aplikačního návodu Molex CLIK-Mate](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) a použijte krimpovací nástroj [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400).

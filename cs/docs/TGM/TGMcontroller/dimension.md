@@ -1,2 +1,2 @@
 <!--## Rozměry zařízení-->
-![TGZcontroller dimensions](img/dim.png){: style="width:70%;" }
+![Rozměry TGZcontroller](img/dim.png){: style="width:70%;" }

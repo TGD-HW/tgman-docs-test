@@ -2,7 +2,7 @@
 The L-profile allows variable mounting of the servoamplifier in the control cabinet or directly on the machine.
 Below are the dimensions and position of the individual mounting elements.
 
-![TGZ-D-560-10/20 Mounting](img/mounting.webp){: style="width:70%;" }
+![TGZ-D-560-10/20-UNI Mounting](img/mounting.webp){: style="width:70%;" }
 
 --8<-- "common/mechMounting.md"
 

@@ -1,3 +1,13 @@
-![TGZ-S-48-100 Dimensions no connectors](img/dim1.webp){: style="width:60%;" }
+<!-- dimensions table: generated from the drawings -->
+Hlavní rozměry TGZ-S-48-100/250-UNI-RI v milimetrech podle rozměrových výkresů níže.
+
+| Rozměr | Hodnota [mm] |
+| :--- | ---: |
+| Šířka | 135 |
+| Výška desky plošných spojů | 170 |
+| Výška | 182 |
+| Hloubka | 78,6 |
+
+![Rozměrový výkres TGZ-S-48-100/250-UNI-RI – bez konektorů](img/dim1.webp){: style="width:60%;" }
 <br>
-![TGZ-S-48-100 Dimensions with connectors](img/dim2.webp){: style="width:60%;" }
+![Rozměrový výkres TGZ-S-48-100/250-UNI-RI – s konektory](img/dim2.webp){: style="width:60%;" }

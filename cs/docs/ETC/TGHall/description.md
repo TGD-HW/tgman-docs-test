@@ -7,23 +7,23 @@ Zárověň je možné napětí 5&nbsp;V využít i na jiné účely.
 Spotřeba závisí na způsobu využití Hallových snímačů a na spotřebě ostatních připojených snímačů.
 Pro převod napětí je spotřeba proudu cca 50&nbsp;mA.
 
-![3D view](img/3Dview.png){: style="width:50%;" }
+![3D pohled](img/3Dview.png){: style="width:50%;" }
 
 <br>
 
-![Top view](img/TopSignals.png){: style="width:50%;" }
+![Pohled shora](img/TopSignals.png){: style="width:50%;" }
 
 <br>
 
-![Top dimensions](img/TopDimm.png){: style="width:50%;" }
+![Rozměry – pohled shora](img/TopDimm.png){: style="width:50%;" }
 
 <br>
 
-![Side dimensions](img/SideDimm1.png){: style="width:50%;" }
+![Rozměry – boční pohled](img/SideDimm1.png){: style="width:50%;" }
 
 <br>
 
-![Side dimensions](img/SideDimm2.png){: style="width:50%;" }
+![Rozměry – boční pohled](img/SideDimm2.png){: style="width:50%;" }
 
 
 

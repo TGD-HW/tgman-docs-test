@@ -1,8 +1,8 @@
 ##3D náhled
-![TGZ-S-48-50/100RI connectors 1](img/IOside.webp){: style="width:80%;" }
-![TGZ-S-48-50/100RI connectors 2](img/MotSide.webp){: style="width:90%;" }
+![Konektory TGZ-S-48-50/100-UNI-RI – pohled 1](img/IOside.webp){: style="width:80%;" }
+![Konektory TGZ-S-48-50/100-UNI-RI – pohled 2](img/MotSide.webp){: style="width:90%;" }
 ##Blokové schéma s připojením hlavních rozhraní
-![TGZ-S-48-50/100RI connectors](img/blokDiagram.webp){: style="width:70%;" }
+![Konektory TGZ-S-48-50/100-UNI-RI](img/blokDiagram.webp){: style="width:70%;" }
 
 !!! note "Poznámka"
 	Externí teplotní čidlo PT1000 se používá k měření teploty motoru.
@@ -62,25 +62,25 @@ ___
 ### Strana komunikace/ethernet/ethercat
 ___
 
-![TGZ-S-48-50/100 ENET/ECAT/LogicPWR side](../../common/img/TGZ-S-48-50_100-UNI-RI_enetCon.webp){: style="width:80%;" }
+![TGZ-S-48-50/100-UNI-RI – strana s konektory ENET/ECAT/LogicPWR](../../common/img/TGZ-S-48-50_100-UNI-RI_enetCon.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
 -   **X1 - Napájení řídicí části**
 
     ---
-    ![Molex Microlock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
+    ![Molex Micro-lock 5055700501](../../common/img/5055700501.svg){: style="width:70%;" }
 	
--    Molex Microlock 5055700501 - doporučené krimpovací kontakty [Molex 505572](https://www.molex.com/en-us/part-list/505572) [^3]
+-    Molex Micro-lock 5055700501 - doporučené krimpovací kontakty [Molex 505572](https://www.molex.com/en-us/part-list/505572) [^3]
 
     --8<-- "common/X1_24V_5pin_Microlock.md"
 
 -   **X11 - Zpětná vazba 3 - RS422**
 
     ---
-    ![Molex ClikMate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031491000](../../common/img/5031491000.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     --8<-- "common/X11_FB3_10pin_ClikMate.md"
 	
@@ -90,27 +90,27 @@ ___
 -   **X12 - Ethernet UDP - servisní**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
 -   **X13 - EtherCAT 2 - Fieldbus out**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
 -   **X14 - EtherCAT 1 - Fieldbus in**
 
     ---
-    ![Molex ClikMate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
+    ![Molex CLIK-Mate 5031490800](../../common/img/5031490800.svg){: style="width:70%;" }
 	
--    Molex ClikMate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     --8<-- "common/X12_UDP_8pin_ClikMate.md"
 
@@ -121,7 +121,7 @@ ___
 ### Strana CAN/IO/SD
 ___
 
-![IO/CAN/SD connectors](../../common/img/TGZ-S-48-50_100RI_IO.webp){: style="width:80%;" }
+![Konektory IO/CAN/SD](../../common/img/TGZ-S-48-50_100RI_IO.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
@@ -130,7 +130,7 @@ ___
     ---
 	![DITTL + AIN + PT1000](../../common/img/5031491200.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
 	---
 
@@ -144,9 +144,9 @@ ___
 -   **X8 - Digitální I/O**
 
     ---
-	![ENET/ECAT/LogicPWR connectors](../../common/img/5031491800.svg){: style="width:100%;" }
+	![Konektory ENET/ECAT/LogicPWR](../../common/img/5031491800.svg){: style="width:100%;" }
 
--    Molex ClikMate 5031491800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
 	---
 
@@ -160,7 +160,7 @@ ___
 -   **X9 - MicroSD slot**
 
     ---
-	![uSD card connector](../../common/img/uSD.png){: style="width:40%;" }
+	![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:40%;" }
 
 -   V servozesilovačích typu "RI" není primárně doporučeno používat microSD slot u zařízení, kde se předpokládají velké vibrace.
 	SD karta není u těchto verzí součástí dodávky.
@@ -170,9 +170,9 @@ ___
 
     ---
 	
-	![CAN connector](../../common/img/5031490800.svg){: style="width:70%;" }
+	![Konektor CAN](../../common/img/5031490800.svg){: style="width:70%;" }
 
--    Molex ClikMate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031490800 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     ---
 
@@ -207,7 +207,7 @@ ___
 ### Strana FB/motor
 ___
 
-![Motor/Feedback connectors](../../common/img/TGZ-S-48-50_100RI_FBconns.webp){: style="width:80%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGZ-S-48-50_100RI_FBconns.webp){: style="width:80%;" }
 
 <div class="grid cards" markdown>
 
@@ -215,9 +215,9 @@ ___
 
     ---
 	
-	![FBE connector](../../common/img/5031491200.svg){: style="width:80%;" }
+	![Konektor FBE](../../common/img/5031491200.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491200 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
 	---
 
@@ -229,9 +229,9 @@ ___
 
     ---
 	
-	![FB1 connector](../../common/img/5031491000.svg){: style="width:80%;" }
+	![Konektor FB1](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     ---
 
@@ -248,9 +248,9 @@ ___
 
     ---
 	
-	![FB2 connector](../../common/img/5031491000.svg){: style="width:80%;" }
+	![Konektor FB2](../../common/img/5031491000.svg){: style="width:80%;" }
 
--    Molex ClikMate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
+-    Molex CLIK-Mate 5031491000 - doporučené krimpovací kontakty [Molex 502579](https://www.molex.com/en-us/part-list/502579) [^4]
 
     ---
 
@@ -267,7 +267,7 @@ ___
 
     ---
 	
-	![DC bus connection](../../common/img/TGZ-S-48-50_100RI_X2.webp){: style="width:70%;" }
+	![Připojení DC sběrnice](../../common/img/TGZ-S-48-50_100RI_X2.webp){: style="width:70%;" }
 
 -    Pressfit M5 - doporučené kabelové oko [JST GS5-10](https://www.tme.eu/cz/details/gs5-10/konektory-neizolovane/jst/)
 
@@ -288,7 +288,7 @@ ___
 
     ---
 	
-	![Motor connection](../../common/img/TGZ-S-48-50_100RI_X2.webp){: style="width:70%;" }
+	![Připojení motoru](../../common/img/TGZ-S-48-50_100RI_X2.webp){: style="width:70%;" }
 
 -    Pressfit M5 - doporučené kabelové oko [JST GS5-10](https://www.tme.eu/cz/details/gs5-10/konektory-neizolovane/jst/)
 
@@ -305,7 +305,7 @@ ___
 
     ---
 	
-	![Brake connection](../../common/img/5055700401.svg){: style="width:70%;" }
+	![Připojení brzdy](../../common/img/5055700401.svg){: style="width:70%;" }
 	
 	!!! info "Statická motorová brzda"
 
@@ -319,8 +319,8 @@ ___
 
 </div>
 
-[^3]: Při krimpování a zapojování konektorů systému Molex Micro-Lock postupujte dle [Aplikačního návodu Molex Micro-Lock](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/505/505570/5055700001-A03.pdf) a použijte krimpovací nástroj [2002180800](https://www.molex.com/en-us/products/part-detail/2002180800).
-[^4]: Při krimpování a zapojování konektorů systému Molex Clik-Mate postupujte dle [Aplikačního návodu Molex Clik-Mate](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) a použijte krimpovací nástroj [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400).
+[^3]: Při krimpování a zapojování konektorů systému Molex Micro-lock postupujte dle [Aplikačního návodu Molex Micro-lock](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/505/505570/5055700001-A03.pdf) a použijte krimpovací nástroj [2002180800](https://www.molex.com/en-us/products/part-detail/2002180800).
+[^4]: Při krimpování a zapojování konektorů systému Molex CLIK-Mate postupujte dle [Aplikačního návodu Molex CLIK-Mate](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/503/503149/AS-503149-001-001.pdf) a použijte krimpovací nástroj [2002187400](https://www.molex.com/en-us/products/part-detail/2002187400).
 
 ###Postup pro interní změnu typu zpětné vazby DSL FB1 a FB2
 Na řídicí desce jsou čtyři pozice (R118-R121) pro SMD rezistory 0R/0603, které mohou být použity k nahrazení externího propojení FBSEL (piny 5-7 a 6-8 konektoru FB1 a FB2).
@@ -330,4 +330,4 @@ Pokud je nutné použít jiný typ zpětné vazby než Hiperface DSL, je nutné 
 Další použitelné standardy jsou EnDat 2.2, SSI, BISS nebo inkrementální enkodér.
 Funkce zpětné vazby také závisí na nahraném firmwaru.
 
-![TGZ-S-48-50/100RI DSL resistors](img/DSL0R.png){: style="width:70%;" }   
+![TGZ-S-48-50/100-UNI-RI – rezistory pro DSL](img/DSL0R.png){: style="width:70%;" }   

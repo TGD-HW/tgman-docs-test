@@ -15,7 +15,7 @@ Neprobíhá zde ovšem ani polohová ani rychlostní regulace.
 Výstupem PG je v tomto případě synchronní frekvence.
 
 ###Vektorové řízení ASM (se snímačem Hiperface DSL)
-![ASM simplified schematic](../../common/img/ASMschematic1.webp){: style="width:50%;" }
+![Zjednodušené schéma asynchronního motoru](../../common/img/ASMschematic1.webp){: style="width:50%;" }
 
 | Parametr | Popis |
 |---|---|

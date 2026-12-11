@@ -26,12 +26,12 @@ Nainstalujte elektrický systém servozesilovače následovně:
   Dejte pozor, abyste nepoškodili oplet kabelu.
 - Na připravené odizolované konce vodičů osaďte kabelová oka (fázové vodiče) a kontaktní dutinky (zpětná vazba) adekvátní jejich průřezu.
 
-![Shielding connection motor 1](../../common/img/TGZ-S-48-100RI_shielding1.webp){: style="width:70%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-S-48-100RI_shielding1.webp){: style="width:70%;" }
 
 - Zapojte konektory dle schématu zapojení a&nbsp;připojte k&nbsp;zařízení.
   Níže je popis konektorů výkonové desky servozesilovače.
 
-![Power board view](../../common/img/TGZ-S-48-100_250RI_brd.webp){: style="width:85%;" }
+![Pohled na výkonovou desku](../../common/img/TGZ-S-48-100_250RI_brd.webp){: style="width:85%;" }
 
 - Přichyťte motorový kabel k montážní desce rozvaděče pomocí plechové spony v místě dříve odstraněného pruhu vnější izolace.
 - Přišroubujte kabelové oko stínění zpětné vazby do připraveného závitu horním plechovém profilu servozesilovače.
@@ -44,7 +44,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -62,4 +62,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

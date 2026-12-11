@@ -1,6 +1,6 @@
 #**Elektrická instalace**
 ##Instalace zařízení
-![Shielding connection of the DCbus](../../common/img/TGS-560-25_50_shielding.webp){: style="width:85%;" }   
+![Připojení stínění DC sběrnice](../../common/img/TGS-560-25_50_shielding.webp){: style="width:85%;" }   
 
 Během elektrické instalace servozesilovače je nutné se řídit bezpečnostními pokyny a dbát na dodržení těchto zásad:
 
@@ -29,7 +29,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Na odizolovanou část kabelu (viz předchozí bod) nasaďte stínicí sponu a upevněte ji včetně kabelu k desce rozvaděče pomocí předem připraveného otvoru se závitem.
 - Stínění kabelu musí po dotažení šroubu doléhat na desku rozvaděče. Jen tak je zaručen kvalitní kontakt.
 
-![Shielding connection of the DCbus](../../common/img/TGZ-D-560-3_9_shielding1.webp){: style="width:85%;" }
+![Připojení stínění DC sběrnice](../../common/img/TGZ-D-560-3_9_shielding1.webp){: style="width:85%;" }
 
 ###Technologie stínění
 
@@ -37,7 +37,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -55,4 +55,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

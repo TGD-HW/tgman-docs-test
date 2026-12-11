@@ -17,7 +17,7 @@ The layout of the recorded data in the `TGM_Oscilloscope` memory and their offse
 	Recording time decreases as the number of recorded channels increases
 	
 At the TG Motion level, the data is read and recorded by the **Oscilloscope** utility into the shared memory `TGM_Oscilloscope` after executing *Program_04*.
-This ensures time synchronisation of the recorded values.
+This ensures time synchronization of the recorded values.
 However, a read and write does not have to occur every Cycle_Time; the number of Cycle_Time during which a write occurs is determined by the `Number_Periods` register.
 
 ![Effect of the Number_Periods register on the frequency of Oscilloscope records](img/OscPeriods.png){: style="width:60%;" }
@@ -145,64 +145,64 @@ Auxiliary registers inform about the recording parameters of the Oscilloscope ut
 **General registers Oscilloscope**
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;name&quot;}"><b>name</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;access&quot;}"><b>access</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;description&quot;}"><b>description</b></td>
+		<td><b>name</b></td>
+		<td><b>access</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>description</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Control&quot;}">Control</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4736" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4736}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4736</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;used to control the Oscilloscope structure&yen;u000a0 - not recording or stopping recording&yen;u000a>0 - activating Oscilloscope recording (starting recording or waiting for Trigger)&&yen;u000a>0 - activating Oscilloscope recording (starting recording or waiting for Trigger)&quot;}">used to control the Oscilloscope structure<br>0 - no recording or stopping recording<br>&gt;0 - activating the Oscilloscope record (starts recording or waiting for Trigger)</td>
+		<td>Control</td>
+		<td>RW</td>
+		<td sdval="4736" sdnum="1029;0;0">4736</td>
+		<td colspan="2">used to control the Oscilloscope structure<br>0 - no recording or stopping recording<br>&gt;0 - activating the Oscilloscope record (starts recording or waiting for Trigger)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Status&quot;}">Status</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="4740" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4740}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4740</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Oscilloscope structure state 0 - not recording&yen;u000a1 - recording&yen;u000a2 - waiting for trigger&quot;}">Oscilloscope structure state 0 - not recording<br>1 - recording<br>2 - waiting for trigger</td>
+		<td>Status</td>
+		<td>R</td>
+		<td sdval="4740" sdnum="1029;0;0">4740</td>
+		<td colspan="2">Oscilloscope structure state 0 - not recording<br>1 - recording<br>2 - waiting for trigger</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Periods&quot;}">Number_Periods</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4744" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4744}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4744</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;number of servotics per sample. Specifies the number of Cycle_Time for which one record is made&yen;u000adat Oscilloscope&quot;}">number of servotics per sample. Specifies the number of Cycle_Time for which one record is made<br>data Oscilloscope</td>.
+		<td>Number_Periods</td>
+		<td>RW</td>
+		<td sdval="4744" sdnum="1029;0;0">4744</td>
+		<td colspan="2">number of servotics per sample. Specifies the number of Cycle_Time for which one record is made<br>data Oscilloscope</td>.
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Channels&quot;}">Number_Channels</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4748" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4748}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4748</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;number of recorded channels&quot;}">number of recorded channels</td>
+		<td>Number_Channels</td>
+		<td>RW</td>
+		<td sdval="4748" sdnum="1029;0;0">4748</td>
+		<td colspan="2">number of recorded channels</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Memory_Type_Trigger&quot;}">Memory_Type_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4752" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4752}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4752</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;type of shared memory that contains the trigger register&quot;}">type of shared memory that contains the trigger register</td>
+		<td>Memory_Type_Trigger</td>
+		<td>RW</td>
+		<td sdval="4752" sdnum="1029;0;0">4752</td>
+		<td colspan="2">type of shared memory that contains the trigger register</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset_Trigger&quot;}">Offset_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4756" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4756}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4756</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset of trigger register in memory given by Memory_Type_Trigger register&quot;}">offset of trigger register in memory given by Memory_Type_Trigger register</td>
+		<td>Offset_Trigger</td>
+		<td>RW</td>
+		<td sdval="4756" sdnum="1029;0;0">4756</td>
+		<td colspan="2">offset of trigger register in memory given by Memory_Type_Trigger register</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Mode_Trigger&quot;}">Mode_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4760" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4760}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4760</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;trigger algorithm mode 0 - trigger inactive&yen;u000a1 - leading edge 2 - trailing edge&quot;}">trigger algorithm mode 0 - trigger inactive<br>1 - leading edge 2 - trailing edge</td>
+		<td>Mode_Trigger</td>
+		<td>RW</td>
+		<td sdval="4760" sdnum="1029;0;0">4760</td>
+		<td colspan="2">trigger algorithm mode 0 - trigger inactive<br>1 - leading edge 2 - trailing edge</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Type_Trigger&quot;}">Type_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4764" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4764}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4764</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;data type of trigger register variable&quot;}">data type of trigger register variable</td>
+		<td>Type_Trigger</td>
+		<td>RW</td>
+		<td sdval="4764" sdnum="1029;0;0">4764</td>
+		<td colspan="2">data type of trigger register variable</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Level_Trigger&quot;}">Level_Trigger</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4768" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4768}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4768</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;trigger register value at which the record is triggered&quot;}">trigger register value at which the record is triggered</td>
+		<td>Level_Trigger</td>
+		<td>RW</td>
+		<td sdval="4768" sdnum="1029;0;0">4768</td>
+		<td colspan="2">trigger register value at which the record is triggered</td>
 	</tr>
 </table>
 
@@ -210,34 +210,34 @@ Auxiliary registers inform about the recording parameters of the Oscilloscope ut
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;name&quot;}"><b>name</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;access&quot;}"><b>access</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;description&quot;}"><b>description</b></td>
+		<td><b>name</b></td>
+		<td><b>access</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>description</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset&quot;}">Offset</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="4776" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4776}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4776</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset of recorded channel data in TGM_Oscilloscope memory&quot;}">offset of recorded channel data in TGM_Oscilloscope memory</td>
+		<td>Offset</td>
+		<td>R</td>
+		<td sdval="4776" sdnum="1029;0;0">4776</td>
+		<td colspan="2">offset of recorded channel data in TGM_Oscilloscope memory</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Memory_Type_Value&quot;}">Memory_Type_Value</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4780" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4780}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4780</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;type of shared memory in which the register being recorded is located 0 - TGM_System&yen;u000a1 - TGM_Data&yen;u000a2 - TGM_Cam_Profile&yen;u000a3 - TGM_Oscilloscope&yen;u000a4 - TGM_Servo&yen.yen;u000a5 - TGM_Dio&yen;u000a6 - TGM_Interpolator&yen;u000a7 - InterpolatorWriteMemory&yen;u000a8 - InterpolatorReadMemory&yen;u000a9 - TGM_ODS&yen;u000a10 - TGM_CNCEX&yen;u000a11 - TGM_GCODE&quot;}">type of shared memory in which the register being recorded is located 0 - TGM_System<br>1 - TGM_Data<br>2 - TGM_Cam_Profile<br>3 - TGM_Oscilloscope<br>4 - TGM_Servo<br>5 - TGM_Dio<br>6 - TGM_Interpolator<br>7 - InterpolatorWriteMemory<br>8 - InterpolatorReadMemory<br>9 - TGM_ODS<br>10 - TGM_CNCEX<br>11 - TGM_GCODE</td>
+		<td>Memory_Type_Value</td>
+		<td>RW</td>
+		<td sdval="4780" sdnum="1029;0;0">4780</td>
+		<td colspan="2">type of shared memory in which the register being recorded is located 0 - TGM_System<br>1 - TGM_Data<br>2 - TGM_Cam_Profile<br>3 - TGM_Oscilloscope<br>4 - TGM_Servo<br>5 - TGM_Dio<br>6 - TGM_Interpolator<br>7 - InterpolatorWriteMemory<br>8 - InterpolatorReadMemory<br>9 - TGM_ODS<br>10 - TGM_CNCEX<br>11 - TGM_GCODE</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset_Value&quot;}">Offset_Value</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4784" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4784}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4784</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset of the recorded register in the memory given by the value of Memory_Type_Value&quot;}">offset of the recorded register in the memory given by the value of Memory_Type_Value</td>
+		<td>Offset_Value</td>
+		<td>RW</td>
+		<td sdval="4784" sdnum="1029;0;0">4784</td>
+		<td colspan="2">offset of the recorded register in the memory given by the value of Memory_Type_Value</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Type_Value&quot;}">Type_Value</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
-		<td sdval="4788" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4788}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4788</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;data type of the register being recorded 0-3 - integer 32 bits&yen;u000a4-7 - integer 64 bits&yen;u000a8 - double (floating point number of 64 bits) 9 - float (floating point number of 32 bits)&quot;}">data type of the register being recorded 0-3 - integer 32 bits<br>4-7 - integer 64 bits<br>8 - double (floating point number of 64 bits) 9 - float (floating point number of 32 bits)</td>
+		<td>Type_Value</td>
+		<td>RW</td>
+		<td sdval="4788" sdnum="1029;0;0">4788</td>
+		<td colspan="2">data type of the register being recorded 0-3 - integer 32 bits<br>4-7 - integer 64 bits<br>8 - double (floating point number of 64 bits) 9 - float (floating point number of 32 bits)</td>
 	</tr>
 </table>
 
@@ -245,29 +245,29 @@ Auxiliary registers inform about the recording parameters of the Oscilloscope ut
 
 <table>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;name&quot;}"><b>name</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;description&quot;}"><b>description</b></td>
+		<td colspan="2"><b>name</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>description</b></td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;CHANNEL_01&quot;}">CHANNEL_01</td>
-		<td sdval="4792" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4792}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4792</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;registers belonging to channel 01&quot;}">registers belonging to channel 01</td>
+		<td colspan="2">CHANNEL_01</td>
+		<td sdval="4792" sdnum="1029;0;0">4792</td>
+		<td colspan="2">registers belonging to channel 01</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;CHANNEL_02&quot;}">CHANNEL_02</td>
-		<td sdval="4808" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 4808}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">4808</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;registers belonging to channel 02&quot;}">registers belonging to channel 02</td>
+		<td colspan="2">CHANNEL_02</td>
+		<td sdval="4808" sdnum="1029;0;0">4808</td>
+		<td colspan="2">registers belonging to channel 02</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;}"></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;}">׀</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;}"></td>
+		<td colspan="2"></td>
+		<td>׀</td>
+		<td colspan="2"></td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;CHANNEL_31&quot;}">CHANNEL_31</td>
-		<td sdval="5272" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5272}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5272</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;registers belonging to channel 31&quot;}">registers belonging to channel 31</td>
+		<td colspan="2">CHANNEL_31</td>
+		<td sdval="5272" sdnum="1029;0;0">5272</td>
+		<td colspan="2">registers belonging to channel 31</td>
 	</tr>
 </table>
 
@@ -275,27 +275,27 @@ Auxiliary registers inform about the recording parameters of the Oscilloscope ut
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;name&quot;}"><b>name</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;access&quot;}"><b>access</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;description&quot;}"><b>description</b></td>
+		<td><b>name</b></td>
+		<td><b>access</b></td>
+		<td><b>offset</b></td>
+		<td colspan="2"><b>description</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Samples&quot;}">Number_Samples</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="5288" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5288}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5288</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;number of samples available&quot;}">number of samples available</td>
+		<td>Number_Samples</td>
+		<td>R</td>
+		<td sdval="5288" sdnum="1029;0;0">5288</td>
+		<td colspan="2">number of samples available</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Actual_Samples&quot;}">Actual_Samples</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="5292" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5292}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5292</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current number of recorded samples&quot;}">current number of recorded samples</td>
+		<td>Actual_Samples</td>
+		<td>R</td>
+		<td sdval="5292" sdnum="1029;0;0">5292</td>
+		<td colspan="2">current number of recorded samples</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Sample_Time&quot;}">Sample_Time</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="5296" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 5296}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">5296</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;sampling time interval (Sample_Time = Cycle_Time × Number_Periods) [μs]&quot;}">sampling time interval (Sample_Time = Cycle_Time × Number_Periods) [μs]</td>
+		<td>Sample_Time</td>
+		<td>R</td>
+		<td sdval="5296" sdnum="1029;0;0">5296</td>
+		<td colspan="2">sampling time interval (Sample_Time = Cycle_Time × Number_Periods) [μs]</td>
 	</tr>
 </table>

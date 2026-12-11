@@ -185,91 +185,91 @@ For SDO the used protocol is CAN Open over EtherCAT (CoE).
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;&quot;}"></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;MailBox output&quot;}"><b>MailBox output</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;MailBox input&quot;}"><b>MailBox input</b></td>
+		<td></td>
+		<td><b>MailBox output</b></td>
+		<td><b>MailBox input</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 0&quot;}">Byte 0</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Length of the data (Low Byte)&quot;}">Length of the data (Low Byte)</td>
+		<td>Byte 0</td>
+		<td colspan="2">Length of the data (Low Byte)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 1&quot;}">Byte 1</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Length of the data (High Byte)&quot;}">Length of the data (High Byte)</td>
+		<td>Byte 1</td>
+		<td colspan="2">Length of the data (High Byte)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 2&quot;}">Byte 2</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Address (Low Byte)&quot;}">Address (Low Byte)</td>
+		<td>Byte 2</td>
+		<td colspan="2">Address (Low Byte)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 3&quot;}">Byte 3</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Address (High Byte)&quot;}">Address (High Byte)</td>
+		<td>Byte 3</td>
+		<td colspan="2">Address (High Byte)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 4&quot;}">Byte 4</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 0 to 5: Channel<br>Bit 6 to 7: Priority&quot;}">Bit 0 to 5: Channel<br>Bit 6 to 7: Priority</td>
+		<td>Byte 4</td>
+		<td colspan="2">Bit 0 to 5: Channel<br>Bit 6 to 7: Priority</td>
 	</tr>
 	<tr>
-		<td rowspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 5&quot;}">Byte 5</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 0 to 3: Type =<br>3 : Can over EtherCAT&quot;}">Bit 0 to 3: Type =<br>3 : Can over EtherCAT</td>
+		<td rowspan="2">Byte 5</td>
+		<td colspan="2">Bit 0 to 3: Type =<br>3 : Can over EtherCAT</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 4 to 7: Reserved&quot;}">Bit 4 to 7: Reserved</td>
+		<td colspan="2">Bit 4 to 7: Reserved</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 6&quot;}">Byte 6</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;PDO Number (with PDO transmissions only, Bit 0 = LSB of the PDO number, see Byte 7 for MSB)&quot;}">PDO Number (with PDO transmissions only, Bit 0 = LSB of the PDO number, see Byte 7 for MSB)</td>
+		<td>Byte 6</td>
+		<td colspan="2">PDO Number (with PDO transmissions only, Bit 0 = LSB of the PDO number, see Byte 7 for MSB)</td>
 	</tr>
 	<tr>
-		<td rowspan="3" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 7&quot;}">Byte 7</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 0: MSB of the PDO number, see Byte 6&quot;}">Bit 0: MSB of the PDO number, see Byte 6</td>
+		<td rowspan="3">Byte 7</td>
+		<td colspan="2">Bit 0: MSB of the PDO number, see Byte 6</td>
 	</tr>
 	<tr>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 1 to 3: Reserved&quot;}">Bit 1 to 3: Reserved</td>
+		<td colspan="2">Bit 1 to 3: Reserved</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 4 to 7: CoE specific type =<br>2 : SDO request&quot;}">Bit 4 to 7: CoE specific type =<br>2 : SDO request</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Bit 4 to 7: CoE specific type =<br>3: SDO response&quot;}">Bit 4 to 7: CoE specific type =<br>3: SDO response</td>
+		<td>Bit 4 to 7: CoE specific type =<br>2 : SDO request</td>
+		<td>Bit 4 to 7: CoE specific type =<br>3: SDO response</td>
 	</tr>
 	<tr>
-		<td rowspan="3" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 8&quot;}">Byte 8</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Control-Byte in the CAN telegram:&quot;}">Control-Byte in the CAN telegram:</td>
+		<td rowspan="3">Byte 8</td>
+		<td colspan="2">Control-Byte in the CAN telegram:</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Write access 0x2? .. 4byte&quot;}">Write access 0x2? .. 4byte</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Write: OK 0x2? Error 0x80&quot;}">Write: OK 0x2? Error 0x80</td>
+		<td>Write access 0x2? .. 4byte</td>
+		<td>Write: OK 0x2? Error 0x80</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Read access 0x4? .. 4byte&quot;}">Read access 0x4? .. 4byte</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Read: OK 0x4? Error 0x80&quot;}">Read: OK 0x4? Error 0x80</td>
+		<td>Read access 0x4? .. 4byte</td>
+		<td>Read: OK 0x4? Error 0x80</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 9&quot;}">Byte 9</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Low Byte of the CAN object number (Parameter number)&quot;}">Low Byte of the CAN object number (Parameter number)</td>
+		<td>Byte 9</td>
+		<td colspan="2">Low Byte of the CAN object number (Parameter number)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 10&quot;}">Byte 10</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;High Byte of the CAN object number (Parameter group number)&quot;}">High Byte of the CAN object number (Parameter group number)</td>
+		<td>Byte 10</td>
+		<td colspan="2">High Byte of the CAN object number (Parameter group number)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 11&quot;}">Byte 11</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Subindex according to CANopen Specification (not used)&quot;}">Subindex according to CANopen Specification (not used)</td>
+		<td>Byte 11</td>
+		<td colspan="2">Subindex according to CANopen Specification (not used)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 12&quot;}">Byte 12</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Data (Low Byte)&quot;}">Data (Low Byte)</td>
+		<td>Byte 12</td>
+		<td colspan="2">Data (Low Byte)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 13&quot;}">Byte 13</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Data&quot;}">Data</td>
+		<td>Byte 13</td>
+		<td colspan="2">Data</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 14&quot;}">Byte 14</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Data&quot;}">Data</td>
+		<td>Byte 14</td>
+		<td colspan="2">Data</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Byte 15&quot;}">Byte 15</td>
-		<td colspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Data (High Byte)&quot;}">Data (High Byte)</td>
+		<td>Byte 15</td>
+		<td colspan="2">Data (High Byte)</td>
 	</tr>
 </table>
 

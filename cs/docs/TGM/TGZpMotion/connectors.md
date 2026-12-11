@@ -3,7 +3,7 @@ ___
 ### Strana komunikace/ethernet/ethercat
 ___
 
-![ETH connectors](../../common/img/TGZ-D-48-13_26_enetCon.png){: style="width:50%;" }
+![Konektory Ethernet](../../common/img/TGZ-D-48-13_26_enetCon.png){: style="width:50%;" }
 
 
 <div class="grid cards" markdown>
@@ -11,7 +11,7 @@ ___
 -   **X11 - TGMotion systémový konektor**
 
     ---
-	<!-- ![X11 service RJ45](../../common/img/RJ45_X11_service.png){: style="width:60%;" } -->
+	<!-- ![X11 servisní RJ45](../../common/img/RJ45_X11_service.png){: style="width:60%;" } -->
 
 -   RJ45
 
@@ -43,7 +43,7 @@ ___
 -   **X13 - EtherCAT master**
 
     ---
-	<!-- ![X13 ECAT master RJ45](../../common/img/RJ45_X13_master.png){: style="width:60%;" } -->
+	<!-- ![X13 EtherCAT master RJ45](../../common/img/RJ45_X13_master.png){: style="width:60%;" } -->
 
 -   RJ45
 

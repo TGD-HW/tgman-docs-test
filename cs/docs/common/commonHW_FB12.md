@@ -4,7 +4,7 @@ Je možné připojit zpětnou vazbu typu Endat, SSI, BISS, inkrementální enkod
 
 Zjednodušené vnitřní schéma zapojení je na obrázku níže.
 
-![Simplified TGZ FB12 schematic](img/FB12internals.svg){: style="width:80%;" }
+![Zjednodušené schéma vstupů FB1/FB2 TGZ](img/FB12internals.svg){: style="width:80%;" }
 
 Jedná se o 2 velmi rychlé budiče sběrnice RS485 schopné pracovat s datovým tokem až 20 Mbit/s.
 
@@ -23,7 +23,7 @@ Konektor X6 a X7 je reprezentován piny 1-8.
 	
 ##Podporované polohové snímače
 ###[Hiperface DSL](https://www.hiperfacedsl.com/index_en.html)
-![DSL logo](img/HiperfaceDSLLogo.png){: style="width:10%;" } je čistě digitální protokol, vyžadující minimální počet vodičů mezi servozesilovačem a motorem.
+![Logo HIPERFACE DSL](img/HiperfaceDSLLogo.png){: style="width:10%;" } je čistě digitální protokol, vyžadující minimální počet vodičů mezi servozesilovačem a motorem.
 Robustnost tohoto protokolu umožňuje použití jednokabelového motoru, tj. výkonové i datové vodiče jsou v jednom kabelu.
 Přenáší se pouze digitální absolutní poloha bez jakýchkoliv analogových signálů. Napájení i data jsou přenášeny pomocí jednoho páru vodičů.
 Snímače se vyrábějí s rozlišením 15 až 24 bitů na otáčku (více-otáčkové provedení – 4 096 otáček).
@@ -33,7 +33,7 @@ V případě, že požadujeme tento typ zpětné vazby, je potřeba na servozesi
 Tím se propojí signál RS_485_2 s výstupním obvodem pro napájení linky.
 Poté stačí připojit vhodný snímač na piny 7-8.   
 
-![FB1_2 DSL connection](img/FB12_DSL1.webp){: style="width:20%;" }
+![Připojení DSL na FB1/FB2](img/FB12_DSL1.webp){: style="width:20%;" }
 
 Příklady propojení servozesilovače a motoru jsou k dispozici v sekci `Ostatní | Schémata kabelů`   
 
@@ -43,7 +43,7 @@ Příklady propojení servozesilovače a motoru jsou k dispozici v sekci `Ostatn
 - [Připojení motoru v kabelovém provedení (kabely volně)](../ETC/TGcable/description.md#Z4)
 
 ###[Endat 2.2](https://endat.heidenhain.com/endat2)
-![Endat logo](img/Endat2_2Logo.png){: style="width:10%;" } je čistě digitální protokol, vyžadující 6 vodičů (3 páry) mezi servozesilovačem a motorem.
+![Logo EnDat](img/Endat2_2Logo.png){: style="width:10%;" } je čistě digitální protokol, vyžadující 6 vodičů (3 páry) mezi servozesilovačem a motorem.
 Jedná se o diferenciální páry pro clock, data (synchronní) a jeden pár pro napájení (+12V).
 Nepoužívá se tak obvod pro přenos napájení po datovém páru, jako u Hiperface DSL.
 Přenáší se pouze digitální absolutní poloha bez jakýchkoliv analogových signálů.
@@ -58,7 +58,7 @@ Příklady propojení servozesilovače a motoru jsou k dispozici v sekci `Ostatn
 - [Připojení motoru v kabelovém provedení (kabely volně)](../ETC/TGcable/description.md#Z11)
 
 ###[BISS-C](https://biss-interface.com/)
-![BISS logo](img/BISSlogo.png){: style="width:10%;" } je čistě digitální protokol, vyžadující 6 vodičů (3 páry) mezi servozesilovačem a motorem.
+![Logo BiSS](img/BISSlogo.png){: style="width:10%;" } je čistě digitální protokol, vyžadující 6 vodičů (3 páry) mezi servozesilovačem a motorem.
 Jedná se o diferenciální páry pro clock, data (synchronní) a jeden pár pro napájení (+5V nebo +12V).
 Nepoužívá se tak obvod pro přenos napájení po datovém páru, jako u Hiperface DSL.
 Přenáší se pouze digitální absolutní poloha bez jakýchkoliv analogových signálů.   
@@ -74,13 +74,13 @@ Příklady propojení servozesilovače a motoru jsou k dispozici v sekci `Ostatn
 
 Níže najdete příklad nastavení parametrů polohový snímač RLS AksIM-2, 20 bitů, snímač polohy MB053DCC20BEDT00.
 
-![BISS-C timing diagram](img/BISS-Ctiming.png){: style="width:60%;" }
+![Časový diagram BiSS-C](img/BISS-Ctiming.png){: style="width:60%;" }
 
 !!! note "CDS bit"
 
 	Bit CDS je pro ostatní parametry považován za bit č. 0 zprávy.
 	
-![BISS-C TGZ parameters](img/BISS-C_TGZparams.png){: style="width:70%;" }
+![Parametry BiSS-C v TGZ](img/BISS-C_TGZparams.png){: style="width:70%;" }
 
 **Popis parametrů**   
 
@@ -118,6 +118,6 @@ Rozhraní splňuje požadavky SIL3, přičemž samotný enkodér AD37S splňuje 
 
 U tohoto snímače doporučuje použít dodatečnou filtraci datové komunikace feritovým kroužkem. V tomto případě vytvořte jeden závit všemi vodiči přes feritový kroužek:   
 
-![Acuro ferrite](img/acuroShielding1.webp){: style="width:80%;" }   
+![Ferit na kabelu Acuro](img/acuroShielding1.webp){: style="width:80%;" }   
 
-![Acuro ferrite 1](img/acuroShielding2.webp){: style="width:80%;" }
+![Ferit na kabelu Acuro – detail](img/acuroShielding2.webp){: style="width:80%;" }

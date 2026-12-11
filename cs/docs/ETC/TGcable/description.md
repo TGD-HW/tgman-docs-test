@@ -39,10 +39,10 @@
 ![Zapojení termistorů - TGZ](img/cableSCH_13.svg){: style="width:100%;" }   
 <br>
 ###Z14 - Kabel SSI/BISS 5V {#Z14}
-![Kabel SSI/BISS 5V](img/cableSCH_14.svg){: style="width:100%;" }   
+![Kabel SSI/BiSS 5 V](img/cableSCH_14.svg){: style="width:100%;" }   
 <br>
 ###Z15 - Kabel SSI/BISS 12V {#Z15}
-![Kabel SSI/BISS 12V](img/cableSCH_15.svg){: style="width:100%;" }   
+![Kabel SSI/BiSS 12 V](img/cableSCH_15.svg){: style="width:100%;" }   
 <br>
 ###Z16 - Kabel - volné vývody SSI/BISS 5V (395) {#Z16}
 ![Kabel - volné vývody SSI/BISS 5V (395)](img/cableSCH_16.svg){: style="width:100%;" }   
@@ -62,7 +62,7 @@
 <!-- TGZ RI schematics -->
 
 ###Z21 - TGZ-S-48-50/100 RI zapojení s konektorem iTEC {#Z21}
-![iTec](img/RI_itec_09P_Y 2.svg){: style="width:100%;" }   
+![iTec](img/RI_itec_09P_Y_2.svg){: style="width:100%;" }   
 
 INTERCONTEC 09P_Y    
 
@@ -72,17 +72,17 @@ INTERCONTEC 09P_Y
 
     ---
 	
-	![itec cable](img/RIcon10.webp){: style="width:50%;" }
+	![Kabel iTec](img/RIcon10.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![iTec motor](img/RIcon9.webp){: style="width:50%;" }
+	![Motor s konektorem iTec](img/RIcon9.webp){: style="width:50%;" }
 </div>	
 
 ###Z22 - TGZ-S-48-50/100 RI zapojení s přímým konektorem / S1 / S2 / S3 / S4 (08p) {#Z22}
-![08p](img/RI_intercontec_08P 3.svg){: style="width:100%;" }   
+![Konektor 8 pinů](img/RI_intercontec_08P_3.svg){: style="width:100%;" }   
 
 INTERCONTEC BSTA 08p     
 
@@ -92,17 +92,17 @@ INTERCONTEC BSTA 08p
 
     ---
 	
-	![BSTA cable](img/RIcon1.webp){: style="width:50%;" }
+	![Kabel BSTA](img/RIcon1.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![BSTA motor](img/RIcon4.webp){: style="width:50%;" }
+	![Motor BSTA](img/RIcon4.webp){: style="width:50%;" }
 </div>
 
 ###Z23 - TGZ-S-48-50/100 RI zapojení s přímým konektorem 1.5 / S4 vel. 1.5 (CSTA 8p) {#Z23}
-![CSTA](img/RI_intercontec_CSTA_08P 1.svg){: style="width:100%;" }   
+![CSTA](img/RI_intercontec_CSTA_08P_1.svg){: style="width:100%;" }   
 
 INTERCONTEC CSTA 8p     
 
@@ -112,17 +112,17 @@ INTERCONTEC CSTA 8p
 
     ---
 	
-	![CSTA cable](img/RIcon7.webp){: style="width:50%;" }
+	![Kabel CSTA](img/RIcon7.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![CSTA motor](img/RIcon14.webp){: style="width:50%;" }
+	![Motor CSTA](img/RIcon14.webp){: style="width:50%;" }
 </div>
 
 ###Z24 - TGZ-S-48-50/100 RI zapojení s konektorem Amp TVP00RW-15-05P dle MIL-DTL-38999 III {#Z24}
-![amp15](img/RI_amphenol_TVP00RW_15_05P 1.svg){: style="width:100%;" }   
+![Amphenol 15](img/RI_amphenol_TVP00RW_15_05P_1.svg){: style="width:100%;" }   
 
 Amphenol TVP00RW-15-05P   
 
@@ -132,17 +132,17 @@ Amphenol TVP00RW-15-05P
 
     ---
 	
-	![amp15 cable](img/RIcon2.webp){: style="width:50%;" }
+	![Kabel Amphenol 15](img/RIcon2.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![amp15 motor](img/RIcon5.webp){: style="width:50%;" }
+	![Motor Amphenol 15](img/RIcon5.webp){: style="width:50%;" }
 </div>
 
 ###Z25 - TGZ-S-48-50/100 RI zapojení s ITT-Cannon konektorem 24-11 {#Z25}
-![itt](img/RI_ITT_Cannon_24_11 1.svg){: style="width:100%;" }   
+![ITT Cannon](img/RI_ITT_Cannon_24_11_1.svg){: style="width:100%;" }   
 
 ITT-Cannon 24-11   
 
@@ -152,13 +152,13 @@ ITT-Cannon 24-11
 
     ---
 	
-	![itt cable](img/RIcon3.webp){: style="width:50%;" }
+	![Kabel ITT Cannon](img/RIcon3.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![itt motor](img/RIcon11.webp){: style="width:50%;" }
+	![Motor ITT Cannon](img/RIcon11.webp){: style="width:50%;" }
 </div>
 
 ###Z26 - TGZ-S-48-50/100 RI s dvojkabelem BISS {#Z26}
@@ -167,7 +167,7 @@ Níže naleznete schéma zapojení pro dvojkabel pro rozhraní BISS.
 První řádek názvu konektoru na straně servozesilovače je přiřazen k TGZ-S-48-100/250 a TGZ-S-48-100/300.
 Druhý řádek názvu konektoru je přiřazen pro TGZ-S-48-50/100.   
 
-![BISS](img/RI_amphenol_TVP00RW_17_06p 1.svg){: style="width:100%;" }   
+![BiSS](img/RI_amphenol_TVP00RW_17_06p_1.svg){: style="width:100%;" }   
 
 TVP00RW-17-06P     
 
@@ -177,13 +177,13 @@ TVP00RW-17-06P
 
     ---
 	
-	![06p](img/RIcon6.webp){: style="width:50%;" }
+	![Konektor 6 pinů](img/RIcon6.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![iTec motor](img/RIcon13.webp){: style="width:50%;" }
+	![Motor s konektorem iTec](img/RIcon13.webp){: style="width:50%;" }
 	
 </div>
 
@@ -195,13 +195,13 @@ TVP00RW-11-35P
 
     ---
 	
-	![35p](img/RIcon12.webp){: style="width:50%;" }
+	![Konektor 35 pinů](img/RIcon12.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![iTec motor](img/RIcon8.webp){: style="width:50%;" }
+	![Motor s konektorem iTec](img/RIcon8.webp){: style="width:50%;" }
 	
 </div>
 
@@ -218,17 +218,17 @@ INTERCONTEC 09P_Y
 
     ---
 	
-	![itec cable](img/RIcon10.webp){: style="width:50%;" }
+	![Kabel iTec](img/RIcon10.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![iTec motor](img/RIcon9.webp){: style="width:50%;" }
+	![Motor s konektorem iTec](img/RIcon9.webp){: style="width:50%;" }
 </div>	
 
 ###Z28 - TGZ-S-48-100/xxx RI zapojení s přímým konektorem / S1 / S2 / S3 / S4 (08p) {#Z28}
-![08p](img/RI100_intercontec_8p.svg){: style="width:100%;" }   
+![Konektor 8 pinů](img/RI100_intercontec_8p.svg){: style="width:100%;" }   
 
 INTERCONTEC BSTA 08p     
 
@@ -238,13 +238,13 @@ INTERCONTEC BSTA 08p
 
     ---
 	
-	![BSTA cable](img/RIcon1.webp){: style="width:50%;" }
+	![Kabel BSTA](img/RIcon1.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![BSTA motor](img/RIcon4.webp){: style="width:50%;" }
+	![Motor BSTA](img/RIcon4.webp){: style="width:50%;" }
 </div>
 
 ###Z29 - TGZ-S-48-100/xxx zapojení s přímým konektorem 1.5 / S4 vel. 1.5 (CSTA 8p) {#Z29}
@@ -258,17 +258,17 @@ INTERCONTEC CSTA 8p
 
     ---
 	
-	![CSTA cable](img/RIcon7.webp){: style="width:50%;" }
+	![Kabel CSTA](img/RIcon7.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![CSTA motor](img/RIcon14.webp){: style="width:50%;" }
+	![Motor CSTA](img/RIcon14.webp){: style="width:50%;" }
 </div>
 
 ###Z30 - TGZ-S-48-100/xxx RI zapojení s konektorem Amp TVP00RW-15-05P dle MIL-DTL-38999 III {#Z30}
-![amp15](img/RI100_amphenol_tvp00rw_15_05p.svg){: style="width:100%;" }   
+![Amphenol 15](img/RI100_amphenol_tvp00rw_15_05p.svg){: style="width:100%;" }   
 
 Amphenol TVP00RW-15-05P   
 
@@ -278,17 +278,17 @@ Amphenol TVP00RW-15-05P
 
     ---
 	
-	![amp15 cable](img/RIcon2.webp){: style="width:50%;" }
+	![Kabel Amphenol 15](img/RIcon2.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![amp15 motor](img/RIcon5.webp){: style="width:50%;" }
+	![Motor Amphenol 15](img/RIcon5.webp){: style="width:50%;" }
 </div>
 
 ###Z31 - TGZ-S-48-100/xxx RI zapojení s ITT-Cannon konektorem 24-11 {#Z31}
-![itt](img/RI100_canon_IT.svg){: style="width:100%;" }   
+![ITT Cannon](img/RI100_canon_IT.svg){: style="width:100%;" }   
 
 ITT-Cannon 24-11   
 
@@ -298,13 +298,13 @@ ITT-Cannon 24-11
 
     ---
 	
-	![itt cable](img/RIcon3.webp){: style="width:50%;" }
+	![Kabel ITT Cannon](img/RIcon3.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![itt motor](img/RIcon11.webp){: style="width:50%;" }
+	![Motor ITT Cannon](img/RIcon11.webp){: style="width:50%;" }
 </div>
 
 ###Z32 - TGZ-S-48-100/xxx RI s dvojkabelem BISS {#Z32}
@@ -313,7 +313,7 @@ Níže naleznete schéma zapojení pro dvojkabel pro rozhraní BISS.
 První řádek názvu konektoru na straně servozesilovače je přiřazen k TGZ-S-48-100/250 a TGZ-S-48-100/300.
 Druhý řádek názvu konektoru je přiřazen pro TGZ-S-48-50/100.   
 
-![BISS](img/RI100_TVP00RW_17_06p.svg){: style="width:100%;" }   
+![BiSS](img/RI100_TVP00RW_17_06p.svg){: style="width:100%;" }   
 
 TVP00RW-17-06P     
 
@@ -323,13 +323,13 @@ TVP00RW-17-06P
 
     ---
 	
-	![06p](img/RIcon6.webp){: style="width:50%;" }
+	![Konektor 6 pinů](img/RIcon6.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![iTec motor](img/RIcon13.webp){: style="width:50%;" }
+	![Motor s konektorem iTec](img/RIcon13.webp){: style="width:50%;" }
 	
 </div>
 
@@ -341,12 +341,12 @@ TVP00RW-11-35P
 
     ---
 	
-	![35p](img/RIcon12.webp){: style="width:50%;" }
+	![Konektor 35 pinů](img/RIcon12.webp){: style="width:50%;" }
 
 -   Pohled na motorový konektor
 
 	---
 
-	![iTec motor](img/RIcon8.webp){: style="width:50%;" }
+	![Motor s konektorem iTec](img/RIcon8.webp){: style="width:50%;" }
 	
 </div>

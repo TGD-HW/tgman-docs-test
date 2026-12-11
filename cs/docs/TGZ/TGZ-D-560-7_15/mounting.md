@@ -2,11 +2,11 @@
 ## Uchycení
 L-profil umožňuje variabilní montáž měniče do rozvaděče nebo přímo na stroj. Níže jsou uvedeny rozměry a poloha jednotlivých montážních prvků.
 
-![TGZ-D-560-7/15 Mounting](img/mounting.webp){: style="width:70%;" }
+![Montáž TGZ-D-560-7/15-UNI](img/mounting.webp){: style="width:70%;" }
 
 --8<-- "common/mechMounting.md"
 
 ## Rozestupy
 U servozesilovače TGZ-D-560-7/15 je doporučeno dodržet minimální horizontální vzdálenost mezi jednotlivými zařízeními alespoň 10 mm, doporučená vertikální vzdálenost je pak minimálně 50 mm.
 
-![Distance](../../common/img/placement1.png)
+![Montážní vzdálenosti](../../common/img/placement1.png)

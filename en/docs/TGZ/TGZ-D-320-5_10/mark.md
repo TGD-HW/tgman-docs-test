@@ -1,3 +1,3 @@
-![TGZ-D-320-5/15 pic](../../common/img/photo_TGZ-D-320-5_15.webp){: style="width:60%;" }
+![TGZ-D-320-5/10-UNI pic](../../common/img/photo_TGZ-D-320-5_15.webp){: style="width:60%;" }
 
 --8<-- "common/marking.md"

@@ -2,7 +2,7 @@
 ## Uchycení
 L-profil umožňuje variabilní montáž měniče do rozvaděče nebo přímo na stroj. Níže jsou uvedeny rozměry a poloha jednotlivých montážních prvků.
 
-![TGZ-S-48-50/100-RI Mounting](img/mounting.svg)
+![Montáž TGZ-S-48-50/100-RI](img/mounting.svg)
 
 ##Postup montáže:
 

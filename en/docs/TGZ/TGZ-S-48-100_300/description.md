@@ -9,7 +9,7 @@ ___
 ### EtherNET/EtherCAT side view
 ___
 
-![TGZ-S-48-100/250 ENET/ECAT side](../../common/img/TGZ-S-48-100_250_enetCon.png){: style="width:60%;" }
+![TGZ-S-48-100/300-UNI ENET/ECAT side](../../common/img/TGZ-S-48-100_250_enetCon.png){: style="width:60%;" }
 
 ___
 ### View of the CAN/IO/SD Side
@@ -25,17 +25,17 @@ ___
 	
 	PCB connector top view:
 	
-	![Molex Micro-Fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires](../../common/img/436450500_1.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500 w wires](../../common/img/436450500_1.webp){: style="width:90%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires back](../../common/img/436450500_2.webp){: style="width:90%;" }	
+	![Molex Micro-fit 3.0 436450500 w wires back](../../common/img/436450500_2.webp){: style="width:90%;" }	
 
--    Molex Micro-Fit 3.0 - 436450500
+-    Molex Micro-fit 3.0 436450500
 
 	---
 
@@ -228,13 +228,13 @@ ___
 	
 	Counterpart PCB side view:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Counterpart wire side view:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 430250400
+-    Molex Micro-fit 3.0 430250400
 
 	---
 
@@ -254,7 +254,7 @@ ___
 	
 	![Brake connector aux](../../common/img/430450412.svg){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 430250400
+-    Molex Micro-fit 3.0 430250400
 
 	---
 
@@ -284,7 +284,7 @@ ___
 
 	![External thermistor counterpart wires](../../common/img/436450200_2.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 436500215
+-    Molex Micro-fit 3.0 436500215
 
 	---
 

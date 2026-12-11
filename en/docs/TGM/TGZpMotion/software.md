@@ -152,7 +152,7 @@ The project contains all the necessary files, compiler tools, linker script file
 The file `main.cpp` contains the necessary access function `GetProcAddress()` which is used to get placement addresses of the main PLC functions: `Program_Ini()`, `Program_01()`, `Program_02()`, `Program_03()`, `Program_04()`.
 The function `GetProcAddress()` must be placed at startup address `0x07800000` and must not be optimized.
 It also initializes the C standard library and all the dependencies like pointers to virtual functions and initialization of local and global variables.
-See also the separate manual about PLC programing with TGMotion.
+See also the separate manual about PLC programming with TGMotion.
 
 ##PLC programs priority and cycle time
 The programs in the PLC runs with different priority.

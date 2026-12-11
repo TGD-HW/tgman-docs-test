@@ -24,4 +24,4 @@
 | DC bus connector | screw M8x12 |
 | Digital outputs connector | 1 x 4pin WEIDMÜLLER BCZ 3.81/04/180 SN BK BX |
 | DI connector | 1 x 4pin WEIDMÜLLER BCZ 3.81/04/180 SN BK BX |
-| Připojení externího termistoru | 1x 2pin WEIDMÜLLER LSF (push-in) |
+| External thermistor connection | 1x 2pin WEIDMÜLLER LSF (push-in) |

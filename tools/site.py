@@ -54,6 +54,7 @@ ASSET_EXT = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".mp4", ".pdf", "
 DOCS_WORD = {"cs": "technická dokumentace", "en": "technical documentation"}
 LOCALE = {"cs": "cs_CZ", "en": "en_US"}
 X_DEFAULT = "en"                                          # language for unknown visitors
+OG_IMAGE = "common/img/TGlogoFull.png"                    # default share image (in the primary language site)
 NOINDEX = False                                           # set by build --noindex (test copies)
 
 SWITCH_A = re.compile(r'<a href="[^"]*" hreflang="([^"]+)" class="md-select__link"')
@@ -147,7 +148,8 @@ def first_text(html, limit=155):
     m = re.search(r"<article[^>]*>([\s\S]*?)</article>", html)
     if not m:
         return ""
-    body = re.sub(r"<(script|style|table|pre|nav|figure)[\s\S]*?</\1>", " ", m.group(1))
+    article = re.sub(r"<!--[\s\S]*?-->", " ", m.group(1))          # commented-out drafts
+    body = re.sub(r"<(script|style|table|pre|nav|figure)[\s\S]*?</\1>", " ", article)
     body = re.sub(r'<div class="admonition[\s\S]*?</div>', " ", body)
     out = ""
     for p in re.findall(r"<p[^>]*>([\s\S]*?)</p>", body):
@@ -162,11 +164,11 @@ def first_text(html, limit=155):
             break
     if not out:                                   # table pages (parameters): "label value, ..."
         rows = []
-        for tr in re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", m.group(1)):
+        for tr in re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", article):
             cells = [re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
                      for c in re.findall(r"<t[dh][^>]*>([\s\S]*?)</t[dh]>", tr)]
             cells = [c for c in cells if c]
-            if len(cells) >= 2 and not re.search(r"<th", tr):
+            if len(cells) >= 2 and not re.search(r"<th", tr) and len(re.findall(r"[^\W\d_]", cells[0])) >= 3:
                 rows.append(f"{cells[0]} {cells[1]}")
             if len(", ".join(rows)) >= 110:
                 break
@@ -174,6 +176,31 @@ def first_text(html, limit=155):
     if len(out) > limit:
         out = out[: limit - 1].rsplit(" ", 1)[0].rstrip(",.;:–-") + "…"
     return out
+
+
+CZECH_ONLY = re.compile(r"[ěščřžůťďňĚŠČŘŽŮŤĎŇ]")
+PRODUCT_DIR = re.compile(r"^(TGZ|TGS|TGM|TGmonitor)[A-Za-z0-9]*(-[A-Za-z0-9_]+)+$")
+FALLBACK = {"cs": "{t}. Technická dokumentace TG Drives.", "en": "{t}. TG Drives technical documentation."}
+FALLBACK_BY_TYPE = {
+    "cs": {"dimension": "Rozměry {p} – rozměrový výkres. Technická dokumentace TG Drives.",
+           "schematic": "Schéma zapojení {p}. Technická dokumentace TG Drives."},
+    "en": {"dimension": "Dimensions of the {p} – dimension drawing. TG Drives technical documentation.",
+           "schematic": "Wiring schematic of the {p}. TG Drives technical documentation."},
+}
+
+
+def weak(text, lang):
+    """True if a generated description is unusable: hardly any words, or Czech text on an EN page."""
+    words = re.findall(r"[^\W\d_]{3,}", text)
+    return len(words) < 4 or (lang == "en" and CZECH_ONLY.search(text) is not None)
+
+
+def product_of(page):
+    """'TGZ/TGZ-S-48-100_250-RI/schematic/' -> 'TGZ-S-48-100/250-RI' (for pages outside the nav)."""
+    for seg in reversed(page.strip("/").split("/")):
+        if PRODUCT_DIR.match(seg):
+            return seg.replace("_", "/")
+    return ""
 
 
 def esc(s):
@@ -218,6 +245,9 @@ def process(html, lang, rel, langs):
             section = parents[-1] if parents and parents[-1] != page_title else ""
             if nav_title is not None and page_title != nav_title:
                 section = ""                                         # front matter title
+            if nav_title is None and not section:                    # not in nav: product from URL
+                prod = product_of(page)
+                section = prod if prod and prod not in page_title else ""
             title = f"{page_title} – {section} | {lang.name}" if section else f"{page_title} | {lang.name}"
         html = html.replace(cur.group(0), f"<title>{esc(title)}</title>", 1)
     else:
@@ -228,10 +258,17 @@ def process(html, lang, rel, langs):
     desc = htmllib.unescape(m.group(1)) if m else ""
     if not desc or desc == lang.description:
         text = first_text(html)
+        if weak(text, lang.code):
+            text = ""
         if section and section not in text:
             text = first_text(html, 150 - len(section)) if text else ""
             text = f"{section}: {text}" if text else ""
-        desc = text or f"{title.split(' | ')[0]}. {lang.name} {DOCS_WORD.get(lang.code, '')}."
+        if not text:
+            kind = page.rstrip("/").rsplit("/", 1)[-1]
+            product = section or product_of(page)
+            tpl = FALLBACK_BY_TYPE.get(lang.code, {}).get(kind) if product else None
+            text = (tpl or FALLBACK.get(lang.code, "{t}.")).format(t=title.split(" | ")[0], p=product)
+        desc = text
     tag = f'<meta name="description" content="{esc(desc)}">'
     html = html.replace(m.group(0), tag, 1) if m else html.replace("<head>", f"<head>\n{tag}", 1)
 
@@ -242,7 +279,11 @@ def process(html, lang, rel, langs):
           f'\n<meta property="og:title" content="{esc(title)}">'
           f'\n<meta property="og:description" content="{esc(desc)}">'
           f'\n<meta property="og:url" content="{esc(url)}">'
-          f'\n<meta property="og:locale" content="{LOCALE.get(lang.code, lang.code)}">')
+          f'\n<meta property="og:locale" content="{LOCALE.get(lang.code, lang.code)}">'
+          f'\n<meta property="og:image" content="{langs.base}{langs.primary.root}{OG_IMAGE}">'
+          f'\n<meta property="og:image:width" content="886">'
+          f'\n<meta property="og:image:height" content="244">'
+          f'\n<meta name="twitter:card" content="summary">')
     if 'property="og:' not in html:
         html = html.replace(tag, tag + og, 1)
     return html
@@ -257,10 +298,10 @@ def landing(langs, lang_pref=None):
     rules = json.dumps({l.code: l.root for l in langs.all})
     return f"""<!doctype html>
 <html lang="{default.code}"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">{'<meta name="robots" content="noindex">' if NOINDEX else ''}
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, follow">
 <title>{esc(default.name)} – {esc(DOCS_WORD.get(default.code, ''))}</title>
 <meta name="description" content="{esc(default.description)}">
-<link rel="canonical" href="{langs.base}">{alts}<link rel="alternate" href="{langs.base}" hreflang="x-default">
+<link rel="canonical" href="{langs.base}">{alts}<link rel="alternate" href="{langs.base}{default.root}" hreflang="x-default">
 <script>(function(){{var r={rules},d="{default.root}",L=(navigator.languages||[navigator.language||""]);
 for(var i=0;i<L.length;i++){{var c=(L[i]||"").slice(0,2).toLowerCase();if(c==="sk")c="cs";
 if(r[c]){{location.replace(r[c]);return}}}}location.replace(d)}})();</script>
@@ -314,6 +355,46 @@ def dedupe(lang_dir, primary_dir):
     return len(removed)
 
 
+SNIPPET_INC = re.compile(r'--8<--\s*"([^":]+)')
+
+
+def page_dates(lang):
+    """{page url: 'YYYY-MM-DD'} from git: newest commit of the page or any snippet it includes."""
+    docs = lang.dir / "docs"
+    try:
+        top = Path(subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=lang.dir, check=True,
+                                  capture_output=True, text=True).stdout.strip())
+        log = subprocess.run(["git", "log", "--format=@%cs", "--name-only", "--", str(docs.relative_to(top))],
+                             cwd=top, check=True, capture_output=True, text=True).stdout
+    except (OSError, subprocess.CalledProcessError, ValueError):
+        return {}
+    newest, day = {}, None
+    prefix = docs.resolve().relative_to(top.resolve()).as_posix() + "/"
+    for line in log.splitlines():
+        if line.startswith("@"):
+            day = line[1:]
+        elif line.startswith(prefix) and line.endswith(".md"):
+            newest.setdefault(line[len(prefix):], day)       # log is newest first
+    if not newest:
+        return {}
+    cache = {}
+
+    def date(md, seen=()):
+        if md in cache:
+            return cache[md]
+        d = newest.get(md, "")
+        try:
+            text = (docs / md).read_text(encoding="utf-8", errors="ignore")
+        except OSError:
+            text = ""
+        for inc in SNIPPET_INC.findall(text):
+            if inc not in seen:
+                d = max(d, date(inc, seen + (md,)))
+        cache[md] = d
+        return d
+    return {page_url(md): date(md) for md in newest if (docs / md).exists()}
+
+
 def sitemaps(langs):
     """Add hreflang alternates to every language sitemap and write the /docs/sitemap.xml index."""
     ns = 'xmlns:xhtml="http://www.w3.org/1999/xhtml"'
@@ -326,12 +407,17 @@ def sitemaps(langs):
             t = t.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
                           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" {ns}', 1)
 
+        dates = page_dates(l)
+
         def alt(m):
             page = m.group(1)[len(l.url):]
+            day = dates.get(page)
+            lastmod = f"\n        <lastmod>{day}</lastmod>" if day else ""
             links = "".join(f'\n        <xhtml:link rel="alternate" hreflang="{o.code}" href="{langs.base}{o.root}{page}"/>'
                             for o in langs.all if (SITE / o.root / page / "index.html").exists()
                             or (SITE / o.root / page).is_file() or page == "")
-            return m.group(0) + links
+            return m.group(0) + lastmod + links
+        t = re.sub(r"\s*<lastmod>[^<]*</lastmod>", "", t)
         t = re.sub(r"<loc>([^<]+)</loc>", alt, t)
         f.write_text(t, encoding="utf-8")
         gz = f.with_suffix(".xml.gz")

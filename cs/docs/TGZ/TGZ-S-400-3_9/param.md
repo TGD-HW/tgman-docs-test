@@ -4,6 +4,6 @@
 
 	\* Bez napájení brzdy servomotoru (od 0,5 do 1A u řady TGN) a digitálních výstupů (až 6 x 300 mA).
 	
-!!! info "Motor choke"
+!!! info "Motorová tlumivka"
 
-	\* It is recommended to use appropriate motor choke when using motor cables longer than approx. 5 m. For more information contact sales representative.
+	\* Při použití motorových kabelů delších než cca 5 m doporučujeme použít vhodnou motorovou tlumivku. Více informací vám poskytne obchodní zástupce.

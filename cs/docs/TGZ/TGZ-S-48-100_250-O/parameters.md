@@ -18,11 +18,11 @@
 | LED displej | Chybové hlášení, 2x7 segment LED |
 | LED signalizace | 1 x zelená (SERVO OK)  1x červená (SERVO ERROR) |
 | **OSTATNÍ KONEKTORY** |   |
-| Napájení výkonové části | 2x svorka DIN Molex 201606-0610 |
+| Napájení výkonové části | 2x svorka DIN Molex 2016060610 |
 | Napájení řídicí části | 2x svorka DIN WEIDMÜLLER WDU 1.5/R3.5 |
-| Motorový konektor | 3x svorka DIN Molex 201606-6163 |
+| Motorový konektor | 3x svorka DIN Molex 2016066163 |
 | Brzdový konektor | 4x svorka DIN WEIDMÜLLER WDU 1.5/R3.5 |
 | Zpětnovazební konektor | 2 x 8pin WEIDMÜLLER  B2CF 3.50/08/180 |
 | Externí enkodér | 1 x 12pin WEIDMÜLLER  B2CF 3.50/12/180 |
-| Externí temistor | 2x svorka DIN WEIDMÜLLER WDU 1.5/R3.5 |
+| Externí termistor | 2x svorka DIN WEIDMÜLLER WDU 1.5/R3.5 |
 | STO A, B | 2x svorka DIN WEIDMÜLLER WDU 1.5/R3.5 |

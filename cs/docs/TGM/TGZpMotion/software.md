@@ -9,9 +9,9 @@ Je také možné připojit síťový adaptér PC přímo k servisnímu portu X11
 Aplikace **Control Observer** slouží ke kompletnímu monitorování subsystému **TGMotion**.
 Zde je příklad připojeného zařízení **TGZ+Motion** (pomocí protokolu TCP a IP adresy `192.168.128.188`):
 
-![Connection info dialog](img/connectionInfo.png){: style="width:60%;" }
+![Dialog s informacemi o připojení](img/connectionInfo.png){: style="width:60%;" }
 
-##Fast service port (FSP)
+##Rychlý servisní port (FSP)
 Tento port slouží jako velmi rychlý port pro nastavení připojení k počítači.
 Pro jeho použití stačí připojit přímo síťovou kartu PC pomocí konektoru X12.
 Není potřeba žádný router ani switch (a ani se to nedoporučuje).
@@ -201,7 +201,7 @@ Je na programátorovi, aby zvolil správnou funkci pro úlohy PLC.
 
 V okně *System Timers* programu **Control Observer** se zobrazuje uplynulý čas různých úloh programu TGMotion.
 
-![System timers dialog](img/systemTimers.png){: style="width:60%;" }
+![Dialog systémových časovačů](img/systemTimers.png){: style="width:60%;" }
 
 Všimněte si, že maximální uplynulý čas úlohy `Program_01()` (označené jako PLC 1) zahrnuje také čas všech ostatních úloh, které přerušily úlohu `Program_01()`.
 Podobně je tomu i u `Program_02()`, který může být přerušen `Programem_03()` a hlavní rutinou cyklu serva; a u `Program_03()`, přerušeného hlavní funkcí cyklu.
@@ -213,7 +213,7 @@ Kromě okna *Systémové soubory* programu **Control Observer** je k dispozici o
 Stačí nastavit správný název souboru PLC a nahrát jej do **TGZ+Motion**.
 PLC se spustí kliknutím na tlačítko `[Spustit]`. 
 
-![PLC control dialog](img/PLCcontrol.png){: style="width:60%;" }
+![Dialog ovládání PLC](img/PLCcontrol.png){: style="width:60%;" }
 
 Proces `Run PLC` provede následující sekvenci:
 
@@ -301,7 +301,7 @@ Aktualizovaný firmware se uloží na kartu SD.
 Soubor je možné uložit také přímo na SD kartu pomocí PC, v takovém případě musí být název `TGMC.fw` a soubor musí být v kořenovém adresáři karty.
 Viz také další kapitola o obsahu SD karty.
 
-![System files FW dialog](img/systemFilesFW.png){: style="width:60%;" }
+![Dialog systémových souborů – firmware](img/systemFilesFW.png){: style="width:60%;" }
 
 Může se stát, že se při zpětném čtení souborů ze zařízení se objeví chyba `Device Offline`, zejména při použití protokolu FSP.
 Obvykle to znamená, že použitý ethernetový adaptér nemá dostatek vyrovnávacích paměti (doporučuje se 32 nebo více).
@@ -369,7 +369,7 @@ Podporovány jsou následující příkazy Modbus:
 | WRITE_MULTIPLE_COILS  | 15 |
 | WRITE_MULTIPLE_REGISTERS| 16 |
 
-## Safe boot
+## Bezpečné spuštění (Safe boot)
 Zařízení **TGZ+Motion** se normálně zavádí z karty SD.
 V případě vadné karty nebo poškozeného firmwaru je možné zařízení spustit z interní flash paměti.
 Vyjměte SD kartu a restartujte systém.

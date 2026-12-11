@@ -10,15 +10,15 @@
 | Stupeň krytí | IP20 |
 | Teplota okolí | -32 ~ +40 °C  |
 | **KOMUNIKACE** |   |
-| CAN | 1 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
-| FIELDBUS IN/OUT | 100/1000 Mb/s, 2 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
-| ETHERNET UDP (servis) | 100/1000 Mb/s, 1 x 8pin MOLEX 5031490800 CLIK-MATE 1.5 |
+| CAN | 1 x 8pin Molex CLIK-Mate 1.5 5031490800 |
+| FIELDBUS IN/OUT | 100/1000 Mb/s, 2 x 8pin Molex CLIK-Mate 1.5 5031490800 |
+| ETHERNET UDP (servis) | 100/1000 Mb/s, 1 x 8pin Molex CLIK-Mate 1.5 5031490800 |
 | **I/O** |   |
-| 8 DI, 6 DO | 1 x 18pin MOLEX 5031491800 CLIK-MATE 1.5 |
-| 3 DI, 1 AI, 2 PT1000 | 1 x 12pin MOLEX 5031491200 CLIK-MATE 1.5 |
+| 8 DI, 6 DO | 1 x 18pin Molex CLIK-Mate 1.5 5031491800 |
+| 3 DI, 1 AI, 2 PT1000 | 1 x 12pin Molex CLIK-Mate 1.5 5031491200 |
 | **ZPĚTNÁ VAZBA** |   |
-| FB1, FB2, FB3 | 3 x 10pin MOLEX 5031481090 CLIK-MATE 1.5 |
-| FBE | 1 x 12pin MOLEX 5031481290 CLIK-MATE 1.5 |
+| FB1, FB2, FB3 | 3 x 10pin Molex CLIK-Mate 1.5 5031481090 |
+| FBE | 1 x 12pin Molex CLIK-Mate 1.5 5031481290 |
 | **SIGNALIZACE** |   |
 | LED displej | Chybové hlášení, 2x7 segment LED |
 | LED signalizace | 1x zelená (SERVO OK)  1x červená (SERVO ERROR) 1x zelená (ECAT RUN) |

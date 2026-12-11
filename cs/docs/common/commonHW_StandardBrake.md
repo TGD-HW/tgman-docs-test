@@ -9,7 +9,7 @@ Tato funkce neumožňuje snížit spotřebu statické brzdy. Excitační napět�
 ##Nastavení a ovládání {#StandardBrakeUsage}
 Uživatel může povolit funkci ovládání statické brzdy v programu [TGZ GUI](../TGZ/TGZ_SW/GUI/intro.md#GUIstart).
 Jedná se o parametr `M-StaticBrake` v sekci `Motor`.
-![GUI brake enable](img/GUIbrakeEnable.webp){: style="width:100%;" }
+![GUI – povolení brzdy](img/GUIbrakeEnable.webp){: style="width:100%;" }
 U každé řízené osy je možné individuálně povolit ovládání brzdy.
 
 Dále je možné pro každou osu nastavit tyto parametry zpoždění brzdy v sekci `Drive`:
@@ -30,7 +30,7 @@ V případě, že brzdu nelze sepnout, nebo servozesilovač hlásí chybu **Hold
 
 1.	Napájecí zdroj připojený na VCC<sub>BR</sub> má správnou polaritu, úroveň napětí a je stabilní.
 2.	Kabeláž (od zdroje k napájecímu konektoru, výstup pro připojení brzdy, záměna polarity...) je v pořádku.
-3.	Elektický odpor brzdy (excitační cívky) je v rámci tolerance, dle typu brzdy.
+3.	Elektrický odpor brzdy (excitační cívky) je v rámci tolerance, dle typu brzdy.
 4.	Připojením brzdy přímo na nezávislý napěťový zdroj vhodné úrovně je možné brzdu aktivovat/deaktivovat a její spotřeba je dle očekávání.
 
 ##Parametry {#StandardBrakeParams}

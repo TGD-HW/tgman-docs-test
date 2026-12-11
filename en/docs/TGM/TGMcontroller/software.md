@@ -1,4 +1,4 @@
-The **TGMcontroller** is in the fact the complete real-time **TGMotion** control system in the box.
+The **TGMcontroller** is in fact a complete real-time **TGMotion** control system in the box.
 Detailed description of the TGMotion is given in [TG Motion operation manual](../TGMotion/PLC.md#MotionPLC).
 There are no functional differences between TGMotion on the PC and on the TGMcontroller.
 The virtual PLC can be developed and tested completely on PC if necessary and then only compiled for the TGMcontroller and run on it without any additional changes.
@@ -312,7 +312,7 @@ It is up to programmer to choose the right function for PLC tasks.
    It is called periodically at the interval given by Cycle_Time value in the `TGM.INI` file (in microseconds).
    The allowed values are 100, 200, 250, 500, 1000, 2000, and then 3000, …, 10000 (in 1000 steps).
    It is very important that the `Program_04()` does not last more than approx. half of the cycle time, otherwise TGMotion will not have chance to make its own calculations.
-   The are no checks for too busy `Program_04()` function, but the problem appears very quickly on the EtherCAT side of the system: the desired servo positions will not be updated and a following error arises in the servo amplifier iteself.
+   The are no checks for too busy `Program_04()` function, but the problem appears very quickly on the EtherCAT side of the system: the desired servo positions will not be updated and a following error arises in the servo amplifier itself.
    If it is absolutely necessary to do a heavy calculation in the `Program_04()` function, the only solution is to increase the cycle time.
 2. `Program_03()` has a priority just one step below the `Program_04()` and likewise `Program_02()` two steps below `Program_04()`.
    The programs are called repeatedly with the cycle time given in the `TGM.INI` file.

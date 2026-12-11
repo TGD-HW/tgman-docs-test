@@ -194,13 +194,13 @@ draft_docs = """
 extra_javascript = [
   "javascripts/viewer-init.js",
   "javascripts/mathjax.js",
-  "https://cdn.jsdelivr.net/npm/mathjax@latest/es5/tex-mml-chtml.js",
-  "https://cdn.jsdelivr.net/npm/viewerjs@latest/dist/viewer.min.js",
+  "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js",
+  "https://cdn.jsdelivr.net/npm/viewerjs@1.15.2/dist/viewer.min.js",
   "javascripts/i18n-switch.js",
 ]
 extra_css = [
   "stylesheets/extra.css",
-  "https://cdn.jsdelivr.net/npm/viewerjs@latest/dist/viewer.min.css",
+  "https://cdn.jsdelivr.net/npm/viewerjs@1.15.2/dist/viewer.min.css",
   "stylesheets/viewer-style.css",
 ]
 nav = [
@@ -678,7 +678,7 @@ nav = [
       },
       {
         "TGZ GUI" = [
-          { Instalation = "TGZ/TGZ_SW/GUI/intro.md" },
+          { Installation = "TGZ/TGZ_SW/GUI/intro.md" },
           { "TGZ connection" = "TGZ/TGZ_SW/GUI/connection.md" },
           { "Parameter settings" = "TGZ/TGZ_SW/GUI/parameters.md" },
           { Oscilloscope = "TGZ/TGZ_SW/GUI/osc.md" },
@@ -699,7 +699,7 @@ nav = [
         "Standard firmware" = [
           { "Basic information" = "SW/STDFW/intro.md" },
           { "EtherCAT bus" = "SW/COEFW/EtherCAT.md" },
-          { "Comunication description" = "SW/STDFW/packet.md" },
+          { "Communication description" = "SW/STDFW/packet.md" },
           { "Network settings" = "SW/STDFW/network.md" },
         ],
       },
@@ -732,13 +732,13 @@ nav = [
       {
         "EtherNET UDP" = [
           { "Basic information" = "SW/ENET/intro.md" },
-          { "Comunication description" = "SW/ENET/packet.md" },
+          { "Communication description" = "SW/ENET/packet.md" },
         ],
       },
       {
         CAN = [
           { "Basic information" = "SW/CAN/intro.md" },
-          { "Comunication description" = "SW/CAN/settings.md" },
+          { "Communication description" = "SW/CAN/settings.md" },
         ],
       },
     ],
@@ -851,6 +851,7 @@ favicon = "common/img/TGsymbol.svg"
 features = [
   "navigation.instant.preview",
   "navigation.tracking",
+  "navigation.prune",
   "navigation.tabs",
   "navigation.path",
   "navigation.top",

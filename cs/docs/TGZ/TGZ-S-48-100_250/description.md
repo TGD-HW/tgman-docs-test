@@ -1,38 +1,38 @@
 ##3D náhled
-![TGZ-S-48-100/300 Feedback side](img/MotSide.webp){: style="width:65%;" }
+![TGZ-S-48-100/250-UNI – strana s konektory zpětné vazby](img/MotSide.webp){: style="width:65%;" }
 <br>
 <br>
-![TGZ-S-48-100/300 IO side](img/IOside.webp){: style="width:80%;" }
+![TGZ-S-48-100/250-UNI – strana s konektory I/O](img/IOside.webp){: style="width:80%;" }
 
 ##Konektory
 ___
 ### Strana ethernet/ethercat
 ___
 
-![TGZ-S-48-100/250 ENET/ECAT side](../../common/img/TGZ-S-48-100_250_enetCon.png){: style="width:60%;" }
+![TGZ-S-48-100/250-UNI – strana s konektory ENET/ECAT](../../common/img/TGZ-S-48-100_250_enetCon.png){: style="width:60%;" }
 
 ___
 ### Strana CAN/IO/SD
 ___
 
-![IO/CAN/SD connectors](../../common/img/TGZ-S-48-100_250_IO.png){: style="width:60%;" }
+![Konektory IO/CAN/SD](../../common/img/TGZ-S-48-100_250_IO.png){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
 -   **X1 - Napájení řídicí části**
 
     ---
-	![Molex Micro-Fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500](../../common/img/436500518.webp){: style="width:90%;" }
 	
 	Pohled na protikus ze strany PCB:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires](../../common/img/436450500_1.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500 s vodiči](../../common/img/436450500_1.webp){: style="width:90%;" }
 	
 	Pohled na protikus ze strany vodičů:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires back](../../common/img/436450500_2.webp){: style="width:90%;" }
+	![Molex Micro-fit 3.0 436450500 s vodiči – zadní pohled](../../common/img/436450500_2.webp){: style="width:90%;" }
 
--    Molex Micro-Fit 3.0 - 436450500
+-    Molex Micro-fit 3.0 436450500
 
 	---
 
@@ -53,13 +53,13 @@ ___
     ---
 	Pohled zezadu (strana kabelu)   
 	
-	![X8 pinout](../../common/img/1277370000.svg){: style="width:100%;" }
+	![Zapojení konektoru X8](../../common/img/1277370000.svg){: style="width:100%;" }
 	3D pohled zezadu   
 	
-	![X8 pinout 3D](../../common/img/1277370000_1.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – 3D pohled](../../common/img/1277370000_1.svg){: style="width:100%;" }
 	Pohled zepředu (strana TGZ)   
 	
-	![X8 pinout front](../../common/img/1277370000_2.svg){: style="width:100%;" }
+	![Zapojení konektoru X8 – čelní pohled](../../common/img/1277370000_2.svg){: style="width:100%;" }
 
 	Detailní soupis parametrů 
 	[digitálních vstupů DI1-8](../../common/commonHW_DI.md#commonDI1-8), 
@@ -81,7 +81,7 @@ ___
 -   **X9 - MicroSD karta**
 
     ---
-![uSD card connector](../../common/img/uSD.png){: style="width:60%;" }
+![Slot pro kartu microSD](../../common/img/uSD.png){: style="width:60%;" }
 
 -    Použijte standardní microSD kartu. Karta je součástí dodávky servozesilovače TGZ. Více informací naleznete v sekci [SD karty](../TGZ_SW/SD/SD.md#SDparams).
 
@@ -89,13 +89,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu)   
-	![CAN connector](../../common/img/1277270000.svg){: style="width:25%;" }
+	![Konektor CAN](../../common/img/1277270000.svg){: style="width:25%;" }
 	
 	3D pohled zezadu   
-	![CAN connector](../../common/img/1277270000_1.svg){: style="width:45%;" }
+	![Konektor CAN](../../common/img/1277270000_1.svg){: style="width:45%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![CAN connector](../../common/img/1277270000_2.svg){: style="width:35%;" }
+	![Konektor CAN](../../common/img/1277270000_2.svg){: style="width:35%;" }
 
 -    Weidmüller B2CF 3.50/04/180 SN OR BX
 
@@ -134,7 +134,7 @@ ___
 ### Strana feedback
 ___
 
-![Motor/Feedback connectors](../../common/img/TGZ-S-48-100_250_FBconns.png){: style="width:60%;" }
+![Konektory motoru a zpětné vazby](../../common/img/TGZ-S-48-100_250_FBconns.png){: style="width:60%;" }
 
 <div class="grid cards" markdown>
 
@@ -142,13 +142,13 @@ ___
 
     ---
 	Pohled zezadu (strana kabelu) 	
-	![FBE connector](../../common/img/1277320000.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000.svg){: style="width:60%;" }
 	
 	3D pohled zezadu   
-	![FBE connector](../../common/img/1277320000_1.svg){: style="width:60%;" }
+	![Konektor FBE](../../common/img/1277320000_1.svg){: style="width:60%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FBE connector](../../common/img/1277320000_2.svg){: style="width:60%;" }	
+	![Konektor FBE](../../common/img/1277320000_2.svg){: style="width:60%;" }	
 
 -    Weidmüller B2CF 3.50/12/180 SN OR BX
 
@@ -163,13 +163,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB1 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB1 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB1 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB1](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -184,13 +184,13 @@ ___
     ---
 	
 	Pohled zezadu (strana kabelu) 	
-	![FB2 connector](../../common/img/1277290000.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000.svg){: style="width:50%;" }
 	
 	3D pohled zezadu   
-	![FB2 connector](../../common/img/1277290000_1.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_1.svg){: style="width:50%;" }
 	
 	Pohled zepředu (strana TGZ)   
-	![FB2 connector](../../common/img/1277290000_2.svg){: style="width:50%;" }
+	![Konektor FB2](../../common/img/1277290000_2.svg){: style="width:50%;" }
 
 -    Weidmüller B2CF 3.50/08/180 SN OR BX
 
@@ -205,7 +205,7 @@ ___
 ### Pohled na PCB
 ___
 
-![PCB connections](../../common/img/TGZ-S-48-100_250RI_brd.webp){: style="width:70%;" }
+![Připojení na desce plošných spojů](../../common/img/TGZ-S-48-100_250RI_brd.webp){: style="width:70%;" }
 
 !!! warning "Regenerativní brzdění"		
 
@@ -220,17 +220,17 @@ ___
 	
 	Pohled na PCB konektor:
 	
-	![Brake connector](../../common/img/430450412.webp){: style="width:60%;" }
+	![Konektor brzdy](../../common/img/430450412.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany PCB:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 s vodiči](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany vodičů:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 s vodiči – strana kabelu](../../common/img/430250400.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 430250400
+-    Molex Micro-fit 3.0 430250400
 
 	---
 
@@ -250,17 +250,17 @@ ___
 	
 	Pohled na konektor na PCB:	
 	
-	![Brake connector aux](../../common/img/430450412.webp){: style="width:60%;" }
+	![Pomocný konektor brzdy](../../common/img/430450412.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany PCB:
 	
-	![Molex Micro-Fit 3.0 2147551041 w wires](../../common/img/2147551041_1.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 2147551041 s vodiči](../../common/img/2147551041_1.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany vodičů:
 	
-	![Molex Micro-Fit 3.0 436450500 w wires cable side](../../common/img/430250400.webp){: style="width:60%;" }
+	![Molex Micro-fit 3.0 436450500 s vodiči – strana kabelu](../../common/img/430250400.webp){: style="width:60%;" }
 
--    Molex Micro-Fit 3.0 - 430250400
+-    Molex Micro-fit 3.0 430250400
 
 	---
 
@@ -280,17 +280,17 @@ ___
 	
 	Pohled na PCB konektor:
 	
-	![External thermistor](../../common/img/436500215.webp){: style="width:60%;" }
+	![Externí termistor](../../common/img/436500215.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany PCB:
 	
-	![External thermistor counterpart PCB](../../common/img/436450200_1.webp){: style="width:60%;" }
+	![Protikus konektoru externího termistoru – deska plošných spojů](../../common/img/436450200_1.webp){: style="width:60%;" }
 	
 	Pohled na protikus ze strany vodičů:	
 
-	![External thermistor counterpart wires](../../common/img/436450200_2.webp){: style="width:60%;" }	
+	![Protikus konektoru externího termistoru – vodiče](../../common/img/436450200_2.webp){: style="width:60%;" }	
 
--    Molex Micro-Fit 3.0 - 436500215
+-    Molex Micro-fit 3.0 436500215
 
 	---
 

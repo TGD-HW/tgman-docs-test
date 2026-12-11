@@ -5,7 +5,7 @@
 | **KONEKTORY** |   |
 | USB | 4 x USB 2.0, microUSB |
 | HDMI | standard A |
-| Napájení | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN BK BX |
+| Napájení | 1 x 4pin WEIDMÜLLER BLF 2.50/04/180 SN OR BX |
 | **DISPLEJ** |   |
 | Uhlopříčka | 7 palců |
 | Pozoravací úhly | 170 ° |

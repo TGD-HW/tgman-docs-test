@@ -36,6 +36,11 @@ GitHub Actions (`.github/workflows/deploy.yml`) builds it on every push to `main
    ```nginx
    location = /docs { return 301 /docs/; }
 
+   # /docs/ -> /docs/cs/ for Czech/Slovak browsers, /docs/en/ for everyone else
+   # (put the map {} block at http level, outside server {})
+   #   map $http_accept_language $docs_lang { default en; ~*^(cs|sk) cs; }
+   location = /docs/ { return 302 /docs/$docs_lang/; }
+
    location /docs/ {
        root /var/www/tgdrives-docs;              # files are in /var/www/tgdrives-docs/docs/
        index index.html;
@@ -57,6 +62,10 @@ GitHub Actions (`.github/workflows/deploy.yml`) builds it on every push to `main
 
    ```apache
    ProxyPass /docs !                             # before the ProxyPass / ... line of the app
+   RewriteEngine On                              # /docs/ -> language by browser setting
+   RewriteCond %{HTTP:Accept-Language} ^(cs|sk) [NC]
+   RewriteRule ^/docs/?$ /docs/cs/ [R=302,L]
+   RewriteRule ^/docs/?$ /docs/en/ [R=302,L]
    Alias /docs /var/www/tgdrives-docs/docs
    <Directory /var/www/tgdrives-docs/docs>
        Options -Indexes
@@ -74,6 +83,22 @@ GitHub Actions (`.github/workflows/deploy.yml`) builds it on every push to `main
    ```
    Sitemap: https://www.tgdrives.cz/docs/sitemap.xml
    ```
+
+## Why not GitHub Pages for the live site
+
+GitHub Pages can use a custom **subdomain** (`docs.tgdrives.cz`) or an **apex** domain, but not a
+folder of another site (`www.tgdrives.cz/docs`). Serving `/docs` from GitHub would only work if
+the whole `www.tgdrives.cz` pointed to GitHub, which would take the main website off the company
+server. So the live manual is uploaded to the company server by `deploy.yml`; GitHub Pages is used
+only for the noindex test copy and for redirecting the old `tgd-hw.github.io/tgmanGH` address.
+
+**Firewall:** GitHub-hosted runners connect from changing Azure IP ranges (listed under `actions` in
+https://api.github.com/meta). If the server only accepts SSH from known addresses, use a
+self-hosted runner inside the company network instead (change `runs-on:` in `deploy.yml`), or
+let the server pull the built site.
+
+**Last-modified dates:** the workflows check out the full git history (`fetch-depth: 0`); the
+sitemaps take each page's `<lastmod>` from the newest commit of the page or of any snippet it includes.
 
 ## 2. GitHub (one time)
 

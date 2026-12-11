@@ -1,4 +1,4 @@
 ##Celkový pohled na regulační strukturu servozesilovače TGZ
-![TGZ regulation structure](../../common/img/TGZstructure1.svg){: style="width:100%;" }
+![Struktura regulace TGZ](../../common/img/TGZstructure1.svg){: style="width:100%;" }
 ##Vnitřní struktura rychlostního regulátoru (V)
-![Velocity controller diagram](../../common/img/TGZstructure1Vreg.svg){: style="width:60%;" }
+![Schéma regulátoru rychlosti](../../common/img/TGZstructure1Vreg.svg){: style="width:60%;" }

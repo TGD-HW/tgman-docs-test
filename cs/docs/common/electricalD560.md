@@ -1,6 +1,6 @@
 #**Elektrická instalace**
 ##Instalace zařízení
-![Shielding connection of the DCbus](../../common/img/TGZ-D-560-3_9_shielding.webp){: style="width:85%;" }   
+![Připojení stínění DC sběrnice](../../common/img/TGZ-D-560-3_9_shielding.webp){: style="width:85%;" }   
 
 Během elektrické instalace servozesilovače je nutné se řídit bezpečnostními pokyny a dbát na dodržení těchto zásad:
 
@@ -29,7 +29,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Na odizolovanou část kabelu (viz předchozí bod) nasaďte stínicí sponu a upevněte ji včetně kabelu k desce rozvaděče pomocí předem připraveného otvoru se závitem.
 - Stínění kabelu musí po dotažení šroubu doléhat na desku rozvaděče. Jen tak je zaručen kvalitní kontakt.
 
-![Shielding connection of the DCbus](../../common/img/TGZ-D-560-3_9_shielding1.webp){: style="width:85%;" }
+![Připojení stínění DC sběrnice](../../common/img/TGZ-D-560-3_9_shielding1.webp){: style="width:85%;" }
 
 ###Postup zapojení motorového kabelu s&nbsp;připojením stínění
 
@@ -41,7 +41,7 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Vložte připravený kabel s vnějším opletem do největší stínicí svorky a zajistěte kabel proti nežádoucímu pohybu např. plastovými páskami (na obrázku černé) v místě tomu určeném.
 - Vložte zbývající části (zpětnovazební pár + brzdový pár) včetně jejich stínění do připravených zemnicích svorek.
 
-![Shielding connection motor 1](../../common/img/TGZ-D-560-3_9_shielding2.webp){: style="width:60%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-D-560-3_9_shielding2.webp){: style="width:60%;" }
 
 ###Technologie stínění
 
@@ -49,7 +49,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -67,4 +67,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

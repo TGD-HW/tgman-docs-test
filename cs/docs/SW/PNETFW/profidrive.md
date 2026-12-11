@@ -144,7 +144,7 @@ Hodnotu vůle lze nastavit pouze pomocí parametru `PNU 2583` v PLC, v oblasti r
 
 Pro nastavení `PNU 2583` lze v portálu TIA použít programový blok s názvem **SinParaS**.
 
-![Profinet img](../../common/img/profinet10.webp){: style="width:50%;" }
+![Ukázka konfigurace Profinet](../../common/img/profinet10.webp){: style="width:50%;" }
 
 Vstup `hardwareId je` nastaven na stejnou hodnotu jako vstup `HWIDSTW` bloku SinaPos, tj. identifikátor telegramu TGZ.
 AxisNo může být 0 pro první osu nebo 1 pro druhou osu.
@@ -250,8 +250,8 @@ Všechny registry TGZ jsou vždy 32bitové integer hodnoty.
 | 0x3200        | Command, osa 2               |
 | 0x3300        | Monitorování, osa 1         |
 | 0x3400        | Monitorování, osa 2         |
-| 0x3900        | Profile generator, osa 1    |
-| 0x3A00        | Profile generator, osa 2    |
+| 0x3900        | Generátor profilu, osa 1    |
+| 0x3A00        | Generátor profilu, osa 2    |
 
 Parametry související s PROFINET jsou přístupné pomocí indexových čísel parametrů TGZ:
 

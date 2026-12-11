@@ -292,91 +292,91 @@ Výchozí mapování PDO pro příjem (směrový regulátor → TGZ):
 
 <table>
 	<tr>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Index&quot;}"><b>Index</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Sub-index&quot;}"><b>Sub-index</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Hodnota&quot;}"><b>Hodnota</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Popis&quot;}"><b>Popis</b></td>
+		<td bgcolor="#70AD47"><b>Index</b></td>
+		<td bgcolor="#70AD47"><b>Sub-index</b></td>
+		<td bgcolor="#70AD47"><b>Hodnota</b></td>
+		<td bgcolor="#70AD47"><b>Popis</b></td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RPDO1 používá 8 bajtů (první osa)&quot;}"><b>RPDO1 používá 8 bajtů (první osa)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>RPDO1 používá 8 bajtů (první osa)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="5" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1600&quot;}"><b>0x1600</b></td>
+		<td rowspan="5"><b>0x1600</b></td>
 		<td>0</td>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60400010&quot;}">0x60400010</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Řídicí slovo 0x6040&quot;}">Řídicí slovo 0x6040</td>
+		<td bgcolor="#E2EFD9">0x60400010</td>
+		<td bgcolor="#E2EFD9">Řídicí slovo 0x6040</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x607A0020&quot;}">0x607A0020</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Cílová pozice 0x607A&quot;}">Cílová pozice 0x607A</td>
+		<td>0x607A0020</td>
+		<td>Cílová pozice 0x607A</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">3</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60600008&quot;}">0x60600008</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Režimy provozu 0x6060&quot;}">Režimy provozu 0x6060</td>
+		<td bgcolor="#E2EFD9">0x60600008</td>
+		<td bgcolor="#E2EFD9">Režimy provozu 0x6060</td>
 	</tr>
 	<tr>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40010008&quot;}">0x40010008</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Digitální výstupy 0x4001&quot;}">Digitální výstupy 0x4001</td>
+		<td>0x40010008</td>
+		<td>Digitální výstupy 0x4001</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RPDO2 používá 7 bajtů (druhá osa)&quot;}"><b>RPDO2 používá 7 bajtů (druhá osa)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>RPDO2 používá 7 bajtů (druhá osa)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="4" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1601&quot;}"><b>0x1601</b></td>
+		<td rowspan="4"><b>0x1601</b></td>
 		<td>0</td>
 		<td>3</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68400010&quot;}">0x68400010</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Řídicí slovo 0x6840&quot;}">Řídicí slovo 0x6840</td>
+		<td bgcolor="#E2EFD9">0x68400010</td>
+		<td bgcolor="#E2EFD9">Řídicí slovo 0x6840</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x687A0020&quot;}">0x687A0020</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Cílová pozice 0x687A&quot;}">Cílová pozice 0x687A</td>
+		<td>0x687A0020</td>
+		<td>Cílová pozice 0x687A</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">3</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68600008&quot;}">0x68600008</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Režimy provozu 0x6860&quot;}">Režimy provozu 0x6860</td>
+		<td bgcolor="#E2EFD9">0x68600008</td>
+		<td bgcolor="#E2EFD9">Režimy provozu 0x6860</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RPDO3 používá 4 bajty (první osa)&quot;}"><b>RPDO3 používá 4 bajty (první osa)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>RPDO3 používá 4 bajty (první osa)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1602&quot;}"><b>0x1602</b></td>
+		<td rowspan="2"><b>0x1602</b></td>
 		<td>0</td>
 		<td>1</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60810020&quot;}">0x60810020</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Rychlost profilu&quot;}">Rychlost profilu</td>
+		<td bgcolor="#E2EFD9">0x60810020</td>
+		<td bgcolor="#E2EFD9">Rychlost profilu</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RPDO4 používá 4 bajty (druhá osa)&quot;}"><b>RPDO4 používá 4 bajty (druhá osa)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>RPDO4 používá 4 bajty (druhá osa)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="2" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1603&quot;}"><b>0x1603</b></td>
+		<td rowspan="2"><b>0x1603</b></td>
 		<td>0</td>
 		<td>1</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68810020&quot;}">0x68810020</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Rychlost profilu&quot;}">Rychlost profilu</td>
+		<td bgcolor="#E2EFD9">0x68810020</td>
+		<td bgcolor="#E2EFD9">Rychlost profilu</td>
 	</tr>
 </table>
 
@@ -384,106 +384,106 @@ Výchozí mapování PDO pro příjem (směrový regulátor → TGZ):
 
 <table>
 	<tr>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Index&quot;}"><b>Index</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Sub-index&quot;}"><b>Sub-index</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Hodnota&quot;}"><b>Hodnota</b></td>
-		<td bgcolor="#70AD47" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Popis&quot;}"><b>Popis</b></td>
+		<td bgcolor="#70AD47"><b>Index</b></td>
+		<td bgcolor="#70AD47"><b>Sub-index</b></td>
+		<td bgcolor="#70AD47"><b>Hodnota</b></td>
+		<td bgcolor="#70AD47"><b>Popis</b></td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO1 (první osa, 8 bajtů)&quot;}"><b>TPDO1 (první osa, 8 bajtů)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO1 (první osa, 8 bajtů)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="5" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1A00&quot;}"><b>0x1A00</b></td>
+		<td rowspan="5"><b>0x1A00</b></td>
 		<td>0</td>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60410010&quot;}">0x60410010</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Stavové slovo 0x6041&quot;}">Stavové slovo 0x6041</td>
+		<td bgcolor="#E2EFD9">0x60410010</td>
+		<td bgcolor="#E2EFD9">Stavové slovo 0x6041</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60640020&quot;}">0x60640020</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Aktuální hodnota polohy 0x6064&quot;}">Aktuální hodnota polohy 0x6064</td>
+		<td>0x60640020</td>
+		<td>Aktuální hodnota polohy 0x6064</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">3</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x60610008&quot;}">0x60610008</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Zobrazení provozních režimů 0x6061&quot;}">Zobrazení provozních režimů 0x6061</td>
+		<td bgcolor="#E2EFD9">0x60610008</td>
+		<td bgcolor="#E2EFD9">Zobrazení provozních režimů 0x6061</td>
 	</tr>
 	<tr>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x10010008&quot;}">0x10010008</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Registr chyb 0x1001&quot;}">Registr chyb 0x1001</td>
+		<td>0x10010008</td>
+		<td>Registr chyb 0x1001</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO2 (druhá osa, 8 bajtů)&quot;}"><b>TPDO2 (druhá osa, 8 bajtů)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO2 (druhá osa, 8 bajtů)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="5" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1A01&quot;}"><b>0x1A01</b></td>
+		<td rowspan="5"><b>0x1A01</b></td>
 		<td>0</td>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68410010&quot;}">0x68410010</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Stavové slovo 0x6841&quot;}">Stavové slovo 0x6841</td>
+		<td bgcolor="#E2EFD9">0x68410010</td>
+		<td bgcolor="#E2EFD9">Stavové slovo 0x6841</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68640020&quot;}">0x68640020</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Aktuální hodnota polohy 0x6864&quot;}">Aktuální hodnota polohy 0x6864</td>
+		<td>0x68640020</td>
+		<td>Aktuální hodnota polohy 0x6864</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">3</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x68610008&quot;}">0x68610008</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Zobrazení provozních režimů 0x6861&quot;}">Zobrazení provozních režimů 0x6861</td>
+		<td bgcolor="#E2EFD9">0x68610008</td>
+		<td bgcolor="#E2EFD9">Zobrazení provozních režimů 0x6861</td>
 	</tr>
 	<tr>
 		<td>4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40000008&quot;}">0x40000008</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Digitální vstupy 0x4000&quot;}">Digitální vstupy 0x4000</td>
+		<td>0x40000008</td>
+		<td>Digitální vstupy 0x4000</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO3 (první osa, 6 bajtů)&quot;}"><b>TPDO3 (první osa, 6 bajtů)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO3 (první osa, 6 bajtů)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="3" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x1A02&quot;}"><b>0x1A02</b></td>
+		<td rowspan="3"><b>0x1A02</b></td>
 		<td>0</td>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x606C0020&quot;}">0x606C0020</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Skutečná rychlost 0x606C&quot;}">Skutečná rychlost 0x606C</td>
+		<td bgcolor="#E2EFD9">0x606C0020</td>
+		<td bgcolor="#E2EFD9">Skutečná rychlost 0x606C</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40020110&quot;}">0x40020110</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Analogový vstup 1 0x4002sub1&quot;}">Analogový vstup 1 0x4002sub1</td>
+		<td>0x40020110</td>
+		<td>Analogový vstup 1 0x4002sub1</td>
 	</tr>
 	<tr>
-		<td colspan="4" bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;TPDO4 (druhá osa, 6 bajtů)&quot;}"><b>TPDO4 (druhá osa, 6 bajtů)</b></td>
+		<td colspan="4" bgcolor="#E2EFD9"><b>TPDO4 (druhá osa, 6 bajtů)</b></td>
 	</tr>
 	<tr>
-		<td rowspan="3" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;&quot;}"><b></b></td>
+		<td rowspan="3"><b></b></td>
 		<td>0</td>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Počet záznamů&quot;}">Počet záznamů</td>
+		<td>Počet záznamů</td>
 	</tr>
 	<tr>
 		<td bgcolor="#E2EFD9">1</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x686C0020&quot;}">0x686C0020</td>
-		<td bgcolor="#E2EFD9" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Skutečná rychlost 0x686C&quot;}">Skutečná rychlost 0x686C</td>
+		<td bgcolor="#E2EFD9">0x686C0020</td>
+		<td bgcolor="#E2EFD9">Skutečná rychlost 0x686C</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0x40020210&quot;}">0x40020210</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Analogový vstup 2 0x4002sub2&quot;}">Analogový vstup 2 0x4002sub2</td>
+		<td>0x40020210</td>
+		<td>Analogový vstup 2 0x4002sub2</td>
 	</tr>
 </table>
 

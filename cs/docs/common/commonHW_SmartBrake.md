@@ -6,11 +6,11 @@ K dispozici jsou dva režimy ovládání statické brzdy.
 
 Jedná se o ovládání napětím:
 
-![Smart brake voltage mode](img/SmartBrakeEN_V.webp){: style="width:70%;" }
+![Smart brzda – napěťový režim](img/SmartBrakeEN_V.webp){: style="width:70%;" }
 
  a ovládání proudem.
  
-![Smart brake current mode](img/SmartBrakeEN_I.webp){: style="width:70%;" }
+![Smart brzda – proudový režim](img/SmartBrakeEN_I.webp){: style="width:70%;" }
 
 !!! info "Dostupnost funkce Chytrá brzda"
 
@@ -20,7 +20,7 @@ Jedná se o ovládání napětím:
 ##Nastavení a ovládání {#SmartBrakeUsage}
 Uživatel může nastavit všechny potřebné parametry v programu [TGZ GUI](../TGZ/TGZ_SW/GUI/intro.md#GUIstart).
 Set parametrů je dostupný v sekci `Drive`.
-![Smart brake GUI parameters](img/SmartBrake_GUI1.webp){: style="width:100%;" }
+![Smart brzda – parametry v GUI](img/SmartBrake_GUI1.webp){: style="width:100%;" }
 U každé řízené osy je možné zvolit buď napěťové `voltage control` nebo proudové `current control` řízení brzdy pomocí parametru `D-Brake_mode`.
 Pro každý režim platí jiné provozní parametry.
 

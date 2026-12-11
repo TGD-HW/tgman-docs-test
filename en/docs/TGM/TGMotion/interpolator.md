@@ -125,8 +125,7 @@ Two tools are used to smooth the calculated trajectory.
 
 The Spline function should be used in the case of incorrectly created G-codes, in which individual sections on the
 do not follow each other smoothly or continuously, or in the case of G-codes in which the resulting trajectory is created by
-of linear segments with coarse division. Spline is also useful for smoothing out the step change in velocity that results from
-from a mathematical model of mechanics (e.g. tilting heads).   
+of linear segments with coarse division. Spline is also useful for smoothing out the step change in velocity that results from a mathematical model of mechanics (e.g. tilting heads).   
 
 The Spline function is activated in all axes at the same time, it cannot be applied to only some axes. When activated
 the change in acceleration (jerk) is controlled in each axis. If a change greater than the allowed change is found, it will interleave the
@@ -293,183 +292,183 @@ LookAheadBuffer.
 	
 The individual registers of the LookAheadBuffer structure are described in the Appendix chapter.
 
-##Apendix
+##Appendix
 ###Overview and description of registers of the Interpolator structure
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;name&quot;}"><b>name</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;access&quot;}"><b>access</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;description&quot;}"><b>description</b></td>
+		<td><b>name</b></td>
+		<td><b>access</b></td>
+		<td><b>offset</b></td>
+		<td><b>description</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number&quot;}">Number</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Number</td>
+		<td>R</td>
 		<td sdval="0" sdnum="1029;">0</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;interpolator number, can take values 0, 1, 2&quot;}">interpolator number, can take values 0, 1, 2</td>
+		<td>interpolator number, can take values 0, 1, 2</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Number_Axes&quot;}">Number_Axes</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Number_Axes</td>
+		<td>RW</td>
 		<td sdval="4" sdnum="1029;">4</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;number of axes the interpolator works with; the allowed range is 1-10&quot;}">number of axes the interpolator works with; the allowed range is 1-10</td>
+		<td>number of axes the interpolator works with; the allowed range is 1-10</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buffer_Size&quot;}">Buffer_Size</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Buffer_Size</td>
+		<td>R</td>
 		<td sdval="8" sdnum="1029;">8</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;maximum number of G-code sections, values allowed are 1000-100000&quot;}">maximum number of G-code sections, values allowed are 1000-100000</td>
+		<td>maximum number of G-code sections, values allowed are 1000-100000</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Command&quot;}">Command</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Command</td>
+		<td>RW</td>
 		<td sdval="12" sdnum="1029;">12</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;command:&yen;u000a4 = emergency stop on trajectory&yen;u000a5 = emergency stop (after stop reports off trajectory)8 = normal stop on trajectory&yen;u000a9 = normal stop (off trajectory)&yen;u000a1024 = gear ratio setting (mm per inc) - see chap. Command 2048 = current position setting (on trajectory) - see chap. Command 2049 = setting the current position (off-trajectory) - see chap. Command&yen;u000a-1 = setting IIR Filter parameters - see chap. Command&yen;u000a-2 = Spline parameter settings - see chap. Command&quot;}">command:<br>4 = emergency stop on trajectory<br>5 = emergency stop (after stop reports off trajectory)8 = normal stop on trajectory<br>9 = normal stop (off trajectory)<br>1024 = setting of gear ratios (mm per inc) - see chap. Command 2048 = current position setting (on trajectory) - see chap. Command 2049 = set current position (off-trajectory) - see chap. Command<br>-1 = setting IIR Filter parameters - see chap. Command<br>-2 = Spline parameter settings - see chap. Command</td>
+		<td>command:<br>4 = emergency stop on trajectory<br>5 = emergency stop (after stop reports off trajectory)8 = normal stop on trajectory<br>9 = normal stop (off trajectory)<br>1024 = setting of gear ratios (mm per inc) - see chap. Command 2048 = current position setting (on trajectory) - see chap. Command 2049 = set current position (off-trajectory) - see chap. Command<br>-1 = setting IIR Filter parameters - see chap. Command<br>-2 = Spline parameter settings - see chap. Command</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Command_Parameter [0-11]&yen;u000a(12 registers)&quot;}">Command_Parameter [0-11]<br>(12 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Command_Parameter [0-11]<br>(12 registers)</td>
+		<td>RW</td>
 		<td sdval="16" sdnum="1029;">16</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;12 integer type parameters whose meaning and values depend on the Command function type&quot;}">12 integer type parameters whose meaning and values depend on the Command function type</td>
+		<td>12 integer type parameters whose meaning and values depend on the Command function type</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Command_Status&quot;}">Command_Status</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Command_Status</td>
+		<td>R</td>
 		<td sdval="64" sdnum="1029;">64</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current status of the executed command:&yen;u000a0 = the previous command was successfully executed and the next command can be activated 1 = the current command is executing&yen;u000a-1 = an error occurred during the execution of the command&quot;}">current status of the executed command:<br>0 = the previous command was successfully executed and the next command can be activated 1 = the current command is executing<br>-1 = an error occurred during the execution of the command</td>
+		<td>current status of the executed command:<br>0 = the previous command was successfully executed and the next command can be activated 1 = the current command is executing<br>-1 = an error occurred during the execution of the command</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Status&quot;}">Status</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Status</td>
+		<td>R</td>
 		<td sdval="68" sdnum="1029;">68</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current interpolator state:&yen;u000a1 = trajectory movement in progress 3 = stop at end of trajectory&yen;u000a4 = at least one trajectory segment in buffer, start can be called 6 = stopping after crash ramp&yen;u000a7 = interpolator stopped after crash ramp&yen;u000a8 = interpolator stopped during buffer fill&quot;}">current interpolator status:<br>1 = trajectory movement in progress 3 = stop at end of trajectory<br>4 = at least one trajectory segment in buffer, start can be called 6 = stopping after crash ramp<br>7 = interpolator stopped after crash stop<br>8 = interpolator was stopped during buffer filling</td>
+		<td>current interpolator status:<br>1 = trajectory movement in progress 3 = stop at end of trajectory<br>4 = at least one trajectory segment in buffer, start can be called 6 = stopping after crash ramp<br>7 = interpolator stopped after crash stop<br>8 = interpolator was stopped during buffer filling</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Act_Part&quot;}">Act_Part</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Act_Part</td>
+		<td>R</td>
 		<td sdval="72" sdnum="1029;">72</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;number of the currently executing section&quot;}">number of the currently executing section</td>
+		<td>number of the currently executing section</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Address_External_Position&quot;}">Address_External_Position</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Address_External_Position</td>
+		<td>RW</td>
 		<td sdval="76" sdnum="1029;">76</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset of the TGM_Data address where the position of the external sensor is stored; the value is of type integer&quot;}">offset of the TGM_Data address where the position of the external sensor is stored; the value is of type integer</td>
+		<td>offset of the TGM_Data address where the position of the external sensor is stored; the value is of type integer</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;M_Func&quot;}">M_Func</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>M_Func</td>
+		<td>RW</td>
 		<td sdval="80" sdnum="1029;">80</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;value of M-function; for M<1000 Interpolator stops and waits for this value to reset; then continues with the next section; for M>1000 continues executing G-code&quot;}">M-function value; for M &lt; 1000 the Interpolator stops and waits for this value to be reset; then continues with the next section; for M &gt; 1000 it continues executing the G-code</td>
+		<td>M-function value; for M &lt; 1000 the Interpolator stops and waits for this value to be reset; then continues with the next section; for M &gt; 1000 it continues executing the G-code</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Act_G_Func&quot;}">Act_G_Func</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Act_G_Func</td>
+		<td>R</td>
 		<td sdval="84" sdnum="1029;">84</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;value of the currently executing G-instruction&quot;}">value of the currently executing G-instruction</td>
+		<td>value of the currently executing G-instruction</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Act_M_Func&quot;}">Act_M_Func</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Act_M_Func</td>
+		<td>R</td>
 		<td sdval="88" sdnum="1029;">88</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;value of the currently executing M-function&quot;}">value of the currently executing M-function</td>
+		<td>value of the currently executing M-function</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Last_Cont_M_Func&quot;}">Last_Cont_M_Func</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Last_Cont_M_Func</td>
+		<td>R</td>
 		<td sdval="92" sdnum="1029;">92</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;stored value of the last continuous M-function (M>1000)&quot;}">stored value of the last continuous M-function (M &gt; 1000)</td>
+		<td>stored value of the last continuous M-function (M &gt; 1000)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Run_Flag&quot;}">Run_Flag</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Run_Flag</td>
+		<td>R</td>
 		<td sdval="96" sdnum="1029;">96</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;- the lower 16 bits show the state of the current section:&yen;u000a0 = STOP (interpolator is inactive)&yen;u000a1 = RUN (motion G-instruction is executed) 2 = WAIT_WINDOW (for rotary machining) 3 = WAIT_PULSE (for rotary machining)&yen;u000a4 = WAIT_MFUNC (M-function execution has started)&yen;u000a5 = WAIT_MFUNC_WAIT_FOR_END (waiting for M-function to finish)&yen;u000a- the upper 16 bits are the status of the speed progress:&yen;u000a1 = no movement 2 = accelerating&yen;u000a3 = reaching the desired movement speed 4 = decelerating&yen;u000a5 = next speed section&yen;u000a6 = decelerating on the last section 7 = decelerating after a crash ramp&yen;u000note.: from TGM420 version&quot;}">- the lower 16 bits show the status of the current section:<br>0 = STOP (interpolator is inactive)<br>1 = RUN (motion G-instruction is executed) 2 = WAIT_WINDOW (for rotary machining) 3 = WAIT_PULSE (for rotary machining)<br>4 = WAIT_MFUNC (M-function execution has started)<br>5 = WAIT_MFUNC_WAIT_FOR_END (waiting for M-function to finish)<br>- the upper 16 bits are the status of the speed progress:<br>1 = no motion 2 = accelerating<br>3 = desired motion speed reached 4 = decelerating<br>5 = next speed section<br>6 = decelerating on last section 7 = decelerating after emergency ramp<br>notefrom TGM420 version</td>
+		<td>- the lower 16 bits show the status of the current section:<br>0 = STOP (interpolator is inactive)<br>1 = RUN (motion G-instruction is executed) 2 = WAIT_WINDOW (for rotary machining) 3 = WAIT_PULSE (for rotary machining)<br>4 = WAIT_MFUNC (M-function execution has started)<br>5 = WAIT_MFUNC_WAIT_FOR_END (waiting for M-function to finish)<br>- the upper 16 bits are the status of the speed progress:<br>1 = no motion 2 = accelerating<br>3 = desired motion speed reached 4 = decelerating<br>5 = next speed section<br>6 = decelerating on last section 7 = decelerating after emergency ramp<br>notefrom TGM420 version</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Tool_Number&quot;}">Tool_Number</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Tool_Number</td>
+		<td>R</td>
 		<td sdval="100" sdnum="1029;">100</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;number of the current tool (drilling, milling, ...)&yen;u000apozn.: from version TGM420&quot;}">number of the current tool (drilling, milling, ...)<br>note: from version TGM420</td>
+		<td>number of the current tool (drilling, milling, ...)<br>note: from version TGM420</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Orig_Position (10 registers)&quot;}">Orig_Position (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Orig_Position (10 registers)</td>
+		<td>R</td>
 		<td sdval="376" sdnum="1029;">376</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;calculated coordinates of all axes [mm]&quot;}">calculated coordinates of all axes [mm]</td>
+		<td>calculated coordinates of all axes [mm]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Position (10 registers)&quot;}">Position (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Position (10 registers)</td>
+		<td>R</td>
 		<td sdval="456" sdnum="1029;">456</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Spline or IIR Filter adjusted coordinates [mm]&quot;}">Spline or IIR Filter adjusted coordinates [mm]</td>
+		<td>Spline or IIR Filter adjusted coordinates [mm]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;PositionInc (10 registers)&quot;}">PositionInc (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>PositionInc (10 registers)</td>
+		<td>R</td>
 		<td sdval="536" sdnum="1029;">536</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Position coordinates multiplied by Ratio [inc]&quot;}">Position coordinates multiplied by Ratio [inc]</td>
+		<td>Position coordinates multiplied by Ratio [inc]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Backlash (10 registers)&quot;}">Backlash (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Backlash (10 registers)</td>
+		<td>R</td>
 		<td sdval="616" sdnum="1029;">616</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current clearance value for each axis [inc]&quot;}">current clearance value for each axis [inc]</td>
+		<td>current clearance value for each axis [inc]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Offset (10 registers)&quot;}">Offset (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Offset (10 registers)</td>
+		<td>RW</td>
 		<td sdval="696" sdnum="1029;">696</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset values are added to PositionInc, these values are set by the user [inc]&quot;}">offset values are added to PositionInc, these values are set by the user [inc]</td>
+		<td>offset values are added to PositionInc, these values are set by the user [inc]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Speed (10 registers)&quot;}">Speed (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Speed (10 registers)</td>
+		<td>R</td>
 		<td sdval="776" sdnum="1029;">776</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current speed of each axis after Spline and IIR [mm&yen;/s]&quot;}">current speed of each axis after Spline and IIR [mm/s]</td>
+		<td>current speed of each axis after Spline and IIR [mm/s]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Ratio (10 registers)&quot;}">Ratio (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Ratio (10 registers)</td>
+		<td>RW</td>
 		<td sdval="856" sdnum="1029;">856</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;conversion ratio (multiplier) of G-code units (usually mm) to increments (actuator positions)&quot;}">conversion ratio (multiplier) of G-code units (usually mm) to increments (actuator positions)</td>
+		<td>conversion ratio (multiplier) of G-code units (usually mm) to increments (actuator positions)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;M_Function_Parameter&yen;u000a(32 registers)&quot;}">M_Function_Parameter<br>(32 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>M_Function_Parameter<br>(32 registers)</td>
+		<td>R</td>
 		<td sdval="936" sdnum="1029;">936</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;parameters of M function from G-code, total of 26 values by letters in alphabet; some letters cannot be used because they are reserved by the system&yen;u000reserved parameters (indexes are counted from 0): G = index 6&yen;u000aM = index 12 N = index 13&yen;u000aP = index 15&quot;}">parameters of the M function from the G-code, a total of 26 values by letters in the alphabet; some letters cannot be used because they are reserved by the system<br>reserved parameters (indices are counted from 0): G = index 6<br>M = index 12 N = index 13<br>P = index 15</td>
+		<td>parameters of the M function from the G-code, a total of 26 values by letters in the alphabet; some letters cannot be used because they are reserved by the system<br>reserved parameters (indices are counted from 0): G = index 6<br>M = index 12 N = index 13<br>P = index 15</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Rel_Speed&quot;}">Rel_Speed</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;RW&quot;}">RW</td>
+		<td>Rel_Speed</td>
+		<td>RW</td>
 		<td sdval="1192" sdnum="1029;">1192</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;relative rate of interpolated motion, coefficient in the range 0.01-2 (1-200%)&quot;}">relative rate of interpolated motion, coefficient in the range 0.01-2 (1-200%)</td>
+		<td>relative rate of interpolated motion, coefficient in the range 0.01-2 (1-200%)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Set_Speed&quot;}">Set_Speed</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Set_Speed</td>
+		<td>R</td>
 		<td sdval="1200" sdnum="1029;">1200</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;required speed from G-code (given by G-code F-instruction or speed table) [mm&yen;/min]&quot;}">required speed from G-code (given by G-code F-instruction or speed table) [mm/min]</td>
+		<td>required speed from G-code (given by G-code F-instruction or speed table) [mm/min]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Act_Speed&quot;}">Act_Speed</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Act_Speed</td>
+		<td>R</td>
 		<td sdval="1208" sdnum="1029;">1208</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current speed [mm&yen;/min]&quot;}">current speed [mm/min]</td>
+		<td>current speed [mm/min]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Move_Distance&quot;}">Move_Distance</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>Move_Distance</td>
+		<td>R</td>
 		<td sdval="1216" sdnum="1029;">1216</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;current total distance travelled [mm]&quot;}">current total distance travelled [mm]</td>
+		<td>current total distance travelled [mm]</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;LookAheadBuffer&quot;}">LookAheadBuffer</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
+		<td>LookAheadBuffer</td>
+		<td>R</td>
 		<td sdval="2048" sdnum="1029;">2048</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;table of information about the sections that will follow; a total of 8 items of the structure described&yen;u000in the following table; the first item describes the section currently being executed; the size of each item is 1792 bytes&yen;u000note.: from TGM420 version&quot;}">table of information about the sections that will follow; a total of 8 structure items described<br>in the following table; the first item describes the section currently being executed; the size of each item is 1792 bytes<br>note: from TGM420 version</td>
+		<td>table of information about the sections that will follow; a total of 8 structure items described<br>in the following table; the first item describes the section currently being executed; the size of each item is 1792 bytes<br>note: from TGM420 version</td>
 	</tr>
 </table>
 
@@ -478,69 +477,69 @@ The individual registers of the LookAheadBuffer structure are described in the A
 
 <table>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;name&quot;}"><b>name</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;access&quot;}"><b>access</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;offset&quot;}"><b>offset</b></td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;description&quot;}"><b>description</b></td>
+		<td><b>name</b></td>
+		<td><b>access</b></td>
+		<td><b>offset</b></td>
+		<td><b>description</b></td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;AllParams&yen;u000a(26 registers)&quot;}">AllParams<br>(26 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="0" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 0}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">0</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;all specified M-function addresses from a particular G-code for a given section (26 letters of English<br>abecedent)&quot;}">all specified M-function addresses from a particular G-code for a given section (26 letters of English<br>abecedent)</td>
+		<td>AllParams<br>(26 registers)</td>
+		<td>R</td>
+		<td sdval="0" sdnum="1029;0;0">0</td>
+		<td>all specified M-function addresses from a particular G-code for a given section (26 letters of English<br>abecedent)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Tangent&quot;}">Tangent</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="208" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 208}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">208</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;the current tangent of motion in the XY plane; if the currently executed segment is an arc (G2 or G3),&yen;u000the tangent changes continuously; for future segments, determines the initial tangent of motion&quot;}">current tangent of motion in the XY plane; if the currently executed segment is an arc (G2 or G3),<br>the tangent changes continuously; for future segments it determines the initial tangent of motion</td>
+		<td>Tangent</td>
+		<td>R</td>
+		<td sdval="208" sdnum="1029;0;0">208</td>
+		<td>current tangent of motion in the XY plane; if the currently executed segment is an arc (G2 or G3),<br>the tangent changes continuously; for future segments it determines the initial tangent of motion</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;MovementType&quot;}">MovementType</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="216" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 216}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">216</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;record-type:&yen;u000a0 = invalid record (number of legs remaining to be executed is less than the current index of the LookAheadBuffer table), less than 8 legs remain before the end of motion execution&yen;u000a1 = motion function (G0, G1, G2, G3) 2 = M function&quot;}">record type:<br>0 = invalid record (number of remaining legs to execute is less than the current index of the LookAheadBuffer table), less than 8 legs remain before the end of motion execution<br>1 = motion function (G0, G1, G2, G3) 2 = M function</td>
+		<td>MovementType</td>
+		<td>R</td>
+		<td sdval="216" sdnum="1029;0;0">216</td>
+		<td>record type:<br>0 = invalid record (number of remaining legs to execute is less than the current index of the LookAheadBuffer table), less than 8 legs remain before the end of motion execution<br>1 = motion function (G0, G1, G2, G3) 2 = M function</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;MovementCode&quot;}">MovementCode</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="220" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 220}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">220</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;G-instruction or motion M-function number (the number of the continuous M-function does not appear in this register but appears in AllParams in the letter M)&quot;}">G-instruction or motion M-function number (the number of the continuous M-function does not appear in this register but appears in AllParams in the letter M)</td>
+		<td>MovementCode</td>
+		<td>R</td>
+		<td sdval="220" sdnum="1029;0;0">220</td>
+		<td>G-instruction or motion M-function number (the number of the continuous M-function does not appear in this register but appears in AllParams in the letter M)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Plane&quot;}">Plane</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="224" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 224}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">224</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;- plane of circular interpolation: 17 = XY&yen;u000a18 = XZ&yen;u000a19 = YZ&yen;u000a- other planes not defined&quot;}">- plane of circular interpolation: 17 = XY<br>18 = XZ<br>19 = YZ<br>- other planes not defined</td>
+		<td>Plane</td>
+		<td>R</td>
+		<td sdval="224" sdnum="1029;0;0">224</td>
+		<td>- plane of circular interpolation: 17 = XY<br>18 = XZ<br>19 = YZ<br>- other planes not defined</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Tool&quot;}">Tool</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="228" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 228}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">228</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;tool number&quot;}">tool number</td>
+		<td>Tool</td>
+		<td>R</td>
+		<td sdval="228" sdnum="1029;0;0">228</td>
+		<td>tool number</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;EndPos (10 registers)&quot;}">EndPos (10 registers)</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="232" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 232}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">232</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;end position of each axis section [mm] (absolute coordinates)&quot;}">end position of each axis section [mm] (absolute coordinates)</td>
+		<td>EndPos (10 registers)</td>
+		<td>R</td>
+		<td sdval="232" sdnum="1029;0;0">232</td>
+		<td>end position of each axis section [mm] (absolute coordinates)</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;StartAngle&quot;}">StartAngle</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="312" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 312}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">312</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;initial arc angle [°] - angle of the arc center's junction with the origin; the&yen;u000register value is cyclic (0-360); for linear motion or M-functions, the register value is greater than 1038&quot;}">initial arc angle [°] - the angle of the arc center's junction with the initial point; the<br>register value is cyclic (0-360); for linear motion or M-functions, the register value is greater than 1038</td>
+		<td>StartAngle</td>
+		<td>R</td>
+		<td sdval="312" sdnum="1029;0;0">312</td>
+		<td>initial arc angle [°] - the angle of the arc center's junction with the initial point; the<br>register value is cyclic (0-360); for linear motion or M-functions, the register value is greater than 1038</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;EndAngle&quot;}">EndAngle</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="320" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 320}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">320</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;arc end angle [°] - the angle of union of the arc center with the end point; the register value is cyclic (0-360); for linear motion or M-functions, it is greater than 1038&quot;}">arc end angle [°] - angle of the arc center's junction with the end point; the register value is cyclic (0-360); for linear motion or M-function it is greater than 1038</td>
+		<td>EndAngle</td>
+		<td>R</td>
+		<td sdval="320" sdnum="1029;0;0">320</td>
+		<td>arc end angle [°] - angle of the arc center's junction with the end point; the register value is cyclic (0-360); for linear motion or M-function it is greater than 1038</td>
 	</tr>
 	<tr>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Radius&quot;}">Radius</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;R&quot;}">R</td>
-		<td sdval="328" sdnum="1029;0;0" data-sheets-value="{ &quot;1&quot;: 3, &quot;3&quot;: 328}" data-sheets-numberformat="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;0&quot;, &quot;3&quot;: 1}">328</td>
-		<td data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;- radius of arc [mm]&yen;u000a- for linear motion or M-functions the register is zero&quot;}">- radius of arc [mm]<br>- for linear motion or M-functions the register is zero</td>
+		<td>Radius</td>
+		<td>R</td>
+		<td sdval="328" sdnum="1029;0;0">328</td>
+		<td>- radius of arc [mm]<br>- for linear motion or M-functions the register is zero</td>
 	</tr>
 </table>

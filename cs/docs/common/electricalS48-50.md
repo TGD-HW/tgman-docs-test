@@ -30,12 +30,12 @@ Nainstalujte elektrický systém servozesilovače následovně:
 - Přichyťte motorový kabel k montážní desce rozvaděče pomocí plechové spony v místě dříve odstraněného pruhu vnější izolace.
 - Přišroubujte kabelové oko stínění zpětné vazby do připraveného závitu na L-profilu servozesilovače.
 
-![Shielding connection motor](../../common/img/TGZ-S-48-50_100_shielding1.webp){: style="width:85%;" }
+![Připojení stínění motorového kabelu](../../common/img/TGZ-S-48-50_100_shielding1.webp){: style="width:85%;" }
 
 - V případě, že používáte motorové kabely delší než 5 m je výrazně doporučeno použít feritový toroid na fázové vodiče. 
   Ideální je připravit jeden závit (2 průvleky).
 
-![Shielding connection motor 1](../../common/img/TGZ-D-320-10_15_shielding4.webp){: style="width:50%;" }
+![Připojení stínění motorového kabelu 1](../../common/img/TGZ-D-320-10_15_shielding4.webp){: style="width:50%;" }
 
 
 ###Technologie stínění
@@ -44,7 +44,7 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 <br>
 
-![Shielding connection technology](../../common/img/cableShielding4.svg){: style="width:70%;" }
+![Připojení stínění technologických kabelů](../../common/img/cableShielding4.svg){: style="width:70%;" }
 
 ###Potlačení rušení
 
@@ -62,4 +62,4 @@ Uvedené ilustrace ukazují nevhodné a&nbsp;vhodné připojení stínění:
 
 Na níže uvedených obrázcích je zobrazeno doporučené vedení kabeláže:
 
-![Cable management technology](../../common/img/cableMan.svg){: style="width:80%;" }
+![Vedení kabelů](../../common/img/cableMan.svg){: style="width:80%;" }

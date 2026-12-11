@@ -1,3 +1,3 @@
-![TGZ-S-48-100 pic](../../common/img/photo_TGZ-S-48-100_250.webp){: style="width:50%;" }
+![TGZ-S-48-100/425-UNI pic](../../common/img/photo_TGZ-S-48-100_250.webp){: style="width:50%;" }
 
 --8<-- "common/marking.md"

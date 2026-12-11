@@ -23,7 +23,7 @@ PROFIsafe firmware version also supports the following telegrams for both axes:
 For detailed description of the telegrams see the appropriate documentation.
 
 !!! warning "Warning"
-    **The PROFIdrive telegrams must be selected using TGZ_GUI application. When changed, the TGZ must be restarted. It is important that the PLC has already the right telegrams selected in the project and it is running before the TGZ is restarted, otherwise the drive will not be able to establish communication with the PLC and will not work. This behaviour is important only when the telegrams are changed, otherwise the power up order of PLC and TGZ does not matter.**
+    **The PROFIdrive telegrams must be selected using TGZ_GUI application. When changed, the TGZ must be restarted. It is important that the PLC has already the right telegrams selected in the project and it is running before the TGZ is restarted, otherwise the drive will not be able to establish communication with the PLC and will not work. This behavior is important only when the telegrams are changed, otherwise the power up order of PLC and TGZ does not matter.**
 
 According to the PROFINET specification, the TGZ servo drive supports the Conformance Class A.
 The PROFIdrive parameters can be read and written over PROFINET network, as well as cyclic data.
@@ -37,6 +37,6 @@ The maximal response jitter is 250 µs.
 
 ## New PROFIsafe firmware
 
-The newest PROFsafe firmware uses just one GSDML file (`GSDML-V2.44-TGDrives-TGZ-F-xxxxxxxx.xml`) for both TGZ variants (TGZ-D and TGZ-S).
+The newest PROFIsafe firmware uses just one GSDML file (`GSDML-V2.44-TGDrives-TGZ-F-xxxxxxxx.xml`) for both TGZ variants (TGZ-D and TGZ-S).
 
 
